@@ -253,3 +253,19 @@ dialog .muted { color: var(--ink-muted); }
 
 @media (prefers-reduced-motion: no-preference) { .ufo { animation: hover 3s ease-in-out infinite; } @keyframes hover { 50% { transform: translateY(-6px); } } }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
+
+/* ---------- Running mode: a question is waiting for an answer ----------
+   Shrink the header and hide the big map so the question and answer box fit above the keyboard. */
+body.running .masthead { flex-direction: row; align-items: center; justify-content: space-between; margin-bottom: 4px; }
+body.running .logo { font-size: 1.35rem; }
+body.running .date-line, body.running .toolbar, body.running .account-bar { display: none; }
+body.running .course { display: none; }
+body.running .km-bar { margin-bottom: 8px; padding-block: 4px; font-size: .85rem; }
+body.running .card { padding-top: 14px; }
+body.running .clock { margin-top: 6px; }
+body.running .question { font-size: 1.2rem; margin: 6px 0 10px; }
+body.running .picture { max-height: 24vh; }
+body.running .mile-chip { display: none; }
+@media (max-height: 700px) { body.running .picture { max-height: 19vh; } body.running .question { font-size: 1.1rem; } }
+body.running .frame { margin-bottom: 8px; }
+body.running .player { margin-bottom: 10px; }

@@ -308,12 +308,29 @@ function renderCourse(show) {
 
 /* ---------- Screens ---------- */
 
+// Put the cursor in the answer box without the browser scrolling the question out of view
+function focusGuess() {
+  const input = document.getElementById("guess");
+  if (!input) return;
+  input.focus({ preventScroll: true });
+  window.scrollTo(0, 0);
+}
+// When the phone keyboard opens, some browsers scroll the page; keep the question at the top
+window.visualViewport?.addEventListener("resize", () => {
+  if (document.body.classList.contains("running") && document.activeElement?.id === "guess") window.scrollTo(0, 0);
+});
+
 function render() {
   stopAudio();
   stopClock();
   clearInterval(countdownTimer);
   renderToolbar();
   const finishedQuiz = state.round >= quiz.rounds.length;
+  // Compact "running" layout while a question is waiting for an answer, so the question and the
+  // answer box both fit above the phone keyboard. The full map returns once it's answered.
+  const running = !finishedQuiz && state.q !== -1 && !state.answers[keyOf(state.round, state.q)];
+  document.body.classList.toggle("running", running);
+  if (running) window.scrollTo(0, 0);
   renderCourse(!finishedQuiz);
   if (finishedQuiz) return renderResults();
   const round = quiz.rounds[state.round];
@@ -537,7 +554,7 @@ function beginClock(q, key) {
   $screen.querySelectorAll("button.opt, #guess, #type-form button, #show-options").forEach((b) => (b.disabled = false));
   const btn = document.getElementById("play");
   if (btn) btn.textContent = "▶ Play the song";
-  document.getElementById("guess")?.focus();
+  focusGuess();
   runClock(q, key);
 }
 
@@ -666,7 +683,7 @@ function renderRare(q) {
 
   if (!done) {
     if (!state.started[key]) { state.started[key] = Date.now(); save(); }
-    document.getElementById("guess")?.focus();
+    focusGuess();
     runClock(q, key);
   }
 }
