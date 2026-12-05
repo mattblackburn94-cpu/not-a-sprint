@@ -1,18 +1,20 @@
-# The Daily Quiz
+# Not a Sprint
 
 A UK-leaning daily quiz in three rounds:
 
 1. **General Knowledge**: 10 multiple-choice questions, easy to hard
 2. **Picture Round**: 5 pictures to identify
 3. **Guess the Song**: 5 songs from 30-second previews
-4. **Rare Answer**: one open question with many right answers. Rarer answers score more: Zone 1 (central London, the rarest) is worth 100 points, out to Zone 6 (the most common) at 10
+4. **Rare Answer**: one open question with many right answers. Rarer answers earn a better rank: Elite (the rarest, 100 points), Club runner, Good for age, Fun runner, Fancy dress, and Spectator (the most common, 10 points). In `bank/rare.txt` these are zones 1 to 6
 
-Everyone gets the same quiz each day. Each round is styled as a London Underground line, and each question is a stop.
+Everyone gets the same quiz each day, run as the London Marathon. Every right answer takes you further along the route (Greenwich, Woolwich, Cutty Sark, Tower Bridge, Canary Wharf, the Embankment, The Mall). Get 95% of the 21 questions right to finish the marathon; get all of them and you're "not of this Earth". Your points become your finish time.
+
+On the way: crowd signs react to each answer, you run in today's fancy dress, and each round is a leg with a water station between.
 
 Also included, all saved on the player's device:
 - **Typed answers:** players type their answer. Spelling slips, surnames and alternative names are accepted (see `public/match.js`). Showing the four options halves the points.
 - **Harder through the week:** Monday's general knowledge is mostly easy questions and Sunday's mostly hard (`WEEK` in `generator/from-bank.mjs`).
-- **Streak multiplier:** consecutive correct answers score ×1.2, then ×1.5, then ×2. A miss resets it.
+- **Pace multiplier:** consecutive correct answers score ×1.2, then ×1.5, then ×2. A miss resets it.
 - **Timer:** every question has 25 seconds. A correct answer is worth 100 points instantly, falling steadily to 10 points at 25 seconds. Wrong answers and timeouts score 0. For pictures, the clock starts once the image loads; for songs, it starts when the player taps play.
 - **Joker:** once per quiz, before seeing the next question, a player can tick "Play my joker on the next question". Correct doubles the points; wrong or out of time loses 100 points.
 - **Streaks and stats:** a daily streak, plus games played, average and best scores, and a score chart.

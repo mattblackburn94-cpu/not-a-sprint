@@ -45,7 +45,7 @@ const gk = [
   ["Geography", "What is the smallest city in the UK by population?", "St Davids", ["Wells", "Ely", "Armagh"], "St Davids in Pembrokeshire has fewer than 2,000 residents."],
 ];
 const quiz = {
-  date: "2026-11-29", theme: "Sample quiz (placeholder media)", difficulty: { day: "Sunday", label: "Brutal" },
+  date: "2026-11-29", theme: "Sample race", difficulty: { day: "Sunday", label: "Brutal" },
   rounds: [
     { id: "general", name: "General Knowledge", questions: gk.map(([category, question, a, d, fact]) => ({ type: "text", category, question, fact, ...opts(a, d) })) },
     { id: "picture", name: "Picture Round", questions: pics.map(([question, a, d], i) => ({ type: "picture", question, image: `sample/pic${i}.svg`, credit: "Placeholder image", fact: "In the real quiz this is a Wikipedia photo.", ...opts(a, d) })) },

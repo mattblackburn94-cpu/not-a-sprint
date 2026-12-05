@@ -1,13 +1,19 @@
 import { initAccounts, accountsEnabled, signedIn, onAccountChange, openAccountDialog, submitScore, describeRank } from "./account.js";
 import { isCorrect, findRare } from "./match.js";
 
+// Not a Sprint: the daily quiz run as the London Marathon.
+//
 // Scoring
 // - Every question has a 25-second clock. Type the answer for up to 100 points, falling to 10 at the buzzer.
 // - Stuck? Show the four options for half points. Wrong typed guesses can be retried while the clock runs.
-// - Streak multiplier: consecutive correct answers score x1.2, then x1.5, then x2. A miss resets it.
+// - Pace multiplier: consecutive correct answers score x1.2, then x1.5, then x2. A miss resets it.
 // - Joker: chosen before seeing a question. Correct doubles the points; wrong or out of time loses 100.
-// - Rare Answer round: one open question, 30 seconds, one answer. Rarer valid answers score more:
-//   Zone 1 (central London, the rarest) is worth 100 points, out to Zone 6 (the most common) at 10.
+// - Rare Answer leg: one open question, 30 seconds, one answer. Rarer valid answers score more.
+//
+// Distance
+// - How far you run depends on questions right (typed = 1, using the options = 1/2, the rare answer = 1).
+// - 95% right finishes the marathon. 100% right: you're an alien.
+// - Your points become a finish time: more points, faster time.
 const TIME_LIMIT = 25;
 const RARE_TIME_LIMIT = 30;
 const MAX_POINTS = 100;
@@ -15,27 +21,62 @@ const MIN_POINTS = 10;
 const STREAK_STEPS = [1, 1.2, 1.5, 2];
 const JOKER_PENALTY = 100;
 const STATE_VERSION = 3;
+const MARATHON_KM = 42.195;
+const FINISH_AT = 0.95; // share of questions right needed to finish
 
-// Each round is a Tube line
-const LINES = {
-  general: { name: "General Knowledge line", colour: "var(--central)" },
-  picture: { name: "Picture line", colour: "var(--piccadilly)" },
-  music: { name: "Song line", colour: "var(--elizabeth)" },
-  rare: { name: "Rare Answer line", colour: "var(--jubilee)" },
+// Milestones on the London Marathon route
+const MILESTONES = [
+  { km: 0, label: "Start", place: "Greenwich" },
+  { km: 5, label: "5K", place: "Woolwich" },
+  { km: 10, label: "10K", place: "Cutty Sark" },
+  { km: 21.1, label: "Half marathon", short: "Half", place: "Tower Bridge" },
+  { km: 30, label: "30K", place: "Canary Wharf" },
+  { km: 40, label: "40K", place: "Embankment" },
+  { km: MARATHON_KM, label: "Marathon", short: "Finish", place: "The Mall" },
+];
+
+// One colour per leg of the race
+const LEGS = {
+  general: "var(--leg-general)",
+  picture: "var(--leg-picture)",
+  music: "var(--leg-music)",
+  rare: "var(--leg-rare)",
 };
 
+// Rare Answer ranks: tier 1 is the rarest and best
+const TIERS = { 1: "Elite", 2: "Club runner", 3: "Good for age", 4: "Fun runner", 5: "Fancy dress", 6: "Spectator" };
+
+// The crowd's cardboard signs
+const SIGNS = {
+  right: ["Go on, stranger!", "You're smashing it", "Run like you stole it", "Smartest legs in London", "Brains AND stamina", "Pace on!", "Looking strong!", "The crowd loves you", "Who taught you that?", "Absolute machine"],
+  options: ["Sneaky, but we'll take it", "Half points, full heart", "Every little helps", "A win's a win"],
+  wrong: ["Worst parade ever", "Walking is also fine", "Keep going, mate", "Shake it off", "There's a pub at mile 20", "Blisters are temporary", "Chin up!", "It's not a sprint"],
+  timeout: ["Don't stop now!", "Tick tock!", "Wake up!", "Too slow, pal"],
+};
+
+// Today's fancy dress
+const COSTUMES = [
+  ["a rhino", "🦏"], ["Big Ben", "🕰️"], ["a banana", "🍌"], ["a dinosaur", "🦖"], ["a bee", "🐝"], ["a penguin", "🐧"],
+  ["a unicorn", "🦄"], ["Father Christmas", "🎅"], ["a superhero", "🦸"], ["a carrot", "🥕"], ["a post box", "📮"], ["a tiger", "🐯"],
+];
+
 const $screen = document.getElementById("screen");
+const $course = document.getElementById("course");
 const $dateLine = document.getElementById("date-line");
 const $toolbar = document.getElementById("toolbar");
+const $mile = document.getElementById("mile-chip");
 const audio = new Audio();
 let countdownTimer, clockTimer;
 
 const londonToday = () => new Date().toLocaleDateString("en-CA", { timeZone: "Europe/London" });
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+const fmt = (n) => Math.round(n).toLocaleString("en-GB");
 const store = {
   get(key) { try { return JSON.parse(localStorage.getItem(key)); } catch { return null; } },
   set(key, val) { try { localStorage.setItem(key, JSON.stringify(val)); } catch {} },
 };
+const hash = (text) => { let h = 2166136261; for (const c of String(text)) h = Math.imul(h ^ c.charCodeAt(0), 16777619); return h >>> 0; };
+const pick = (list, seed) => list[hash(seed) % list.length];
 
 let quiz, state;
 
@@ -53,10 +94,11 @@ async function loadQuiz() {
 
 const freshState = () => ({ v: STATE_VERSION, round: 0, q: -1, answers: {}, started: {}, shown: {}, guesses: {}, joker: null });
 function save() { store.set(`quiz:${quiz.date}`, state); }
-const line = (r) => LINES[quiz.rounds[r].id] ?? LINES.general;
+const legColour = (r) => LEGS[quiz.rounds[r].id] ?? LEGS.general;
 const keyOf = (r, i) => `${r}:${i}`;
 const isRare = (q) => q.type === "rare";
 const limitFor = (q) => (isRare(q) ? RARE_TIME_LIMIT : TIME_LIMIT);
+const costume = () => { const [name, icon] = pick(COSTUMES, `costume|${quiz.date}`); return { name, icon }; };
 
 function stopAudio() { audio.pause(); }
 function stopClock() { clearInterval(clockTimer); clockTimer = null; }
@@ -68,7 +110,7 @@ function pointsFor(elapsedSecs) {
   return Math.round(MAX_POINTS - ((MAX_POINTS - MIN_POINTS) * t) / TIME_LIMIT);
 }
 
-// Every non-rare question in play order
+// Every question in race order
 function orderedKeys() {
   return quiz.rounds.flatMap((round, r) => round.questions.map((q, i) => ({ key: keyOf(r, i), q })));
 }
@@ -102,6 +144,31 @@ function jokerResult() {
   return a ? { won: a.correct, points: a.points } : null;
 }
 
+/* ---------- Distance and finish time ---------- */
+
+// Questions right: typed (or the rare answer) counts 1, using the options counts 1/2
+function progress() {
+  const all = orderedKeys();
+  const right = all.reduce((s, { key }) => {
+    const a = state.answers[key];
+    return s + (!a?.correct ? 0 : a.mode === "options" ? 0.5 : 1);
+  }, 0);
+  const share = right / all.length;
+  const km = Math.min(MARATHON_KM, (share / FINISH_AT) * MARATHON_KM);
+  const reached = [...MILESTONES].reverse().find((m) => km >= m.km - 1e-9);
+  const nextStop = MILESTONES.find((m) => m.km > km + 1e-9);
+  return { right, total: all.length, share, km, reached, nextStop, finished: km >= MARATHON_KM - 1e-9, alien: right === all.length };
+}
+
+// Points become a race time: more points, faster time. Only a perfect quiz breaks 2 hours.
+function raceTime(points, alien) {
+  const secs = alien
+    ? Math.max(6300, 7199 - Math.round(points / 8))
+    : Math.max(7230, Math.round(6 * 3600 - points * 3.6));
+  const h = Math.floor(secs / 3600), m = Math.floor((secs % 3600) / 60), s = secs % 60;
+  return `${h}:${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
+}
+
 /* ---------- History, streaks and stats ---------- */
 
 const history = () => store.get("history") ?? {};
@@ -111,7 +178,9 @@ function recordResult() {
   const h = history();
   if (h[quiz.date]) return; // first finished attempt counts
   const j = jokerResult();
-  h[quiz.date] = { v: STATE_VERSION, score: totals().got, joker: state.joker, jokerWon: j ? j.won : null };
+  const p = progress();
+  const { got } = totals();
+  h[quiz.date] = { v: STATE_VERSION, score: got, km: p.km, finished: p.finished, alien: p.alien, time: raceTime(got, p.alien), joker: state.joker, jokerWon: j ? j.won : null };
   store.set("history", h);
 }
 
@@ -147,37 +216,94 @@ function renderToolbar() {
 function openStats() {
   const all = Object.values(history());
   const { current, best } = streaks();
-  // Scores from the current scoring system (older games used different points and only count towards streaks)
-  const scored = all.filter((g) => g.v === STATE_VERSION).map((g) => g.score);
-  const avg = scored.length ? Math.round(scored.reduce((a, b) => a + b, 0) / scored.length) : 0;
-  const top = scored.length ? Math.max(...scored) : 0;
-  const jokers = all.filter((g) => g.joker != null && g.v === STATE_VERSION);
-  const jokerWins = jokers.filter((g) => g.jokerWon).length;
-  const bands = [[0, 499, "0–499"], [500, 999, "500–999"], [1000, 1499, "1,000–1,499"], [1500, 1999, "1,500–1,999"], [2000, Infinity, "2,000+"]];
-  const counts = bands.map(([lo, hi]) => scored.filter((s) => s >= lo && s <= hi).length);
+  const raced = all.filter((g) => g.km != null); // games from the race version
+  const finished = raced.filter((g) => g.finished).length;
+  const aliens = raced.filter((g) => g.alien).length;
+  const furthest = raced.length ? Math.max(...raced.map((g) => g.km)) : 0;
+  const pb = raced.filter((g) => g.finished).map((g) => g.time).sort()[0];
+  const furthestLabel = [...MILESTONES].reverse().find((m) => furthest >= m.km - 1e-9);
+  const bands = MILESTONES.slice(1).map((m, i, arr) => ({ label: m.short ?? m.label, lo: m.km, hi: arr[i + 1]?.km ?? Infinity }));
+  const counts = bands.map((b) => raced.filter((g) => g.km >= b.lo - 1e-9 && g.km < b.hi - 1e-9).length);
   const biggest = Math.max(1, ...counts);
+  const jokers = raced.filter((g) => g.joker != null);
+  const jokerWins = jokers.filter((g) => g.jokerWon).length;
 
   let dialog = document.getElementById("stats-dialog");
   if (!dialog) { dialog = document.createElement("dialog"); dialog.id = "stats-dialog"; document.body.appendChild(dialog); }
   dialog.innerHTML = `
     <div class="stats">
-      <h2>Your journey so far</h2>
+      <h2>Your running log</h2>
       <div class="stat-grid">
-        <div><b>${all.length}</b><span>Played</span></div>
-        <div><b>${avg.toLocaleString("en-GB")}</b><span>Average</span></div>
-        <div><b>${current}</b><span>Streak</span></div>
+        <div><b>${all.length}</b><span>Races</span></div>
+        <div><b>${finished}</b><span>Marathons</span></div>
+        <div><b>${current}</b><span>Day streak</span></div>
         <div><b>${best}</b><span>Best streak</span></div>
       </div>
-      <h3>Scores</h3>
-      ${scored.length ? `<div class="bars">${bands.map((b, i) => `
-        <div class="bar-row"><span>${b[2]}</span><div class="bar-track"><div class="bar-fill" style="width:${(counts[i] / biggest) * 100}%"></div></div><b>${counts[i]}</b></div>`).join("")}</div>`
-        : `<p class="muted">Finish today's quiz to start your stats.</p>`}
-      <p class="muted">Best score: ${top.toLocaleString("en-GB")}. Joker: ${jokers.length ? `won ${jokerWins} of ${jokers.length}` : "not played yet"}.</p>
-      <p class="muted small">Stats are saved on this device.</p>
+      <h3>How far you got</h3>
+      ${raced.length ? `<div class="bars">${bands.map((b, i) => `
+        <div class="bar-row"><span>${esc(b.label)}</span><div class="bar-track"><div class="bar-fill" style="width:${(counts[i] / biggest) * 100}%"></div></div><b>${counts[i]}</b></div>`).join("")}</div>`
+        : `<p class="muted">Finish today's race to start your log.</p>`}
+      <p class="muted">Furthest: ${furthestLabel && furthest > 0 ? `${esc(furthestLabel.label)} (${furthest.toFixed(1)} km)` : "not yet"}. Best marathon time: ${pb ?? "not yet"}.${aliens ? ` Alien days: ${aliens} 👽.` : ""} Joker: ${jokers.length ? `won ${jokerWins} of ${jokers.length}` : "not played yet"}.</p>
+      <p class="muted small">Your log is saved on this device.</p>
       <button class="primary" id="close-stats">Close</button>
     </div>`;
   dialog.querySelector("#close-stats").onclick = () => dialog.close();
   dialog.showModal();
+}
+
+/* ---------- Course map ---------- */
+
+// A simplified Thames with the real shape of the route: out east to Woolwich, west to Tower Bridge at halfway,
+// back east round Canary Wharf, then west along the Embankment to The Mall. One curve per stretch between milestones.
+const STRETCHES = [
+  "M300 110 C 314 110, 322 100, 322 86",
+  "M322 86 C 322 70, 292 78, 262 96",
+  "M262 96 C 230 114, 190 76, 150 64",
+  "M150 64 C 160 40, 212 24, 238 38",
+  "M238 38 C 254 52, 204 60, 162 52 C 122 45, 100 40, 72 44",
+  "M72 44 C 52 46, 36 34, 22 24",
+];
+const LABELS = { Greenwich: [284, 122], Woolwich: [276, 72], "Cutty Sark": [204, 110], "Tower Bridge": [104, 80], "Canary Wharf": [236, 26], Embankment: [44, 60], "The Mall": [10, 14] };
+const MARKS = { Greenwich: [300, 110], Woolwich: [322, 86], "Cutty Sark": [262, 96], "Tower Bridge": [150, 64], "Canary Wharf": [238, 38], Embankment: [72, 44], "The Mall": [22, 24] };
+
+// Where the runner was last drawn, so each redraw moves on from there rather than from the start line
+let lastDot = [300, 110];
+
+function renderCourse(show) {
+  if (!show) { $course.innerHTML = ""; $mile.textContent = ""; return; }
+  const p = progress();
+  $mile.textContent = p.finished ? "Finished" : `${p.km.toFixed(1)} km`;
+  // Which stretch the runner is on, and how far along it
+  const seg = Math.min(STRETCHES.length - 1, MILESTONES.findIndex((m, i) => p.km < (MILESTONES[i + 1]?.km ?? Infinity)));
+  const a = MILESTONES[seg].km, b = MILESTONES[seg + 1].km;
+  const along = Math.min(1, Math.max(0, (p.km - a) / (b - a)));
+  $course.innerHTML = `
+    <div class="course">
+      <svg class="map" viewBox="0 0 330 124" role="img" aria-label="Route map: ${p.km.toFixed(1)} km run, next stop ${esc(p.nextStop?.place ?? "the finish")}">
+        <path class="land" d="M0 0h330v124H0z"/>
+        <path class="water" d="M-10 30 C 40 30, 60 58, 110 58 S 170 46, 200 60 S 236 112, 280 96 S 318 48, 340 56"/>
+        ${STRETCHES.map((d) => `<path class="route" d="${d}"/>`).join("")}
+        ${STRETCHES.map((d, i) => i < seg || p.finished ? `<path class="ran" d="${d}"/>` : i === seg ? `<path class="ran" id="ran-now" d="${d}"/>` : "").join("")}
+        ${MILESTONES.map((m) => {
+          const [x, y] = MARKS[m.place], [lx, ly] = LABELS[m.place];
+          return `<circle class="lm ${p.km >= m.km - 1e-9 ? "passed" : ""}" cx="${x}" cy="${y}" r="5"/><text x="${lx}" y="${ly}">${esc(m.place)}</text>`;
+        }).join("")}
+        <circle class="you" id="you" r="7" cx="${lastDot[0]}" cy="${lastDot[1]}"/>
+      </svg>
+    </div>
+    <div class="km-bar"><span><b>${p.km.toFixed(1)} km</b> run · ${fmt(p.right)} right</span><span>${p.finished ? "On The Mall" : `Next: ${esc(p.nextStop.place)}`}</span></div>`;
+  const now = document.getElementById("ran-now");
+  const dot = document.getElementById("you");
+  let target = MARKS["The Mall"];
+  if (!p.finished && now) {
+    const len = now.getTotalLength();
+    now.style.strokeDasharray = `${(along * len).toFixed(1)} ${len.toFixed(1)}`;
+    const pt = now.getPointAtLength(along * len);
+    target = [Number(pt.x.toFixed(1)), Number(pt.y.toFixed(1))];
+  }
+  // Move on the next frame so the step from the last position animates
+  requestAnimationFrame(() => { dot.setAttribute("cx", target[0]); dot.setAttribute("cy", target[1]); });
+  lastDot = target;
 }
 
 /* ---------- Screens ---------- */
@@ -187,7 +313,9 @@ function render() {
   stopClock();
   clearInterval(countdownTimer);
   renderToolbar();
-  if (state.round >= quiz.rounds.length) return renderResults();
+  const finishedQuiz = state.round >= quiz.rounds.length;
+  renderCourse(!finishedQuiz);
+  if (finishedQuiz) return renderResults();
   const round = quiz.rounds[state.round];
   if (state.q === -1) return renderRoundIntro(round);
   const q = round.questions[state.q];
@@ -195,10 +323,7 @@ function render() {
   renderQuestion(round, q);
 }
 
-function lineBadge(r) {
-  const l = line(r);
-  return `<span class="line-badge" style="--line:${l.colour}">${esc(l.name)}</span>`;
-}
+const legBadge = (r) => `<span class="leg-badge" style="--leg:${legColour(r)}">Leg ${r + 1} · ${esc(quiz.rounds[r].name)}</span>`;
 
 // The joker box offered before the next question, while the joker is unused
 function jokerBox() {
@@ -207,7 +332,7 @@ function jokerBox() {
     <label class="joker-toggle" for="joker">
       <input type="checkbox" id="joker">
       <span><strong>Play my joker on the next question</strong>
-      Get it right for double points. Get it wrong, or run out of time, and lose ${JOKER_PENALTY} points. One joker per quiz.</span>
+      Get it right for double points. Get it wrong, or run out of time, and lose ${JOKER_PENALTY} points. One joker per race.</span>
     </label>`;
 }
 const takeJoker = (r, i) => { if (document.getElementById("joker")?.checked) state.joker = keyOf(r, i); };
@@ -218,25 +343,28 @@ function renderRoundIntro(round) {
     general: "Ten questions. Today's mix gets tougher as you go.",
     picture: "Five pictures. The clock starts once each picture appears.",
     music: "Five songs. Tap play to start the song, and the clock. Type the song title.",
-    rare: "One open question with lots of right answers. Any correct answer scores, but the rarer it is, the closer you get to central London: obvious answers are out in Zone 6 (10 points), the rarest are in Zone 1 (100 points). You have 30 seconds and one answer.",
+    rare: "One open question with lots of right answers. Any correct answer scores, but the rarer it is, the better your rank: from Spectator (10 points) up to Elite (100 points). You have 30 seconds and one answer.",
   }[round.id];
   const d = quiz.difficulty;
   const rare = round.id === "rare";
+  const first = r === 0;
+  const c = costume();
   $screen.innerHTML = `
-    <div class="card round-intro" style="--line:${line(r).colour}">
-      <p class="eyebrow">Round ${r + 1} of ${quiz.rounds.length}${r === 0 && d ? ` · ${esc(d.day)}: ${esc(d.label)}` : ""}</p>
-      ${lineBadge(r)}
+    <div class="card round-intro" style="--leg:${legColour(r)}">
+      <p class="eyebrow">${first ? `Start line${d ? ` · ${esc(d.day)}: ${esc(d.label)}` : ""}` : "Water station"}</p>
+      ${legBadge(r)}
       <h2>${esc(round.name)}</h2>
       <p>${blurb}</p>
-      ${rare ? "" : `
+      ${first ? `
         <ul class="rules">
-          <li><strong>Type your answer</strong> for up to ${MAX_POINTS} points. The points fall as the ${TIME_LIMIT}-second clock runs down.</li>
-          <li>Stuck? <strong>Show the options</strong> for half points.</li>
-          <li>Answer correctly in a row to build a <strong>streak bonus</strong>: ×1.2, ×1.5, then ×2.</li>
-        </ul>`}
-      ${r === 0 && d ? `<p class="difficulty">Questions get harder through the week. Monday is gentle; Sunday is brutal.</p>` : ""}
+          <li><strong>Every right answer takes you further</strong> along the London Marathon route. Get 95% right to finish. Get them all and you're not human.</li>
+          <li><strong>Type your answer</strong> for up to ${MAX_POINTS} points. The points fall as the ${TIME_LIMIT}-second clock runs down. Stuck? Show the options for half points.</li>
+          <li>Answer correctly in a row to build your <strong>pace</strong>: ×1.2, ×1.5, then ×2. Your points become your finish time.</li>
+        </ul>
+        ${d ? `<p class="difficulty">The course gets harder through the week. Monday is gentle; Sunday is brutal.</p>` : ""}
+        <div class="costume"><div class="ava" aria-hidden="true">${c.icon}</div><span>Today you're running as <b>${esc(c.name)}</b>.</span></div>` : ""}
       ${rare ? "" : jokerBox()}
-      <button class="primary" id="go">Start round</button>
+      <button class="primary" id="go">${first ? "Start running" : "Set off"}</button>
     </div>`;
   document.getElementById("go").onclick = () => {
     if (!rare) takeJoker(r, 0);
@@ -244,21 +372,6 @@ function renderRoundIntro(round) {
     save();
     render();
   };
-}
-
-function stations(r, done) {
-  const total = quiz.rounds[r].questions.length;
-  const passed = state.q + (done ? 1 : 0);
-  const dots = Array.from({ length: total }, (_, i) => {
-    const left = total === 1 ? 50 : (i / (total - 1)) * 100;
-    const cls = i < passed ? "on" : i === state.q ? "here" : "";
-    return `<span class="${cls}" style="left:${left}%"></span>`;
-  }).join("");
-  return `
-    <div class="tube-line" style="--line:${line(r).colour}" role="img" aria-label="Question ${state.q + 1} of ${total}">
-      <div class="track" style="--done:${(Math.max(0, passed - 1) / Math.max(1, total - 1)) * 100}%"></div>${dots}
-    </div>
-    <div class="stops"><span>${esc(quiz.rounds[r].name)}</span><span>Score ${totals().raw.toLocaleString("en-GB")}</span><span>Stop ${state.q + 1} of ${total}</span></div>`;
 }
 
 function clockHtml(q, key, waiting) {
@@ -281,6 +394,12 @@ function target(q) {
     return { answer: title(answer), wrong: wrong.map(title), alts: [answer], prompt: "Type the song title" };
   }
   return { answer, wrong, alts: q.alts ?? [], prompt: q.type === "picture" ? "Type what you can see" : "Type your answer" };
+}
+
+// A cardboard sign from the crowd, reacting to the last answer
+function crowdSign(key, a) {
+  const kind = a.mode === "timeout" ? "timeout" : !a.correct ? "wrong" : a.mode === "options" ? "options" : "right";
+  return `<div class="sign pop" role="status">${esc(pick(SIGNS[kind], `${quiz.date}|${key}`))}</div>`;
 }
 
 function renderQuestion(round, q) {
@@ -315,7 +434,7 @@ function renderQuestion(round, q) {
   let verdict = "";
   if (done) {
     const how = done.mode === "options" ? " (half points for using the options)" : "";
-    const bonus = done.correct && done.mult > 1 ? ` Streak ×${done.mult}.` : "";
+    const bonus = done.correct && done.mult > 1 ? ` Pace ×${done.mult}.` : "";
     verdict = done.correct
       ? `Correct, +${done.points}${isJoker ? " with your joker" : ""} in ${done.secs.toFixed(1)}s${how}.${bonus}`
       : `${done.mode === "timeout" ? "Out of time" : "Not quite"}. The answer was ${esc(q.options[q.answerIndex])}.${isJoker ? ` Joker lost: −${JOKER_PENALTY}.` : ""}`;
@@ -332,18 +451,18 @@ function renderQuestion(round, q) {
       : `<form class="type-form" id="type-form" autocomplete="off">
            <label class="visually-hidden" for="guess">${t.prompt}</label>
            <input id="guess" type="text" placeholder="${t.prompt}" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="go" ${waiting ? "disabled" : ""}>
-           <button class="primary" type="submit" ${waiting ? "disabled" : ""}>Answer</button>
+           <button class="primary" type="submit" ${waiting ? "disabled" : ""}>Go</button>
          </form>
          ${guesses.length ? `<p class="guesses">Not ${guesses.map((g) => `<s>${esc(g)}</s>`).join(", ")}. Try again.</p>` : ""}
          <button class="link show-options" id="show-options" ${waiting ? "disabled" : ""}>Show the options (half points)</button>`;
 
   $screen.innerHTML = `
-    ${stations(r, done)}
-    <div class="card" style="--line:${line(r).colour}">
+    ${done ? crowdSign(key, done) : ""}
+    <div class="card" style="--leg:${legColour(r)}">
       <div class="q-head">
-        ${q.category ? `<span class="category">${esc(q.category)}</span>` : `<span></span>`}
+        <span class="category">${q.category ? esc(q.category) : `${esc(round.name)} · ${state.q + 1} of ${total}`}</span>
         <span class="pills">
-          ${!done && run > 0 ? `<span class="streak-pill">Streak ×${mult}</span>` : ""}
+          ${!done && run > 0 ? `<span class="streak-pill">Pace ×${mult}</span>` : ""}
           ${isJoker ? `<span class="joker-pill${done && !done.correct ? " lost" : ""}">Joker</span>` : ""}
         </span>
       </div>
@@ -356,7 +475,7 @@ function renderQuestion(round, q) {
         <div class="fact ${done.correct ? "" : "missed"}"><strong>${verdict}</strong>
           ${q.year ? ` (${q.year})` : ""} ${esc(q.fact ?? "")}</div>
         ${!lastInRound ? jokerBox() : ""}
-        <button class="primary" id="next">${!lastInRound ? "Next stop" : nextIsRare ? "Change for the Rare Answer line" : !lastOverall ? "Change for the next line" : "End of the line: see results"}</button>` : ""}
+        <button class="primary" id="next">${!lastInRound ? "Keep running" : nextIsRare ? "On to the final leg" : !lastOverall ? "On to the water station" : "Run for the line"}</button>` : ""}
     </div>`;
 
   const on = (id, fn) => { const el = document.getElementById(id); if (el) el.onclick = fn; };
@@ -485,14 +604,14 @@ function finish(q, key, { correct, mode, choice, text = null }) {
   if (keepPlaying) audio.play().catch(() => {});
 }
 
-/* ---------- Rare Answer round ---------- */
+/* ---------- Rare Answer leg ---------- */
+
+const tierChip = (zone) => `<span class="tier-chip" data-zone="${zone}">${TIERS[zone]}</span>`;
 
 function renderRare(q) {
   const r = state.round;
   const key = keyOf(r, state.q);
   const done = state.answers[key];
-  const lastOverall = r + 1 >= quiz.rounds.length;
-  const zoneLabel = (z) => `Zone ${z}`;
 
   let body;
   if (!done) {
@@ -502,33 +621,33 @@ function renderRare(q) {
       <form class="type-form" id="rare-form" autocomplete="off">
         <label class="visually-hidden" for="guess">Your answer</label>
         <input id="guess" type="text" placeholder="Your answer" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="go">
-        <button class="primary" type="submit">Lock it in</button>
+        <button class="primary" type="submit">Lock in</button>
       </form>
-      <p class="muted small">One answer only. The rarer it is, the more it scores.</p>`;
+      <p class="muted small">One answer only. The rarer it is, the better your rank.</p>`;
   } else {
-    const byZone = [1, 2, 3, 4, 5, 6].map((z) => ({ z, list: q.answers.filter((a) => a.zone === z) })).filter((x) => x.list.length);
+    const byTier = [1, 2, 3, 4, 5, 6].map((z) => ({ z, list: q.answers.filter((a) => a.zone === z) })).filter((x) => x.list.length);
     const verdict = done.mode === "timeout"
       ? "Out of time."
       : done.correct
-        ? `${esc(done.match)}: <span class="zone-chip" data-zone="${done.zone}">${zoneLabel(done.zone)}</span> +${done.points}`
+        ? `${esc(done.match)}: ${tierChip(done.zone)} +${done.points}`
         : `"${esc(done.text)}" isn't on our list.`;
     body = `
       <div class="question">${esc(q.question)}</div>
       <div class="fact ${done.correct ? "" : "missed"}"><strong>${verdict}</strong></div>
-      <h3 class="zones-title">Every answer, by zone</h3>
+      <h3 class="zones-title">Every answer, by rank</h3>
       <div class="zones">
-        ${byZone.map(({ z, list }) => `
+        ${byTier.map(({ z, list }) => `
           <div class="zone-row">
-            <span class="zone-chip" data-zone="${z}">${zoneLabel(z)}</span>
+            <span>${tierChip(z)}</span>
             <span class="zone-answers">${list.map((a) => `<span class="${done.match === a.name ? "picked" : ""}">${esc(a.name)}</span>`).join(", ")}</span>
           </div>`).join("")}
       </div>
-      <button class="primary" id="next">${lastOverall ? "End of the line: see results" : "Next"}</button>`;
+      <button class="primary" id="next">Run for the line</button>`;
   }
 
   $screen.innerHTML = `
-    ${stations(r, done)}
-    <div class="card rare-card" style="--line:${line(r).colour}">
+    ${done ? crowdSign(key, done.correct ? { ...done, mode: "typed" } : done) : ""}
+    <div class="card" style="--leg:${legColour(r)}">
       <div class="q-head"><span class="category">Rare Answer</span><span></span></div>
       ${body}
     </div>`;
@@ -568,9 +687,9 @@ function next() {
   render();
 }
 
-/* ---------- Results ---------- */
+/* ---------- The finish ---------- */
 
-// Time until the next quiz at midnight UK time
+// Time until the next race at midnight UK time
 function untilMidnightUK() {
   const parts = Object.fromEntries(new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/London", hour: "numeric", minute: "numeric", second: "numeric", hourCycle: "h23" })
     .formatToParts(new Date()).map((p) => [p.type, Number(p.value)]));
@@ -590,11 +709,11 @@ function renderResults() {
   const { rounds, got } = totals();
   const { current } = streaks();
   const j = jokerResult();
-  const normal = orderedKeys().filter(({ q }) => !isRare(q));
-  const right = normal.filter(({ key }) => state.answers[key]?.correct);
-  const typedRight = right.filter(({ key }) => state.answers[key].mode === "typed").length;
-  const bestRun = (() => { let run = 0, best = 0; for (const { key } of normal) { run = state.answers[key]?.correct ? run + 1 : 0; best = Math.max(best, run); } return best; })();
+  const p = progress();
+  const time = raceTime(got, p.alien);
+  const c = costume();
   const rareAnswer = orderedKeys().filter(({ q }) => isRare(q)).map(({ key }) => state.answers[key])[0];
+  const toGo = Math.max(0, Math.ceil((FINISH_AT * p.total - p.right) * 2) / 2);
 
   // Green: typed and right. Yellow: right using the options. Red: wrong or out of time.
   const grid = quiz.rounds
@@ -607,35 +726,77 @@ function renderResults() {
       }).join("");
     })
     .join("\n");
-  const rareLine = rareAnswer ? (rareAnswer.correct ? `🚇 Rare answer: Zone ${rareAnswer.zone}` : "🚇 Rare answer: missed") : "";
-  const jokerLine = j ? `🃏 Joker ${j.won ? `+${j.points}` : `−${JOKER_PENALTY}`}` : "";
   const d = quiz.difficulty;
   const shortDate = new Date(quiz.date + "T12:00:00").toLocaleDateString("en-GB", { day: "numeric", month: "short" });
-  const link = location.origin + location.pathname;
+  const headline = p.alien ? "👽 Not of this Earth" : p.finished ? "🏅 Marathon finished" : `🏃 ${p.reached.label} · ${p.reached.place}`;
   const share = [
-    `The Daily Quiz · ${shortDate}${d ? ` (${d.label})` : ""}`,
-    `${got.toLocaleString("en-GB")} points${current > 1 ? ` · 🔥 ${current}-day streak` : ""}`,
-    grid, rareLine, jokerLine, link,
+    `Not a Sprint · ${shortDate}${d ? ` (${d.label})` : ""}`,
+    `${headline} · ${time}`,
+    `${fmt(got)} points · ran as ${c.name} ${c.icon}${current > 1 ? ` · 🔥 ${current}-day streak` : ""}`,
+    grid,
+    rareAnswer?.correct ? `Rare answer: ${TIERS[rareAnswer.zone]}` : "",
+    j ? `🃏 Joker ${j.won ? `+${j.points}` : `−${JOKER_PENALTY}`}` : "",
+    location.origin + location.pathname,
   ].filter(Boolean).join("\n");
 
-  $screen.innerHTML = `
-    <div class="card results">
-      <p class="eyebrow">End of the line${d ? ` · ${esc(d.day)}: ${esc(d.label)}` : ""}</p>
-      <div class="score-big">${got.toLocaleString("en-GB")}<small> points</small></div>
-      <p class="muted small">${right.length} of ${normal.length} right (${typedRight} typed). Best run: ${bestRun} in a row.</p>
-      <ul class="round-scores">
-        ${quiz.rounds.map((round, r) => {
-          const extra = round.id === "rare" && rareAnswer?.correct ? ` <span class="zone-chip" data-zone="${rareAnswer.zone}">Zone ${rareAnswer.zone}</span>` : "";
-          return `<li style="--line:${line(r).colour}"><span class="dot"></span><span class="name">${esc(round.name)}${extra}</span><strong>${rounds[r].got.toLocaleString("en-GB")}</strong></li>`;
-        }).join("")}
-        ${j ? `<li><span class="joker-pill${j.won ? "" : " lost"}">Joker</span><span class="name">${j.won ? "Doubled" : "Lost"}</span><strong>${j.won ? "✓" : `−${JOKER_PENALTY}`}</strong></li>` : ""}
-      </ul>
-      <div class="grid">${grid}</div>
-      <div class="rank" id="rank" ${accountsEnabled() ? "" : "hidden"}></div>
-      <div class="streak-box">${current > 0 ? `<b>${current}</b> day streak. Come back tomorrow to keep it going.` : ""}</div>
-      <div class="next-quiz">Next quiz in <span id="countdown"></span></div>
-      <button class="primary" id="share">Share result</button>
-    </div>`;
+  const splits = `
+    <ul class="splits">
+      ${quiz.rounds.map((round, r) => {
+        const extra = round.id === "rare" && rareAnswer?.correct ? ` ${tierChip(rareAnswer.zone)}` : "";
+        return `<li style="--leg:${legColour(r)}"><span class="dot"></span><span class="name">${esc(round.name)}${extra}</span><b>${fmt(rounds[r].got)}</b></li>`;
+      }).join("")}
+      ${j ? `<li><span class="joker-pill${j.won ? "" : " lost"}">Joker</span><span class="name">${j.won ? "Doubled" : "Lost"}</span><b>${j.won ? "✓" : `−${JOKER_PENALTY}`}</b></li>` : ""}
+    </ul>`;
+  const footer = `
+    <div class="rank" id="rank" ${accountsEnabled() ? "" : "hidden"}></div>
+    <div class="streak-box">${current > 0 ? `<b>${current}</b> day streak. Same time tomorrow?` : ""}</div>
+    <div class="next-quiz">Next race in <span id="countdown"></span></div>
+    <button class="primary" id="share">Share my race</button>`;
+
+  if (p.alien) {
+    $screen.innerHTML = `
+      <div class="alien">
+        <div class="stars" aria-hidden="true"></div>
+        <div class="ufo" aria-hidden="true"><div class="dome"></div><div class="saucer"></div><div class="lights"><i></i><i></i><i></i><i></i></div></div>
+        <div class="beam" aria-hidden="true">${c.icon}</div>
+        <span class="pill">${p.total} of ${p.total} right</span>
+        <h2>Not of<br>this Earth</h2>
+        <div class="race-time"><div class="t">${time}</div></div>
+        <p>A perfect race, under the 2-hour barrier. The crowd on The Mall has questions.</p>
+        <div class="sign left" style="margin:0 auto 30px">Are you even human?</div>
+        ${splits}
+        <div class="grid">${grid}</div>
+        ${footer}
+      </div>`;
+  } else {
+    const medalTitle = p.finished ? "42.2K" : p.km > 0 ? (p.reached.short ?? p.reached.label) : "DNF";
+    $screen.innerHTML = `
+      <div class="sign">${esc(p.finished ? "You absolute legend" : pick(["So close!", "Proud of you, stranger", "Next time, the Mall", "Legs of steel"], quiz.date))}</div>
+      <div class="finish">
+        <div class="label">${p.finished ? "You finished on The Mall" : p.km > 0 ? `You reached ${esc(p.reached.place)}` : "You didn't make it past the start"} · ${fmt(p.right)} of ${p.total} right</div>
+        <div class="medal-row">
+          <div class="ribbon" aria-hidden="true"></div>
+          <div class="medal ${p.finished ? "" : "none"}"><div><b>${esc(medalTitle)}</b><small>${p.finished ? "Marathon finisher" : `${p.km.toFixed(1)} km`}</small></div></div>
+          <div class="ribbon" aria-hidden="true"></div>
+        </div>
+        <div class="race-time">
+          <div class="t">${time}</div>
+          <p>${p.finished ? "Your finish time" : "Your time on the course"} (${fmt(got)} points).${p.finished ? "" : ` ${toGo} more right and you'd have finished.`}</p>
+        </div>
+        ${splits}
+        <div class="ladder" aria-label="Distances">
+          ${["Alien", ...MILESTONES.slice(1).reverse().map((m) => m.label)].map((label, i) => {
+            const m = i === 0 ? null : MILESTONES.slice(1).reverse()[i - 1];
+            const isYou = m ? (p.reached === m && !p.alien) : p.alien;
+            const need = m ? `${Math.ceil((m.km / MARATHON_KM) * FINISH_AT * 100)}%` : "100%";
+            return `<div class="${isYou ? "you" : ""}"><span>${i === 0 ? "👽 Alien" : `${esc(label)} · ${esc(m.place)}`}</span><span>${need}</span></div>`;
+          }).join("")}
+        </div>
+        <div class="grid">${grid}</div>
+        <div class="costume"><div class="ava" aria-hidden="true">${c.icon}</div><span>You ran as <b>${esc(c.name)}</b>.</span></div>
+        ${footer}
+      </div>`;
+  }
   renderCountdown();
   countdownTimer = setInterval(renderCountdown, 1000);
   showRank(got, rounds);
@@ -651,14 +812,14 @@ async function showRank(got, rounds) {
   const box = document.getElementById("rank");
   if (!box || !accountsEnabled()) return;
   if (!signedIn()) {
-    box.innerHTML = `<p>See how you rank against everyone else who played today.</p>
+    box.innerHTML = `<p>See how you rank against everyone else who ran today.</p>
       <button class="secondary" id="rank-signup">Create a free account</button>`;
     document.getElementById("rank-signup").onclick = () => openAccountDialog("signup");
     return;
   }
-  box.innerHTML = `<p class="muted">Saving your score…</p>`;
+  box.innerHTML = `<p class="muted">Saving your time…</p>`;
   try {
-    // Highest possible score: every question instant at x2 streak, plus the joker and a Zone 6 rare answer
+    // Highest possible score: every question instant at x2 pace, plus the joker and an Elite rare answer
     const ceiling = orderedKeys().length * MAX_POINTS * 2 * 2;
     const detail = quiz.rounds.map((r, i) => ({ id: r.id, score: rounds[i].got }));
     const rank = await submitScore(quiz.date, got, ceiling, detail);
@@ -696,7 +857,7 @@ try {
   const d = quiz.difficulty;
   $dateLine.textContent = new Date(quiz.date + "T12:00:00").toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long", year: "numeric" })
     + (d ? ` · ${d.label}` : "") + (quiz.theme ? ` · ${quiz.theme}` : "");
-  // Testing: add ?reset to the address to restart today's quiz. Stats and streaks are kept.
+  // Testing: add ?reset to the address to restart today's race. Stats and streaks are kept.
   const params = new URLSearchParams(location.search);
   if (params.has("reset")) {
     try { localStorage.removeItem(`quiz:${quiz.date}`); } catch {}
@@ -709,6 +870,6 @@ try {
   realignAnswers();
   render();
 } catch (err) {
-  $screen.innerHTML = `<div class="card"><p>Today's quiz isn't ready yet. Try again in a few minutes.</p></div>`;
+  $screen.innerHTML = `<div class="card"><p>Today's race isn't ready yet. Try again in a few minutes.</p></div>`;
   console.error(err);
 }
