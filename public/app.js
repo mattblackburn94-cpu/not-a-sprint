@@ -12,7 +12,7 @@ import { isCorrect, findRare } from "./match.js";
 //
 // Distance
 // - How far you run depends on questions right (typed = 1, using the options = 1/2, the rare answer = 1).
-// - 95% right finishes the marathon. 100% right: you're an alien.
+// - 95% right finishes the marathon. 100% right: you're an alien (kept secret from players until it happens).
 // - Your points become a finish time: more points, faster time.
 const TIME_LIMIT = 25;
 const RARE_TIME_LIMIT = 30;
@@ -357,7 +357,7 @@ function renderRoundIntro(round) {
       <p>${blurb}</p>
       ${first ? `
         <ul class="rules">
-          <li><strong>Every right answer takes you further</strong> along the London Marathon route. Get 95% right to finish. Get them all and you're not human.</li>
+          <li><strong>Every right answer takes you further</strong> along the London Marathon route. Get 95% right to finish.</li>
           <li><strong>Type your answer</strong> for up to ${MAX_POINTS} points. The points fall as the ${TIME_LIMIT}-second clock runs down. Stuck? Show the options for half points.</li>
           <li>Answer correctly in a row to build your <strong>pace</strong>: ×1.2, ×1.5, then ×2. Your points become your finish time.</li>
         </ul>
@@ -785,11 +785,11 @@ function renderResults() {
         </div>
         ${splits}
         <div class="ladder" aria-label="Distances">
-          ${["Alien", ...MILESTONES.slice(1).reverse().map((m) => m.label)].map((label, i) => {
-            const m = i === 0 ? null : MILESTONES.slice(1).reverse()[i - 1];
-            const isYou = m ? (p.reached === m && !p.alien) : p.alien;
-            const need = m ? `${Math.ceil((m.km / MARATHON_KM) * FINISH_AT * 100)}%` : "100%";
-            return `<div class="${isYou ? "you" : ""}"><span>${i === 0 ? "👽 Alien" : `${esc(label)} · ${esc(m.place)}`}</span><span>${need}</span></div>`;
+          ${MILESTONES.slice(1).reverse().map((m) => {
+            // No percentages here, and no mention of the alien: a perfect race is a surprise
+            const isYou = p.reached === m;
+            const passed = p.km >= m.km - 1e-9;
+            return `<div class="${isYou ? "you" : ""}"><span>${esc(m.label)} · ${esc(m.place)}</span><span>${passed ? "✓" : ""}</span></div>`;
           }).join("")}
         </div>
         <div class="grid">${grid}</div>
