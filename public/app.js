@@ -482,6 +482,13 @@ function renderQuestion(round, q) {
   $screen.querySelectorAll("button.opt").forEach((b) => (b.onclick = () => answerOption(q, key, Number(b.dataset.i))));
   const form = document.getElementById("type-form");
   if (form) form.onsubmit = (e) => { e.preventDefault(); typedGuess(q, key); };
+  // Lock in a correct answer the moment it's typed, without pressing Go (wrong answers still need Go)
+  const guessInput = document.getElementById("guess");
+  if (guessInput) guessInput.addEventListener("input", () => {
+    const typed = guessInput.value.trim();
+    if (!typed || state.answers[key] || !state.started[key]) return;
+    if (isCorrect(typed, t.answer, t.wrong, t.alts)) finish(q, key, { correct: true, mode: "typed", choice: q.answerIndex, text: typed });
+  });
   on("show-options", () => { state.shown[key] = true; save(); render(); resumeSong(q); });
   on("next", () => {
     if (!lastInRound) takeJoker(r, state.q + 1);
