@@ -47,7 +47,7 @@ const allowance = (len) => (len >= 9 ? 2 : len >= 5 ? 1 : 0);
 // How well the typed text fits one target: 0 is perfect, higher is worse, Infinity is no match
 const numbers = (text) => text.split(" ").filter((w) => /^\d+$/.test(w)).sort().join(",");
 
-function fit(typed, target) {
+function fit(typed, target, exact = false) {
   const t = core(typed), g = core(target);
   if (!t || !g) return Infinity;
   // Numbers must match exactly: "Henry VI" is not "Henry VII", and 1066 is not 1067
@@ -57,21 +57,23 @@ function fit(typed, target) {
   }
   if (t === g || normalise(typed) === normalise(target)) return 0;
   const d = distance(t, g);
-  if (d <= allowance(g.length)) return d;
+  if (d <= (exact ? 0 : allowance(g.length))) return d;
   // Surname or last key word on its own: "Fleming" for "Alexander Fleming", "Severn" for "River Severn"
   const last = g.split(" ").at(-1);
   if (g.includes(" ") && last.length >= 4 && !/^\d+$/.test(last)) {
     const dl = distance(t, last);
-    if (dl <= allowance(last.length)) return 0.5 + dl;
+    if (dl <= (exact ? 0 : allowance(last.length))) return 0.5 + dl;
   }
   return Infinity;
 }
 
-const bestFit = (typed, targets) => Math.min(...targets.map((x) => fit(typed, x)));
+const bestFit = (typed, targets, exact) => Math.min(...targets.map((x) => fit(typed, x, exact)));
 
 // For a normal question: is the typed text the answer (or one of its alternatives)?
-export function isCorrect(typed, answer, wrongOptions = [], alts = []) {
-  const forAnswer = bestFit(typed, [answer, ...alts]);
+// With { exact: true } spelling slips aren't forgiven: used while the player is still typing,
+// so a half-typed answer isn't accepted early. Pressing Go uses the forgiving check.
+export function isCorrect(typed, answer, wrongOptions = [], alts = [], { exact = false } = {}) {
+  const forAnswer = bestFit(typed, [answer, ...alts], exact);
   if (forAnswer === Infinity) return false;
   // Reject if a wrong option fits at least as well ("Henry VIII" when the answer is "Henry VII")
   return wrongOptions.every((w) => fit(typed, w) > forAnswer);

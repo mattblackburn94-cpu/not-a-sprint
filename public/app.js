@@ -21,6 +21,7 @@ const MIN_POINTS = 10;
 const STREAK_STEPS = [1, 1.2, 1.5, 2];
 const JOKER_PENALTY = 100;
 const STATE_VERSION = 3;
+const AUTO_ACCEPT_PAUSE_MS = 600; // a correct answer locks in after this pause in typing
 const MARATHON_KM = 42.195;
 const FINISH_AT = 0.95; // share of questions right needed to finish
 
@@ -501,10 +502,17 @@ function renderQuestion(round, q) {
   if (form) form.onsubmit = (e) => { e.preventDefault(); typedGuess(q, key); };
   // Lock in a correct answer the moment it's typed, without pressing Go (wrong answers still need Go)
   const guessInput = document.getElementById("guess");
+  // Only once the full answer is spelled correctly and the player has paused typing for a moment,
+  // so it doesn't jump in early (e.g. "Henry VII" while they're typing "Henry VIII")
+  let autoTimer;
   if (guessInput) guessInput.addEventListener("input", () => {
-    const typed = guessInput.value.trim();
-    if (!typed || state.answers[key] || !state.started[key]) return;
-    if (isCorrect(typed, t.answer, t.wrong, t.alts)) finish(q, key, { correct: true, mode: "typed", choice: q.answerIndex, text: typed });
+    clearTimeout(autoTimer);
+    const typedAt = Date.now(); // score from the last keystroke, not from the end of the pause
+    autoTimer = setTimeout(() => {
+      const typed = guessInput.value.trim();
+      if (!typed || state.answers[key] || !state.started[key] || !document.body.contains(guessInput)) return;
+      if (isCorrect(typed, t.answer, t.wrong, t.alts, { exact: true })) finish(q, key, { correct: true, mode: "typed", choice: q.answerIndex, text: typed, at: typedAt });
+    }, AUTO_ACCEPT_PAUSE_MS);
   });
   on("show-options", () => { state.shown[key] = true; save(); render(); resumeSong(q); });
   on("next", () => {
@@ -610,10 +618,10 @@ function answerOption(q, key, choice) {
   finish(q, key, { correct: choice === q.answerIndex, mode: "options", choice, text: q.options[choice] });
 }
 
-function finish(q, key, { correct, mode, choice, text = null }) {
+function finish(q, key, { correct, mode, choice, text = null, at = null }) {
   if (state.answers[key]) return;
   stopClock();
-  const secs = elapsedFor(key);
+  const secs = at ? Math.min(TIME_LIMIT, (at - state.started[key]) / 1000) : elapsedFor(key);
   const { mult } = streakBefore(key);
   let points = 0;
   if (correct) {
