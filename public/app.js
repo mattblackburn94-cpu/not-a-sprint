@@ -21,7 +21,7 @@ const MIN_POINTS = 10;
 const STREAK_STEPS = [1, 1.2, 1.5, 2];
 const JOKER_PENALTY = 100;
 const STATE_VERSION = 3;
-const AUTO_ACCEPT_PAUSE_MS = 600; // a correct answer locks in after this pause in typing
+const AUTO_ACCEPT_PAUSE_MS = 250; // a correct answer locks in after this pause in typing
 const MARATHON_KM = 42.195;
 const FINISH_AT = 0.95; // share of questions right needed to finish
 
