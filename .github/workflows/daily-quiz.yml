@@ -17,7 +17,7 @@ permissions:
   pages: write
   id-token: write
 
-concurrency: { group: daily-quiz, cancel-in-progress: false }
+concurrency: { group: not-a-sprint, cancel-in-progress: false }
 
 jobs:
   build:
@@ -33,8 +33,8 @@ jobs:
         run: npm run generate -- ${{ inputs.rebuild && '--force' || '' }}
       - name: Commit quiz
         run: |
-          git config user.name "daily-quiz-bot"
-          git config user.email "daily-quiz-bot@users.noreply.github.com"
+          git config user.name "not-a-sprint-bot"
+          git config user.email "not-a-sprint-bot@users.noreply.github.com"
           git add public/quizzes generator/*.json
           git diff --cached --quiet || git commit -m "Quiz for $(TZ=Europe/London date +%F)"
           git pull --rebase origin main

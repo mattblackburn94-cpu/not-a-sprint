@@ -1,7 +1,7 @@
 {
-  "name": "daily-quiz",
+  "name": "not-a-sprint",
   "version": "1.0.0",
-  "description": "UK-leaning daily quiz: general knowledge, picture and music intro rounds",
+  "description": "Not a Sprint: a UK daily quiz run as the London Marathon",
   "scripts": {
     "generate": "node generator/from-bank.mjs",
     "generate:ai": "node generator/generate.mjs",

@@ -1,4 +1,4 @@
-# category|question|answer|wrong 1|wrong 2|wrong 3|fact (optional)
+# category|question|answer|wrong 1|wrong 2|wrong 3|fact (optional)|also accept (optional, separated by /)
 Geography|What is the capital of Wales?|Cardiff|Swansea|Newport|Wrexham|Cardiff was officially named the capital in 1955.
 Geography|What is the capital of Northern Ireland?|Belfast|Derry|Armagh|Newry|Belfast's shipyards built the Titanic.
 Geography|What is the capital of Scotland?|Edinburgh|Glasgow|Aberdeen|Stirling|
@@ -12,51 +12,51 @@ Geography|Which county is nicknamed "God's Own County"?|Yorkshire|Cornwall|Devon
 Geography|Land's End is in which county?|Cornwall|Devon|Dorset|Somerset|
 Geography|Which island lies just off the coast of Hampshire?|Isle of Wight|Isle of Man|Anglesey|Lundy|
 Geography|Which city is nicknamed "the Steel City"?|Sheffield|Middlesbrough|Rotherham|Newport|
-Geography|Which of these is not part of the United Kingdom?|Republic of Ireland|Scotland|Wales|Northern Ireland|
+Geography|Which country shares the island of Ireland with Northern Ireland but is not part of the UK?|Republic of Ireland|Scotland|Wales|Isle of Man||Ireland/Eire/Southern Ireland
 Geography|What is the longest river in Scotland?|River Tay|River Clyde|River Spey|River Tweed|
-Geography|Windermere is in which national park?|Lake District|Peak District|Yorkshire Dales|Northumberland|
+Geography|Windermere is in which national park?|Lake District|Peak District|Yorkshire Dales|Northumberland||The Lakes/Lakeland
 Food|Which cheese takes its name from a village in Somerset?|Cheddar|Stilton|Wensleydale|Caerphilly|
-Food|What is the name for sausages baked in Yorkshire pudding batter?|Toad in the hole|Bubble and squeak|Spotted dick|Pigs in blankets|
-Food|What is a "bap"?|A bread roll|A type of biscuit|A cut of bacon|A cup of tea|
+Food|What is the name for sausages baked in Yorkshire pudding batter?|Toad in the hole|Bubble and squeak|Spotted dick|Pigs in blankets||Toad-in-the-hole/Toad in hole
+Food|Which sauce, first made in Worcester in the 1830s, is a key ingredient in a Bloody Mary?|Worcestershire sauce|HP Sauce|Tabasco|Branston|Lea & Perrins began selling it in 1837.|Worcester sauce/Worcestershire/Lea and Perrins
 Food|Which fruit is traditionally served with cream at Wimbledon?|Strawberries|Raspberries|Cherries|Blueberries|
 Food|Which crimped pastry is most associated with Cornwall?|Pasty|Sausage roll|Pork pie|Scotch egg|The Cornish pasty has had protected status since 2011.
 Food|Alongside potato, what is the main vegetable in bubble and squeak?|Cabbage|Carrot|Peas|Parsnip|
-Food|Which Welsh dish is a savoury cheese sauce poured over toast?|Welsh rarebit|Glamorgan sausage|Cawl|Laverbread|
+Food|Which Welsh dish is a savoury cheese sauce poured over toast?|Welsh rarebit|Glamorgan sausage|Cawl|Laverbread||Welsh rabbit/Rarebit
 Food|Which yeast extract spread has been made in Burton upon Trent since 1902?|Marmite|Bovril|Vegemite|Branston Pickle|
 Food|If someone offers you a "cuppa", what are you being offered?|Tea|Beer|Soup|Cake|
 TV|In which fictional town is Coronation Street set?|Weatherfield|Walford|Beckindale|Holby|
 TV|What is the name of the Doctor's time machine in Doctor Who?|TARDIS|DeLorean|Time Turner|Chronosphere|It stands for Time And Relative Dimension In Space.
-TV|Which baking competition takes place in a large tent?|The Great British Bake Off|MasterChef|Come Dine with Me|Ready Steady Cook|
+TV|Which baking competition takes place in a large tent?|The Great British Bake Off|MasterChef|Come Dine with Me|Ready Steady Cook||Bake Off/Great British Bake Off/GBBO
 TV|What colour is the Teletubby Tinky Winky?|Purple|Green|Yellow|Red|
 TV|In the Wallace and Gromit films, which character is the dog?|Gromit|Wallace|Feathers McGraw|Shaun|
 TV|In Only Fools and Horses, what is Del Boy's surname?|Trotter|Butcher|Fowler|Mitchell|
 TV|Which ITV quiz show pits contestants against "the Chaser"?|The Chase|Eggheads|Pointless|Tipping Point|
-TV|Whose catchphrase was "Nice to see you, to see you nice"?|Bruce Forsyth|Des O'Connor|Bob Monkhouse|Terry Wogan|
+TV|Whose catchphrase was "Nice to see you, to see you nice"?|Bruce Forsyth|Des O'Connor|Bob Monkhouse|Terry Wogan||Brucie
 TV|Which vet's books inspired All Creatures Great and Small?|James Herriot|Gerald Durrell|Bill Oddie|Chris Packham|James Herriot was the pen name of Alf Wight from Thirsk.
 Music|Which band were known as the Fab Four?|The Beatles|The Rolling Stones|The Who|The Kinks|
-Music|Which Spice Girl was known as Posh Spice?|Victoria Beckham|Geri Halliwell|Emma Bunton|Melanie Chisholm|
+Music|Which Spice Girl was known as Posh Spice?|Victoria Beckham|Geri Halliwell|Emma Bunton|Melanie Chisholm||Victoria/Victoria Adams
 Music|Which singer released the hit album "21" in 2011?|Adele|Amy Winehouse|Duffy|Florence Welch|
 Music|Which festival is held at Worthy Farm in Somerset?|Glastonbury|Reading|Download|Isle of Wight Festival|
 Music|Which band sang "Wonderwall"?|Oasis|Blur|Pulp|The Verve|
 Sport|How many players does each football team have on the pitch?|11|10|12|9|
 Sport|Which sport is played at Wimbledon?|Tennis|Cricket|Golf|Croquet|
-Sport|Which football club is nicknamed "the Red Devils"?|Manchester United|Liverpool|Arsenal|Nottingham Forest|
+Sport|Which football club is nicknamed "the Red Devils"?|Manchester United|Liverpool|Arsenal|Nottingham Forest||Man Utd/Man United/United
 Sport|Which football club plays at Anfield?|Liverpool|Everton|Manchester City|Leeds United|
 Sport|In darts, what is the highest possible score with three darts?|180|150|170|200|
 Sport|How many points is the black ball worth in snooker?|7|6|8|10|
 Sport|Which famous horse race is run at Aintree?|The Grand National|The Derby|The Gold Cup|The St Leger|
 Sport|Which country won the 1966 FIFA World Cup?|England|West Germany|Brazil|Portugal|
 Sport|What is the trophy contested by England and Australia in Test cricket?|The Ashes|The Calcutta Cup|The Wisden Trophy|The Webb Ellis Cup|
-Sport|In which sport do England and Scotland play for the Calcutta Cup?|Rugby union|Cricket|Polo|Hockey|
+Sport|In which sport do England and Scotland play for the Calcutta Cup?|Rugby union|Cricket|Polo|Hockey||Rugby
 Sport|How many legal balls are in an over in cricket?|6|5|8|10|
 Sport|Which city hosted the 2012 Summer Olympics?|London|Manchester|Birmingham|Glasgow|
 Sport|Which sport uses the terms "bunker" and "birdie"?|Golf|Tennis|Cricket|Badminton|
-History|Who was the first Tudor monarch?|Henry VII|Henry VIII|Elizabeth I|Richard III|
+History|Who was the first Tudor monarch?|Henry VII|Henry VIII|Elizabeth I|Richard III||Henry Tudor/Henry 7
 History|How many wives did Henry VIII have?|Six|Four|Five|Seven|
 History|In which year did the Great Fire of London happen?|1666|1066|1605|1702|
-History|What did Guy Fawkes plot to blow up in 1605?|The Houses of Parliament|The Tower of London|St Paul's Cathedral|Buckingham Palace|
+History|What did Guy Fawkes plot to blow up in 1605?|The Houses of Parliament|The Tower of London|St Paul's Cathedral|Buckingham Palace||Parliament/Palace of Westminster/Westminster
 History|Which liner sank on its maiden voyage in April 1912?|Titanic|Lusitania|Mary Rose|Britannic|
-History|Which monarch reigned for more than 70 years?|Elizabeth II|Victoria|Elizabeth I|George III|
+History|Which monarch reigned for more than 70 years?|Elizabeth II|Victoria|Elizabeth I|George III||Queen Elizabeth/Queen Elizabeth II/The Queen/Elizabeth 2
 History|Who was Prime Minister for most of the Second World War?|Winston Churchill|Neville Chamberlain|Clement Attlee|Anthony Eden|
 History|Which nurse was known as "the Lady with the Lamp"?|Florence Nightingale|Mary Seacole|Edith Cavell|Elizabeth Fry|
 History|Which ancient stone circle stands on Salisbury Plain?|Stonehenge|Avebury|Callanish|Castlerigg|
@@ -69,32 +69,32 @@ Science|Which planet is known as the Red Planet?|Mars|Jupiter|Venus|Mercury|
 Science|Who described the laws of motion and universal gravitation?|Isaac Newton|Charles Darwin|Michael Faraday|Galileo Galilei|
 Science|Which British naturalist wrote "On the Origin of Species"?|Charles Darwin|Alfred Russel Wallace|David Attenborough|Richard Owen|
 Science|At sea level, at what temperature in Celsius does water boil?|100|90|212|80|
-Science|Which gas do plants absorb from the air to make food?|Carbon dioxide|Oxygen|Nitrogen|Helium|
+Science|Which gas do plants absorb from the air to make food?|Carbon dioxide|Oxygen|Nitrogen|Helium||CO2
 Science|How many days are there in a leap year?|366|365|364|367|
 Nature|Which bird was voted Britain's national bird in a 2015 poll?|Robin|Wren|Blackbird|Barn owl|
 Nature|Which is the only venomous snake native to Britain?|Adder|Grass snake|Smooth snake|Slow worm|The slow worm is actually a legless lizard.
 Nature|Which tree produces acorns?|Oak|Ash|Beech|Elm|
 Language|In Cockney rhyming slang, what are "apples and pears"?|Stairs|Chairs|Shoes|Ears|
-Language|If you are "skint", what are you?|Out of money|Very tired|Drunk|Freezing cold|
-Language|What does it mean to be "chuffed"?|Pleased|Tired|Angry|Confused|
+Language|If you are "skint", what are you?|Out of money|Very tired|Drunk|Freezing cold||Broke/Poor/Penniless/Hard up/Short of money/No money/Out of cash
+Language|What does it mean to be "chuffed"?|Pleased|Tired|Angry|Confused||Happy/Delighted/Thrilled/Proud/Glad/Very pleased
 Language|What is a "brolly"?|An umbrella|A biscuit|A hat|A scarf|
-Language|What would someone from Newcastle mean by "canny"?|Nice or good|Clever|Mean|Small|
+Language|What would someone from Newcastle mean by "canny"?|Nice or good|Clever|Mean|Small||Nice/Good/Lovely/Pleasant/Great/Kind
 Literature|Who wrote the Harry Potter books?|J.K. Rowling|Roald Dahl|Philip Pullman|Terry Pratchett|
 Literature|Which author created Sherlock Holmes?|Arthur Conan Doyle|Agatha Christie|Charles Dickens|Wilkie Collins|
 Literature|Who wrote "Romeo and Juliet"?|William Shakespeare|Christopher Marlowe|Ben Jonson|John Milton|
-Literature|In which Roald Dahl book does Willy Wonka appear?|Charlie and the Chocolate Factory|Matilda|The BFG|James and the Giant Peach|
+Literature|In which Roald Dahl book does Willy Wonka appear?|Charlie and the Chocolate Factory|Matilda|The BFG|James and the Giant Peach||Chocolate Factory
 Literature|Which bear lives with the Brown family at 32 Windsor Gardens?|Paddington|Winnie-the-Pooh|Rupert|Fozzie|
 Literature|Who wrote "A Christmas Carol"?|Charles Dickens|Thomas Hardy|Jane Austen|Oscar Wilde|
 Transport|What colour are traditional London buses?|Red|Green|Yellow|Blue|
 Transport|Which London Underground line is shown in yellow on the Tube map?|Circle|Central|District|Jubilee|
-Transport|What is the name of the rail tunnel between England and France?|Channel Tunnel|Severn Tunnel|Dover Tunnel|Seikan Tunnel|
+Transport|What is the name of the rail tunnel between England and France?|Channel Tunnel|Severn Tunnel|Dover Tunnel|Seikan Tunnel||Eurotunnel/Chunnel
 Money|How many pence are there in a pound?|100|12|240|20|Before decimalisation in 1971 there were 240 pence in a pound.
-Culture|What is celebrated in the UK on 5 November?|Bonfire Night|St George's Day|Burns Night|Halloween|
+Culture|What is celebrated in the UK on 5 November?|Bonfire Night|St George's Day|Burns Night|Halloween||Guy Fawkes Night/Fireworks Night/Guy Fawkes
 Culture|Which poet is celebrated on Burns Night?|Robert Burns|Walter Scott|William Wallace|Robert the Bruce|
 Culture|Whose saint's day falls on 17 March?|St Patrick|St David|St Andrew|St George|
-Culture|Who is the patron saint of Wales?|St David|St Andrew|St Patrick|St George|
+Culture|Who is the patron saint of Wales?|St David|St Andrew|St Patrick|St George||Dewi Sant
 Culture|Which yellow flower is a national symbol of Wales?|Daffodil|Buttercup|Primrose|Sunflower|
 Culture|Which prickly plant is the national emblem of Scotland?|Thistle|Heather|Gorse|Holly|
-Film|Which fictional spy has the code number 007?|James Bond|Harry Palmer|George Smiley|Jason Bourne|
+Film|Which fictional spy has the code number 007?|James Bond|Harry Palmer|George Smiley|Jason Bourne||Bond/007
 Film|Which actor plays Mr Bean?|Rowan Atkinson|Hugh Laurie|Stephen Fry|John Cleese|
 Film|In which film does Hugh Grant play a Prime Minister who dances around Number 10?|Love Actually|Notting Hill|Four Weddings and a Funeral|About a Boy|

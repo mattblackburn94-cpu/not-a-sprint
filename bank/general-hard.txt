@@ -1,5 +1,5 @@
-# category|question|answer|wrong 1|wrong 2|wrong 3|fact (optional)
-Geography|What is the largest island in Scotland?|Lewis and Harris|Skye|Mull|Islay|
+# category|question|answer|wrong 1|wrong 2|wrong 3|fact (optional)|also accept (optional, separated by /)
+Geography|What is the largest island in Scotland?|Lewis and Harris|Skye|Mull|Islay||Lewis/Harris/Isle of Lewis/Lewis & Harris
 Geography|What is the deepest freshwater loch in the UK?|Loch Morar|Loch Ness|Loch Lomond|Wast Water|Loch Morar reaches a depth of about 310 metres.
 Geography|Which river forms part of the border between England and Scotland?|River Tweed|River Tyne|River Eden|River Wear|
 Geography|What is the highest mountain in England?|Scafell Pike|Helvellyn|Skiddaw|Cross Fell|
@@ -10,8 +10,8 @@ Geography|What was the Roman name for London?|Londinium|Eboracum|Camulodunum|Ver
 Geography|Which town, known as Camulodunum, was the first capital of Roman Britain?|Colchester|London|St Albans|York|
 Geography|Which stretch of water separates Anglesey from mainland Wales?|Menai Strait|Bristol Channel|Cardigan Bay|The Solent|
 Geography|Which is the largest county in England by area?|North Yorkshire|Cumbria|Devon|Lincolnshire|
-History|Who was the last Anglo-Saxon king of England to be crowned?|Harold Godwinson|Edward the Confessor|Æthelred|Cnut|
-History|Which English king was known as "the Unready"?|Æthelred|Edward|Edmund|Eadwig|The nickname means "badly advised", not unprepared.
+History|Who was the last Anglo-Saxon king of England to be crowned?|Harold Godwinson|Edward the Confessor|Æthelred|Cnut||Harold/Harold II/Harold 2
+History|Which English king was known as "the Unready"?|Æthelred|Edward|Edmund|Eadwig|The nickname means "badly advised", not unprepared.|Ethelred/Aethelred/Ethelred the Unready
 History|Which 1746 battle was the last pitched battle fought on British soil?|Culloden|Prestonpans|Sedgemoor|Falkirk|
 History|Who is the only British Prime Minister to have been assassinated?|Spencer Perceval|Robert Peel|Lord Liverpool|William Pitt the Younger|He was shot in the lobby of the House of Commons in 1812.
 History|Who is regarded as Britain's first and longest-serving Prime Minister?|Robert Walpole|William Pitt the Younger|Lord Liverpool|Margaret Thatcher|
@@ -20,12 +20,12 @@ History|What name is given to the 1819 massacre of protesters in Manchester?|Pet
 History|The Tolpuddle Martyrs came from which county?|Dorset|Somerset|Devon|Wiltshire|
 History|Which Lord Protector ruled England after the Civil War?|Oliver Cromwell|Thomas Cromwell|Thomas Fairfax|John Lambert|
 History|Which monarch was restored to the throne in 1660?|Charles II|James II|Charles I|William III|
-History|Which queen was nicknamed "Bloody Mary"?|Mary I|Mary, Queen of Scots|Mary II|Mary of Teck|
+History|Which queen was nicknamed "Bloody Mary"?|Mary I|Mary, Queen of Scots|Mary II|Mary of Teck||Mary Tudor/Mary 1
 History|Which king of Wessex is the only English monarch known as "the Great"?|Alfred|Æthelstan|Edgar|Egbert|
 History|In which year was the Battle of Agincourt?|1415|1346|1356|1485|
-History|Which plague reached England in 1348?|The Black Death|The Great Plague|Spanish flu|Sweating sickness|
+History|Which plague reached England in 1348?|The Black Death|The Great Plague|Spanish flu|Sweating sickness||Bubonic plague/The Plague/Plague
 History|Which suffragette died after running in front of the King's horse at the 1913 Derby?|Emily Wilding Davison|Emmeline Pankhurst|Sylvia Pankhurst|Annie Kenney|
-History|Which Welsh leader began a revolt against English rule in 1400?|Owain Glyndŵr|Llywelyn ap Gruffudd|Hywel Dda|Rhodri Mawr|
+History|Which Welsh leader began a revolt against English rule in 1400?|Owain Glyndŵr|Llywelyn ap Gruffudd|Hywel Dda|Rhodri Mawr||Owain Glyndwr/Owen Glendower/Glyndwr
 History|In which year was the Good Friday Agreement signed?|1998|1994|2001|1985|
 History|Which ship carried the Pilgrim Fathers from Plymouth in 1620?|Mayflower|Golden Hind|Endeavour|Bounty|
 Royalty|Who was the last monarch of the House of Stuart?|Anne|Mary II|James II|William III|
@@ -35,39 +35,39 @@ Science|Which British physicist discovered the electron in 1897?|J.J. Thomson|Er
 Science|Which English scientist identified hydrogen as an element in 1766?|Henry Cavendish|Joseph Priestley|Humphry Davy|John Dalton|
 Science|Who worked out the double-helix structure of DNA with Francis Crick in 1953?|James Watson|Linus Pauling|Frederick Sanger|Max Perutz|
 Science|Which Scottish physicist wrote the equations of electromagnetism?|James Clerk Maxwell|Lord Kelvin|Peter Higgs|John Logie Baird|
-Science|What is the name of the giant radio telescope at Jodrell Bank in Cheshire?|Lovell Telescope|Herschel Telescope|Hubble Telescope|Isaac Newton Telescope|
+Science|What is the name of the giant radio telescope at Jodrell Bank in Cheshire?|Lovell Telescope|Herschel Telescope|Hubble Telescope|Isaac Newton Telescope||Lovell
 Science|Which Victorian mathematician designed the Difference Engine?|Charles Babbage|Alan Turing|Ada Lovelace|George Boole|
-Science|Which Belfast-born scientist gives his name to the unit of absolute temperature?|Lord Kelvin|Anders Celsius|Daniel Fahrenheit|James Joule|
+Science|Which Belfast-born scientist gives his name to the unit of absolute temperature?|Lord Kelvin|Anders Celsius|Daniel Fahrenheit|James Joule||Kelvin/William Thomson
 Science|Which English physician described the circulation of the blood in 1628?|William Harvey|Edward Jenner|John Snow|Thomas Sydenham|
 Science|Who traced an 1854 cholera outbreak in Soho to a single water pump?|John Snow|Joseph Lister|William Harvey|Edwin Chadwick|
 Science|What is the chemical symbol for tin?|Sn|Ti|Tn|Si|It comes from the Latin "stannum".
 Food|Which cheese may, by law, only be made in Leicestershire, Derbyshire and Nottinghamshire?|Stilton|Red Leicester|Wensleydale|Double Gloucester|
 Food|Which fish is used for an Arbroath smokie?|Haddock|Mackerel|Herring|Cod|
 Food|Which Scottish soup is made with smoked haddock, potatoes and onions?|Cullen skink|Cock-a-leekie|Scotch broth|Partan bree|
-Food|What is a kipper?|A smoked herring|A smoked mackerel|A salted cod|A dried haddock|
+Food|What is a whole herring that has been split, salted and cold-smoked called?|Kipper|Rollmop|Arbroath smokie|Finnan haddie||Kippers
 Food|Which Derbyshire town is famous for its pudding?|Bakewell|Buxton|Matlock|Ashbourne|
-Food|In traditional British cooking, what is a faggot?|A meatball made with offal|A bread roll|A fish cake|A potato scone|
+Food|Which traditional British meatball, made with offal and served in gravy, shares its name with a bundle of sticks?|Faggot|Haslet|Rissole|Scotch egg||Faggots
 Food|Which county is home to stargazy pie, with fish heads poking through the crust?|Cornwall|Devon|Norfolk|Yorkshire|
 Food|Eccles cakes take their name from a town in which historic county?|Lancashire|Yorkshire|Cheshire|Cumberland|
 Food|What is the main ingredient of the Northumbrian dish pan haggerty?|Potatoes|Fish|Lamb|Oats|
-Food|In Northern Ireland, what is fadge?|Potato bread|Soda bread|Fruit loaf|Oatcake|
+Food|In Northern Ireland, what is fadge?|Potato bread|Soda bread|Fruit loaf|Oatcake||Potato farl/Potato cake/Tattie bread/Potato bread
 TV|Which actor played the first Doctor in Doctor Who?|William Hartnell|Patrick Troughton|Jon Pertwee|Tom Baker|
 TV|What was the first programme shown on Channel 4 when it launched in 1982?|Countdown|Brookside|The Tube|Treasure Hunt|
 TV|In which year was EastEnders first broadcast?|1985|1982|1988|1979|
 TV|Which comedian co-created and starred in "Phoenix Nights"?|Peter Kay|Steve Coogan|Johnny Vegas|Paddy McGuinness|
-TV|In Dad's Army, what is the name of the seaside town?|Walmington-on-Sea|Market Blandings|Little Whinging|Royston Vasey|
-TV|Which series featured the "Dead Parrot" sketch?|Monty Python's Flying Circus|The Goodies|Not the Nine O'Clock News|The Fast Show|
+TV|In Dad's Army, what is the name of the seaside town?|Walmington-on-Sea|Market Blandings|Little Whinging|Royston Vasey||Walmington
+TV|Which series featured the "Dead Parrot" sketch?|Monty Python's Flying Circus|The Goodies|Not the Nine O'Clock News|The Fast Show||Monty Python/Flying Circus
 TV|In the UK version of The Office, what is the name of the paper company?|Wernham Hogg|Dunder Mifflin|Reynholm Industries|Bowman's|
 TV|What was the name of the cartoon bull mascot on the darts game show Bullseye?|Bully|Dusty|Bertie|Spot|
 TV|Which TV chef first found fame as "The Naked Chef"?|Jamie Oliver|Gordon Ramsay|Hugh Fearnley-Whittingstall|Gary Rhodes|
 Music|Which band's original line-up included Syd Barrett?|Pink Floyd|The Kinks|Cream|Small Faces|
-Music|Which Manchester record label was co-founded by Tony Wilson?|Factory Records|Creation Records|Rough Trade|Stiff Records|
+Music|Which Manchester record label was co-founded by Tony Wilson?|Factory Records|Creation Records|Rough Trade|Stiff Records||Factory
 Music|Who composed the "Enigma Variations"?|Edward Elgar|Ralph Vaughan Williams|Benjamin Britten|Gustav Holst|
 Music|Who composed "The Planets" suite?|Gustav Holst|Edward Elgar|Benjamin Britten|Frederick Delius|
 Music|Which singer was born Reginald Dwight?|Elton John|Cliff Richard|David Bowie|Rod Stewart|
 Music|What was David Bowie's real surname?|Jones|Smith|Bolan|Davies|He was born David Robert Jones in Brixton in 1947.
-Music|Which charity single was the UK Christmas number one in 1984?|Do They Know It's Christmas?|Last Christmas|Merry Xmas Everybody|Fairytale of New York|
-Sport|Which is the oldest professional club in the Football League?|Notts County|Sheffield FC|Stoke City|Nottingham Forest|
+Music|Which charity single was the UK Christmas number one in 1984?|Do They Know It's Christmas?|Last Christmas|Merry Xmas Everybody|Fairytale of New York||Band Aid/Do They Know Its Christmas
+Sport|Which is the oldest professional club in the Football League?|Notts County|Sheffield FC|Stoke City|Nottingham Forest||Notts
 Sport|Who scored 501 not out for Warwickshire in 1994?|Brian Lara|Graeme Hick|Viv Richards|Sachin Tendulkar|
 Sport|Who was the first person to run a mile in under four minutes?|Roger Bannister|Sebastian Coe|Steve Ovett|Chris Chataway|He did it in 1954 at Iffley Road, Oxford.
 Sport|Which horse won the Grand National three times in the 1970s?|Red Rum|Shergar|Arkle|Desert Orchid|
@@ -75,22 +75,22 @@ Sport|In which year did England win the Rugby World Cup?|2003|1999|2007|2019|
 Sport|Who kicked the winning drop goal in the 2003 Rugby World Cup final?|Jonny Wilkinson|Martin Johnson|Jason Robinson|Will Greenwood|
 Sport|Which Scot won the 1999 Open at Carnoustie after Jean van de Velde's collapse?|Paul Lawrie|Colin Montgomerie|Sandy Lyle|Sam Torrance|
 Sport|Which Manchester boxer was nicknamed "the Hitman"?|Ricky Hatton|Joe Calzaghe|Naseem Hamed|Lennox Lewis|
-Sport|Who won heptathlon gold for Great Britain at London 2012?|Jessica Ennis|Denise Lewis|Katarina Johnson-Thompson|Kelly Holmes|
-Sport|Who won BBC Sports Personality of the Year in 2005, the year of the famous Ashes win?|Andrew Flintoff|Kevin Pietersen|Michael Vaughan|Steve Harmison|
-Sport|Which football club is nicknamed "the Canaries"?|Norwich City|Luton Town|Watford|Ipswich Town|
-Sport|Which football club is nicknamed "the Potters"?|Stoke City|Port Vale|Crewe Alexandra|Burnley|
+Sport|Who won heptathlon gold for Great Britain at London 2012?|Jessica Ennis|Denise Lewis|Katarina Johnson-Thompson|Kelly Holmes||Jessica Ennis-Hill/Jess Ennis
+Sport|Who won BBC Sports Personality of the Year in 2005, the year of the famous Ashes win?|Andrew Flintoff|Kevin Pietersen|Michael Vaughan|Steve Harmison||Freddie Flintoff/Freddie/Flintoff
+Sport|Which football club is nicknamed "the Canaries"?|Norwich City|Luton Town|Watford|Ipswich Town||Norwich
+Sport|Which football club is nicknamed "the Potters"?|Stoke City|Port Vale|Crewe Alexandra|Burnley||Stoke
 Sport|At which stadium does Scotland play home rugby union internationals?|Murrayfield|Hampden Park|Ibrox|Pittodrie|
 Literature|Who wrote "Brighton Rock"?|Graham Greene|Evelyn Waugh|George Orwell|Ian McEwan|
-Literature|What was George Orwell's real name?|Eric Blair|Hugh Morgan|Arthur Lane|Ernest Wright|
-Literature|Which novelist wrote "Middlemarch" under a male pen name?|George Eliot|Currer Bell|Acton Bell|Ellis Bell|Her real name was Mary Ann Evans.
-Literature|Which novel opens "It was a bright cold day in April, and the clocks were striking thirteen"?|Nineteen Eighty-Four|Brave New World|Animal Farm|The Day of the Triffids|
+Literature|What was George Orwell's real name?|Eric Blair|Hugh Morgan|Arthur Lane|Ernest Wright||Eric Arthur Blair
+Literature|Which novelist wrote "Middlemarch" under a male pen name?|George Eliot|Currer Bell|Acton Bell|Ellis Bell|Her real name was Mary Ann Evans.|Eliot
+Literature|Which novel opens "It was a bright cold day in April, and the clocks were striking thirteen"?|Nineteen Eighty-Four|Brave New World|Animal Farm|The Day of the Triffids||1984/Nineteen Eighty Four
 Literature|Thomas Hardy's "Wessex" is largely based on which county?|Dorset|Somerset|Wiltshire|Devon|
 Literature|Who wrote "The Lion, the Witch and the Wardrobe"?|C.S. Lewis|J.R.R. Tolkien|Kenneth Grahame|A.A. Milne|
 Literature|Who was Poet Laureate from 1984 until 1998?|Ted Hughes|John Betjeman|Andrew Motion|Philip Larkin|
 Language|In Cockney rhyming slang, what is your "loaf"?|Head|Hand|Belly|Back|From "loaf of bread".
-Language|In Scots, what is "dreich" weather?|Dull and drizzly|Very hot|Frosty|Windy|
-Language|In Welsh English, what is a "cwtch"?|A cuddle|A pub|A small dog|A sandwich|
-Language|In Yorkshire and the Midlands, what does it mean to be "nesh"?|To feel the cold easily|To be nosy|To be lazy|To be hungry|
+Language|In Scots, what is "dreich" weather?|Dull and drizzly|Very hot|Frosty|Windy||Wet/Drizzly/Dreary/Gloomy/Grey/Miserable/Rainy/Dull/Damp/Overcast
+Language|In Welsh English, what is a "cwtch"?|A cuddle|A pub|A small dog|A sandwich||Cuddle/Hug
+Language|In Yorkshire and the Midlands, what short word describes someone who feels the cold easily?|Nesh|Mardy|Gormless|Canny||
 Politics|Which Prime Minister's government introduced the Community Charge, or "poll tax"?|Margaret Thatcher|John Major|James Callaghan|Edward Heath|
 Politics|Keir Hardie was a founder of which political party?|Labour|Liberal Democrats|SDP|Plaid Cymru|
 Politics|Who was Prime Minister when the UK joined the EEC in 1973?|Edward Heath|Harold Wilson|James Callaghan|Harold Macmillan|
@@ -101,11 +101,11 @@ Art|Which sculptor created the Angel of the North?|Antony Gormley|Henry Moore|An
 Art|Which architect designed the Shard?|Renzo Piano|Norman Foster|Zaha Hadid|Richard Rogers|
 Art|Which Castleford-born sculptor is famous for large reclining figures?|Henry Moore|Antony Gormley|Jacob Epstein|Barbara Hepworth|
 Film|Which British film about two Olympic runners won Best Picture in 1982?|Chariots of Fire|Gandhi|The English Patient|Shakespeare in Love|
-Film|Which Bristol studio makes the Wallace and Gromit films?|Aardman Animations|Pixar|Cosgrove Hall|Laika|
+Film|Which Bristol studio makes the Wallace and Gromit films?|Aardman Animations|Pixar|Cosgrove Hall|Laika||Aardman
 Film|Who directed "Lawrence of Arabia"?|David Lean|Carol Reed|Michael Powell|Richard Attenborough|
 Transport|Which engineer designed the Pontcysyllte Aqueduct in Wales?|Thomas Telford|Isambard Kingdom Brunel|John Rennie|James Brindley|
-Transport|Which railway, opened in 1825, was the first public railway to use steam locomotives?|Stockton and Darlington Railway|Liverpool and Manchester Railway|Great Western Railway|London and Birmingham Railway|
-Transport|Which was the world's first underground railway, opened in London in 1863?|Metropolitan Railway|Circle line|District Railway|City and South London Railway|
+Transport|Which railway, opened in 1825, was the first public railway to use steam locomotives?|Stockton and Darlington Railway|Liverpool and Manchester Railway|Great Western Railway|London and Birmingham Railway||Stockton & Darlington
+Transport|Which was the world's first underground railway, opened in London in 1863?|Metropolitan Railway|Circle line|District Railway|City and South London Railway||Metropolitan line/Metropolitan/Met line
 Nature|What is the collective noun for a group of crows?|A murder|A parliament|A murmuration|A gaggle|
 Nature|Which bird gathers in huge swirling flocks called murmurations?|Starling|Swallow|Lapwing|House sparrow|
-Nature|Which of these is the UK's smallest bird?|Goldcrest|Wren|Blue tit|Long-tailed tit|
+Nature|Which is the UK's smallest bird, named after the gold stripe on its head?|Goldcrest|Wren|Blue tit|Long-tailed tit||Gold crest

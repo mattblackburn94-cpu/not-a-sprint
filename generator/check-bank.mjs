@@ -3,6 +3,7 @@ import { loadBank } from "./from-bank.mjs";
 
 const bank = await loadBank();
 const problems = [];
+const warnings = [];
 const seen = new Set();
 for (const [level, qs] of Object.entries(bank.gk)) {
   for (const q of qs) {
@@ -12,6 +13,13 @@ for (const [level, qs] of Object.entries(bank.gk)) {
     if (!q.answer || q.distractors.some((d) => !d)) problems.push(`${where} needs an answer and 3 wrong answers`);
     const all = [q.answer, ...q.distractors].map((s) => s?.toLowerCase());
     if (new Set(all).size !== 4) problems.push(`${where} repeats an option`);
+    // Answers are typed, so the question has to make sense without seeing the options
+    if (/\b(of these|the following|below)\b/i.test(q.question)) problems.push(`${where} refers to options players can't see while typing`);
+    // A description can't realistically be typed word for word: ask for the name instead
+    if (/^(a|an|to) /i.test(q.answer) && q.answer.split(" ").length >= 3) problems.push(`${where} has a description as its answer ("${q.answer}"): reword it so the answer is a name`);
+    const clash = q.alts.find((a) => q.distractors.some((d) => d.toLowerCase() === a.toLowerCase()));
+    if (clash) problems.push(`${where} accepts "${clash}", which is also a wrong option`);
+    if (q.answer.split(" ").length >= 4 && !q.alts.length) warnings.push(`${where}: long answer with no alternatives listed`);
   }
 }
 const groups = {};
@@ -40,6 +48,7 @@ console.log(`General knowledge: ${bank.gk.easy.length} easy, ${bank.gk.medium.le
 console.log(`Rare answer questions: ${bank.rare.length}`);
 console.log(`Pictures: ${bank.pictures.length} in ${Object.keys(groups).length} groups. Songs: ${bank.music.length}`);
 console.log(`Enough for about ${Math.floor(days)} days before questions start repeating.`);
+if (warnings.length) console.log(`\nWorth a look (${warnings.length}):\n- ${warnings.join("\n- ")}`);
 if (problems.length) {
   console.error(`\n${problems.length} problem(s):\n- ${problems.join("\n- ")}`);
   process.exit(1);

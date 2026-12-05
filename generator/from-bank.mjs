@@ -64,8 +64,9 @@ function fresh(pool, used, needed, label) {
 export async function loadBank() {
   const gk = {};
   for (const level of ["easy", "medium", "hard"]) {
-    gk[level] = (await readLines(`general-${level}.txt`)).map(([category, question, answer, d1, d2, d3, fact]) => ({
+    gk[level] = (await readLines(`general-${level}.txt`)).map(([category, question, answer, d1, d2, d3, fact, alts]) => ({
       key: `gk:${question}`, category, question, answer, distractors: [d1, d2, d3], fact: fact ?? "",
+      alts: (alts ?? "").split("/").map((a) => a.trim()).filter(Boolean),
     }));
   }
   const pictures = (await readLines("pictures.txt")).map(([group, title, answer]) => ({
@@ -175,7 +176,7 @@ export async function buildFromBank(date, bank, used) {
       {
         id: "general",
         name: "General Knowledge",
-        questions: general.map((q) => ({ type: "text", key: q.key, question: q.question, category: q.category, fact: q.fact, ...shuffleOptions(q.answer, q.distractors, `${date}|${q.key}`) })),
+        questions: general.map((q) => ({ type: "text", key: q.key, question: q.question, category: q.category, fact: q.fact, ...(q.alts.length ? { alts: q.alts } : {}), ...shuffleOptions(q.answer, q.distractors, `${date}|${q.key}`) })),
       },
       { id: "picture", name: "Picture Round", questions: pictures },
       { id: "music", name: "Guess the Song", questions: music },

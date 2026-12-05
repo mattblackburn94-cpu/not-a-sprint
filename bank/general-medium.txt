@@ -1,7 +1,7 @@
-# category|question|answer|wrong 1|wrong 2|wrong 3|fact (optional)
+# category|question|answer|wrong 1|wrong 2|wrong 3|fact (optional)|also accept (optional, separated by /)
 Geography|What is the longest river in the UK?|River Severn|River Thames|River Trent|River Tay|The Severn runs about 220 miles from mid Wales to the Bristol Channel.
 Geography|What is the smallest city in the UK by population?|St Davids|Wells|Ely|St Asaph|St Davids in Pembrokeshire has fewer than 2,000 residents.
-Geography|What is the narrowest part of the English Channel called?|Strait of Dover|Menai Strait|The Solent|Strait of Gibraltar|
+Geography|What is the narrowest part of the English Channel called?|Strait of Dover|Menai Strait|The Solent|Strait of Gibraltar||Dover Strait/Straits of Dover/Pas de Calais
 Geography|Which Welsh island is reached by the Menai Suspension Bridge?|Anglesey|Bardsey|Skomer|Caldey|
 Geography|In which county is the city of Truro?|Cornwall|Devon|Somerset|Dorset|
 Geography|What is the county town of Kent?|Maidstone|Canterbury|Dover|Ashford|
@@ -20,14 +20,14 @@ History|Who was the first woman to take her seat as an MP?|Nancy Astor|Constance
 History|In which year was the NHS founded?|1948|1945|1952|1939|
 History|Which Tudor warship, raised from the Solent in 1982, is now displayed in Portsmouth?|Mary Rose|Golden Hind|HMS Victory|Henry Grace à Dieu|
 History|Which king abdicated in 1936?|Edward VIII|George V|George VI|Edward VII|
-History|Which Scottish king defeated the English at Bannockburn in 1314?|Robert the Bruce|William Wallace|David I|James IV|
+History|Which Scottish king defeated the English at Bannockburn in 1314?|Robert the Bruce|William Wallace|David I|James IV||Robert Bruce/The Bruce/Robert I
 History|Who led the National Union of Mineworkers during the 1984–85 strike?|Arthur Scargill|Joe Gormley|Tony Benn|Neil Kinnock|
 History|In which year did the UK switch to decimal currency?|1971|1966|1969|1975|Decimal Day was 15 February 1971.
 History|Who was the first Labour Prime Minister?|Ramsay MacDonald|Clement Attlee|Keir Hardie|Harold Wilson|
 History|Which architect designed St Paul's Cathedral after the Great Fire?|Christopher Wren|Inigo Jones|John Nash|Nicholas Hawksmoor|
 Royalty|Which royal house did Queen Victoria belong to?|Hanover|Windsor|Stuart|Tudor|
 Royalty|Who was the first monarch of the House of Windsor?|George V|Edward VII|George VI|Victoria|The name was adopted in 1917, replacing Saxe-Coburg and Gotha.
-Royalty|What is the ancient coronation stone also called the Stone of Destiny?|Stone of Scone|Blarney Stone|Rosetta Stone|Hurlers Stone|
+Royalty|What is the ancient coronation stone also called the Stone of Destiny?|Stone of Scone|Blarney Stone|Rosetta Stone|Hurlers Stone||Scone
 Science|Which Scottish-born inventor is credited with the telephone?|Alexander Graham Bell|John Logie Baird|James Watt|James Clerk Maxwell|
 Science|Who gave the first public demonstration of television in 1926?|John Logie Baird|Guglielmo Marconi|Alexander Graham Bell|Tim Berners-Lee|
 Science|Which British computer scientist invented the World Wide Web?|Tim Berners-Lee|Alan Turing|Charles Babbage|Ada Lovelace|
@@ -35,19 +35,19 @@ Science|At which country house did Alan Turing work as a codebreaker in the Seco
 Science|Who discovered penicillin in 1928?|Alexander Fleming|Joseph Lister|Edward Jenner|Howard Florey|
 Science|What was the name of the sheep that was the first mammal cloned from an adult cell?|Dolly|Daisy|Bella|Rosie|She was born at the Roslin Institute near Edinburgh in 1996.
 Science|Edward Jenner developed a vaccine against which disease?|Smallpox|Polio|Measles|Cholera|
-Science|What is the line of 0° longitude through Greenwich called?|Prime Meridian|Equator|Tropic of Cancer|International Date Line|
+Science|What is the line of 0° longitude through Greenwich called?|Prime Meridian|Equator|Tropic of Cancer|International Date Line||Greenwich Meridian/Meridian
 Food|What is laverbread made from?|Seaweed|Leeks|Oats|Cockles|
-Food|What coats the boiled egg in a Scotch egg?|Sausage meat|Bacon|Mashed potato|Pastry|
-Food|What is spotted dick?|A suet pudding with dried fruit|A sausage|A blue cheese|A fried bread|
-Food|What is the traditional meat in a Lancashire hotpot?|Lamb|Beef|Pork|Chicken|
+Food|What coats the boiled egg in a Scotch egg?|Sausage meat|Bacon|Mashed potato|Pastry||Sausage/Sausagemeat/Pork
+Food|Which steamed suet pudding, studded with currants, has a famously cheeky name?|Spotted dick|Jam roly-poly|Sticky toffee pudding|Bread and butter pudding|It's traditionally served with custard.|Spotted dog
+Food|What is the traditional meat in a Lancashire hotpot?|Lamb|Beef|Pork|Chicken||Mutton
 Food|Which city is credited with popularising the balti curry?|Birmingham|Bradford|Glasgow|Leicester|
 Food|Kendal mint cake comes from which modern county?|Cumbria|Lancashire|Northumberland|North Yorkshire|
-Food|In the North East, what is a "stottie"?|A flat, round bread loaf|A Scottish biscuit|A Welsh stew|A Cornish cake|
-TV|Which comedy duo performed the "Four Candles" sketch?|The Two Ronnies|Morecambe and Wise|French and Saunders|Fry and Laurie|
+Food|What is the flat, round bread loaf from the North East, often filled with ham and pease pudding, called?|Stottie|Barm cake|Bap|Cob||Stottie cake/Stotty/Stotty cake
+TV|Which comedy duo performed the "Four Candles" sketch?|The Two Ronnies|Morecambe and Wise|French and Saunders|Fry and Laurie||Ronnies/Ronnie Barker and Ronnie Corbett
 TV|In which seaside town is Fawlty Towers set?|Torquay|Brighton|Bournemouth|Blackpool|
 TV|Which detective did David Suchet play for 24 years?|Hercule Poirot|Inspector Morse|Sherlock Holmes|Jonathan Creek|
-TV|What is the name of the pub in EastEnders?|The Queen Vic|The Rovers Return|The Woolpack|The Nag's Head|
-TV|What is the name of the pub in Coronation Street?|The Rovers Return|The Queen Vic|The Woolpack|The Bull|
+TV|What is the name of the pub in EastEnders?|The Queen Vic|The Rovers Return|The Woolpack|The Nag's Head||Queen Victoria/The Vic/Vic
+TV|What is the name of the pub in Coronation Street?|The Rovers Return|The Queen Vic|The Woolpack|The Bull||Rovers/The Rovers
 TV|In Blackadder, what is the name of Blackadder's dim servant?|Baldrick|Percy|Darling|Melchett|
 TV|Who presented Countdown from its launch in 1982 until 2005?|Richard Whiteley|Des Lynam|Jeff Stelling|Des O'Connor|
 TV|In which city is Peaky Blinders set?|Birmingham|Manchester|Liverpool|London|
@@ -77,14 +77,14 @@ Literature|Which Brontë sister wrote "Wuthering Heights"?|Emily|Charlotte|Anne|
 Literature|Who wrote "Pride and Prejudice"?|Jane Austen|Charlotte Brontë|George Eliot|Mary Shelley|
 Literature|Which poet wrote "I wandered lonely as a cloud"?|William Wordsworth|Samuel Taylor Coleridge|John Keats|Lord Byron|
 Literature|Which author created Middle-earth?|J.R.R. Tolkien|C.S. Lewis|Terry Pratchett|Lewis Carroll|
-Literature|What is the name of Winnie-the-Pooh's forest?|Hundred Acre Wood|Sherwood Forest|Wild Wood|Bluebell Wood|
+Literature|What is the name of Winnie-the-Pooh's forest?|Hundred Acre Wood|Sherwood Forest|Wild Wood|Bluebell Wood||100 Acre Wood/Hundred Acre Woods
 Literature|Which Welsh poet wrote "Under Milk Wood"?|Dylan Thomas|R.S. Thomas|Ted Hughes|Seamus Heaney|
 Language|In Cockney rhyming slang, what are your "plates of meat"?|Feet|Hands|Teeth|Eyes|
-Language|What does a Scouser mean by "boss"?|Brilliant|Bored|Angry|Bossy|
-Language|In northern dialect, what is a "ginnel"?|A narrow alleyway|A small stream|A pub|A sandwich|
-Language|In Scotland, what is a "wee dram"?|A small whisky|A cup of tea|A short walk|A small child|
-Language|What does "gobsmacked" mean?|Astonished|Hungry|Punched|Embarrassed|
-Politics|On which street is the Prime Minister's official residence?|Downing Street|Whitehall|Pall Mall|The Strand|
+Language|What does a Scouser mean by "boss"?|Brilliant|Bored|Angry|Bossy||Great/Excellent/Amazing/Ace/Good/Fantastic/Brill
+Language|Which northern dialect word, beginning with G, means a narrow alleyway between houses?|Ginnel|Gansey|Gimmer|Gurning||Gennel
+Language|In Scotland, a small whisky is "a wee..." what?|Dram|Ceilidh|Bothy|Glen||Wee dram
+Language|What does "gobsmacked" mean?|Astonished|Hungry|Punched|Embarrassed||Amazed/Shocked/Stunned/Surprised/Speechless/Flabbergasted
+Politics|On which street is the Prime Minister's official residence?|Downing Street|Whitehall|Pall Mall|The Strand||Number 10/No 10/10 Downing Street
 Politics|The Scottish Parliament is often called by the name of its Edinburgh location. What is it?|Holyrood|Stormont|Westminster|Senedd|
 Politics|What is the Welsh Parliament called?|Senedd|Stormont|Holyrood|Dáil|
 Politics|In which Belfast building does the Northern Ireland Assembly sit?|Parliament Buildings, Stormont|Belfast City Hall|Hillsborough Castle|Titanic Belfast|
@@ -102,5 +102,5 @@ Transport|Which engineer designed the Clifton Suspension Bridge?|Isambard Kingdo
 Transport|Which locomotive was the first to be officially recorded at 100mph, in 1934?|Flying Scotsman|Mallard|Rocket|Evening Star|
 Transport|What was the name of the Stephensons' locomotive that won the 1829 Rainhill Trials?|Rocket|Puffing Billy|Locomotion|Mallard|
 Transport|Which motorway runs from London to Leeds?|M1|M6|M4|M25|
-Nature|What is the UK's largest native land mammal?|Red deer|Badger|Fallow deer|Wild boar|
+Nature|What is the UK's largest native land mammal?|Red deer|Badger|Fallow deer|Wild boar||Red stag
 Nature|Which seabird is nicknamed the "sea parrot"?|Puffin|Gannet|Razorbill|Guillemot|

@@ -41,7 +41,7 @@ Plain text files, one question per line, with fields separated by `|`. Lines sta
 
 | File | Format |
 |---|---|
-| `general-easy.txt`, `general-medium.txt`, `general-hard.txt` | `category\|question\|answer\|wrong 1\|wrong 2\|wrong 3\|fact (optional)` |
+| `general-easy.txt`, `general-medium.txt`, `general-hard.txt` | `category\|question\|answer\|wrong 1\|wrong 2\|wrong 3\|fact (optional)\|also accept (optional, separated by /)` |
 | `pictures.txt` | `group\|Wikipedia article title\|answer to show (optional)` |
 | `music.txt` | `artist\|song title\|year` |
 
@@ -49,6 +49,7 @@ Plain text files, one question per line, with fields separated by `|`. Lines sta
 - `generator/bank-used.json` records what has been used, so nothing repeats until the bank runs out. When a section runs out, its questions start being reused.
 - Pictures without a usable Wikipedia image, and songs Deezer can't find, are skipped automatically and remembered.
 - To add questions, edit the text files on GitHub (open the file, then the pencil icon) and commit. Run `npm run check` to catch formatting mistakes.
+- Answers are typed, so write questions whose answer is a **name, not a description** (ask "Which pudding…?" rather than "What is spotted dick?"), don't refer to "these" options, and list other fair answers in the "also accept" column. `npm run check` flags questions that break these rules.
 
 ### Switching to Claude-written questions later
 
