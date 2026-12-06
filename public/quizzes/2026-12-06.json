@@ -1,0 +1,404 @@
+{
+  "date": "2026-12-06",
+  "theme": "",
+  "difficulty": {
+    "day": "Sunday",
+    "label": "Brutal"
+  },
+  "rounds": [
+    {
+      "id": "general",
+      "name": "General Knowledge",
+      "questions": [
+        {
+          "type": "text",
+          "question": "Which sea lies between Great Britain and Ireland?",
+          "category": "Geography",
+          "fact": "",
+          "options": [
+            "Norwegian Sea",
+            "Celtic Sea",
+            "Irish Sea",
+            "North Sea"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "text",
+          "question": "Which steamed suet pudding, studded with currants, has a famously cheeky name?",
+          "category": "Food",
+          "fact": "It's traditionally served with custard.",
+          "alts": [
+            "Spotted dog"
+          ],
+          "options": [
+            "Bread and butter pudding",
+            "Jam roly-poly",
+            "Spotted dick",
+            "Sticky toffee pudding"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "text",
+          "question": "At which racecourse is the Derby run?",
+          "category": "Sport",
+          "fact": "",
+          "options": [
+            "Cheltenham",
+            "Newmarket",
+            "Ascot",
+            "Epsom"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "text",
+          "question": "In which Belfast building does the Northern Ireland Assembly sit?",
+          "category": "Politics",
+          "fact": "",
+          "options": [
+            "Hillsborough Castle",
+            "Parliament Buildings, Stormont",
+            "Titanic Belfast",
+            "Belfast City Hall"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "text",
+          "question": "Who wrote \"Brighton Rock\"?",
+          "category": "Literature",
+          "fact": "",
+          "options": [
+            "Evelyn Waugh",
+            "Graham Greene",
+            "Ian McEwan",
+            "George Orwell"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "text",
+          "question": "In Dad's Army, what is the name of the seaside town?",
+          "category": "TV",
+          "fact": "",
+          "alts": [
+            "Walmington"
+          ],
+          "options": [
+            "Market Blandings",
+            "Royston Vasey",
+            "Little Whinging",
+            "Walmington-on-Sea"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "text",
+          "question": "Which Manchester record label was co-founded by Tony Wilson?",
+          "category": "Music",
+          "fact": "",
+          "alts": [
+            "Factory"
+          ],
+          "options": [
+            "Stiff Records",
+            "Creation Records",
+            "Rough Trade",
+            "Factory Records"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "text",
+          "question": "Which Victorian mathematician designed the Difference Engine?",
+          "category": "Science",
+          "fact": "",
+          "options": [
+            "George Boole",
+            "Alan Turing",
+            "Ada Lovelace",
+            "Charles Babbage"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "text",
+          "question": "Who was the last Anglo-Saxon king of England to be crowned?",
+          "category": "History",
+          "fact": "",
+          "alts": [
+            "Harold",
+            "Harold II",
+            "Harold 2"
+          ],
+          "options": [
+            "Edward the Confessor",
+            "Æthelred",
+            "Cnut",
+            "Harold Godwinson"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "text",
+          "question": "In Welsh English, what is a \"cwtch\"?",
+          "category": "Language",
+          "fact": "",
+          "alts": [
+            "Cuddle",
+            "Hug"
+          ],
+          "options": [
+            "A small dog",
+            "A cuddle",
+            "A sandwich",
+            "A pub"
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "picture",
+      "name": "Picture Round",
+      "questions": [
+        {
+          "type": "picture",
+          "question": "Who is this?",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Queen_Victoria_by_Bassano.jpg/960px-Queen_Victoria_by_Bassano.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Queen_Victoria_by_Bassano.jpg/500px-Queen_Victoria_by_Bassano.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Queen Victoria",
+          "creditUrl": "https://en.wikipedia.org/wiki/Queen_Victoria",
+          "fact": "Victoria was Queen of the United Kingdom of Great Britain and Ireland from 20 June 1837 until her death in 1901.",
+          "alts": [],
+          "options": [
+            "Queen Victoria",
+            "Isaac Newton",
+            "Henry VIII",
+            "Emmeline Pankhurst"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "picture",
+          "question": "Name this natural landmark",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Cheddar_Gorge%2C_Somerset%2C_UK_-_Diliff.jpg/960px-Cheddar_Gorge%2C_Somerset%2C_UK_-_Diliff.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Cheddar_Gorge%2C_Somerset%2C_UK_-_Diliff.jpg/500px-Cheddar_Gorge%2C_Somerset%2C_UK_-_Diliff.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Cheddar Gorge",
+          "creditUrl": "https://en.wikipedia.org/wiki/Cheddar_Gorge",
+          "fact": "Cheddar Gorge is a limestone gorge in the Mendip Hills, near the village of Cheddar, Somerset, England.",
+          "alts": [],
+          "options": [
+            "Durdle Door",
+            "Arthur's Seat",
+            "Windermere",
+            "Cheddar Gorge"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "picture",
+          "question": "Name this dish",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Fish_and_chips_blackpool.jpg/960px-Fish_and_chips_blackpool.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Fish_and_chips_blackpool.jpg/500px-Fish_and_chips_blackpool.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Fish and chips",
+          "creditUrl": "https://en.wikipedia.org/wiki/Fish_and_chips",
+          "fact": "Fish and chips is a hot dish consisting of battered and fried fish served with chips.",
+          "alts": [],
+          "options": [
+            "Trifle",
+            "Fish and chips",
+            "Ploughman's lunch",
+            "Chicken tikka masala"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "picture",
+          "question": "Name this cathedral or abbey",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Liverpool_Metropolitan_Cathedral_Exterior%2C_Liverpool%2C_UK_-_Diliff.jpg/960px-Liverpool_Metropolitan_Cathedral_Exterior%2C_Liverpool%2C_UK_-_Diliff.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Liverpool_Metropolitan_Cathedral_Exterior%2C_Liverpool%2C_UK_-_Diliff.jpg/500px-Liverpool_Metropolitan_Cathedral_Exterior%2C_Liverpool%2C_UK_-_Diliff.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Liverpool Metropolitan Cathedral",
+          "creditUrl": "https://en.wikipedia.org/wiki/Liverpool_Metropolitan_Cathedral",
+          "fact": "Liverpool Metropolitan Cathedral, officially known as the Metropolitan Cathedral of Christ the King is the seat of the Archbishop of Liverpool and the mother church of the Archdiocese of Liverpool in Liverpool, England.",
+          "alts": [],
+          "options": [
+            "St Davids Cathedral",
+            "Norwich Cathedral",
+            "Canterbury Cathedral",
+            "Liverpool Metropolitan Cathedral"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "picture",
+          "question": "Who is this?",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Gordon_Ramsay_%283x4_cropped%29.jpg/500px-Gordon_Ramsay_%283x4_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Gordon_Ramsay_%283x4_cropped%29.jpg/330px-Gordon_Ramsay_%283x4_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Gordon Ramsay",
+          "creditUrl": "https://en.wikipedia.org/wiki/Gordon_Ramsay",
+          "fact": "Gordon James Ramsay is a British celebrity chef, restaurateur, television presenter and writer.",
+          "alts": [],
+          "options": [
+            "Rowan Atkinson",
+            "Olivia Colman",
+            "Gordon Ramsay",
+            "Helen Mirren"
+          ],
+          "answerIndex": 2
+        }
+      ]
+    },
+    {
+      "id": "music",
+      "name": "Guess the Song",
+      "questions": [
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/03/40/d8/0340d8eb-1b2b-4fbe-f727-8c03853f1e23/mzaf_17098390369719698240.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/93/ae/8b/93ae8bda-3b31-0745-221c-39e73794f31c/190295919870.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/space-oddity/1676421246?i=1676421247&uo=4",
+          "year": 1969,
+          "fact": "",
+          "options": [
+            "Space Oddity — David Bowie",
+            "Wild Thing — The Troggs",
+            "Keep On Running — The Spencer Davis Group",
+            "My Generation — The Who"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/45/93/64/45936413-1ef6-988e-34ea-3e5ac6c727a0/mzaf_2838928443270353189.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/35/45/9a/35459ad9-effb-70f1-3361-ab1cc3d05236/634904012182.png/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/firestarter/1450123945?i=1450124083&uo=4",
+          "year": 1996,
+          "fact": "",
+          "options": [
+            "5,6,7,8 — Steps",
+            "Firestarter — The Prodigy",
+            "Reach — S Club 7",
+            "Movin' On Up — Primal Scream"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/25/c9/88/25c9888e-f65c-0088-9d3b-6e823c35a845/mzaf_17632396445304139957.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/63/37/6d/63376da7-1a50-ee7f-d2ee-21607b118b01/16ABKIM00058.rgb.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/i-cant-get-no-satisfaction-mono/1440774096?i=1440779650&uo=4",
+          "year": 1965,
+          "fact": "",
+          "options": [
+            "(I Can't Get No) Satisfaction — The Rolling Stones",
+            "Space Oddity — David Bowie",
+            "You Really Got Me — The Kinks",
+            "Keep On Running — The Spencer Davis Group"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c0/7f/37/c07f37f1-a8e1-b093-f643-9e3bae02589b/mzaf_10374144630525520706.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/5a/72/3f/5a723fec-965d-3483-89f8-d66b79f88419/15UMGIM24224.rgb.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/rehab/1422677780?i=1422677781&uo=4",
+          "year": 2006,
+          "fact": "",
+          "options": [
+            "That's Not My Name — The Ting Tings",
+            "Rolling in the Deep — Adele",
+            "Rehab — Amy Winehouse",
+            "You're Beautiful — James Blunt"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/45/55/f4/4555f4b4-7101-7ff3-e63c-33e235e6d538/mzaf_3918769579860693779.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/b3/5e/d4/b35ed4ba-6682-f354-afcc-9f2a27e2e857/09UMGIM14223.rgb.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/dog-days-are-over/1440982901?i=1440982908&uo=4",
+          "year": 2009,
+          "fact": "",
+          "options": [
+            "Can't Stand Me Now — The Libertines",
+            "Rather Be — Clean Bandit",
+            "Someone Like You — Adele",
+            "Dog Days Are Over — Florence + The Machine"
+          ],
+          "answerIndex": 3
+        }
+      ]
+    },
+    {
+      "id": "rare",
+      "name": "Rare Answer",
+      "questions": [
+        {
+          "type": "rare",
+          "question": "Name a club that has won the Premier League",
+          "answers": [
+            {
+              "name": "Manchester United",
+              "alts": [
+                "Man Utd",
+                "Man United"
+              ],
+              "zone": 6,
+              "points": 10
+            },
+            {
+              "name": "Liverpool",
+              "alts": [],
+              "zone": 6,
+              "points": 10
+            },
+            {
+              "name": "Arsenal",
+              "alts": [],
+              "zone": 6,
+              "points": 10
+            },
+            {
+              "name": "Chelsea",
+              "alts": [],
+              "zone": 6,
+              "points": 10
+            },
+            {
+              "name": "Manchester City",
+              "alts": [
+                "Man City"
+              ],
+              "zone": 6,
+              "points": 10
+            },
+            {
+              "name": "Leicester City",
+              "alts": [
+                "Leicester"
+              ],
+              "zone": 3,
+              "points": 60
+            },
+            {
+              "name": "Blackburn Rovers",
+              "alts": [
+                "Blackburn"
+              ],
+              "zone": 2,
+              "points": 80
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
