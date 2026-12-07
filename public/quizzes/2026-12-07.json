@@ -1,0 +1,511 @@
+{
+  "date": "2026-12-07",
+  "theme": "",
+  "difficulty": {
+    "day": "Monday",
+    "label": "Gentle"
+  },
+  "rounds": [
+    {
+      "id": "general",
+      "name": "General Knowledge",
+      "questions": [
+        {
+          "type": "text",
+          "question": "In which film does Hugh Grant play a Prime Minister who dances around Number 10?",
+          "category": "Film",
+          "fact": "",
+          "options": [
+            "Four Weddings and a Funeral",
+            "Notting Hill",
+            "About a Boy",
+            "Love Actually"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "text",
+          "question": "In which sport do England and Scotland play for the Calcutta Cup?",
+          "category": "Sport",
+          "fact": "",
+          "alts": [
+            "Rugby"
+          ],
+          "options": [
+            "Cricket",
+            "Polo",
+            "Rugby union",
+            "Hockey"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "text",
+          "question": "Which vet's books inspired All Creatures Great and Small?",
+          "category": "TV",
+          "fact": "James Herriot was the pen name of Alf Wight from Thirsk.",
+          "options": [
+            "James Herriot",
+            "Chris Packham",
+            "Bill Oddie",
+            "Gerald Durrell"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "text",
+          "question": "In which city is the Cavern Club, where the Beatles made their name?",
+          "category": "Geography",
+          "fact": "The Beatles played there nearly 300 times.",
+          "options": [
+            "Manchester",
+            "Leeds",
+            "Birmingham",
+            "Liverpool"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "text",
+          "question": "Who wrote \"Romeo and Juliet\"?",
+          "category": "Literature",
+          "fact": "",
+          "options": [
+            "John Milton",
+            "Christopher Marlowe",
+            "Ben Jonson",
+            "William Shakespeare"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "text",
+          "question": "Which motorway runs from London to Leeds?",
+          "category": "Transport",
+          "fact": "",
+          "options": [
+            "M6",
+            "M4",
+            "M1",
+            "M25"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "text",
+          "question": "Who was the UK's first female Prime Minister?",
+          "category": "Politics",
+          "fact": "",
+          "options": [
+            "Theresa May",
+            "Shirley Williams",
+            "Margaret Thatcher",
+            "Barbara Castle"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "text",
+          "question": "Which Welsh singer had a 1965 hit with \"It's Not Unusual\"?",
+          "category": "Music",
+          "fact": "",
+          "options": [
+            "Shirley Bassey",
+            "Tom Jones",
+            "Shakin' Stevens",
+            "Bonnie Tyler"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "text",
+          "question": "Which English king was known as \"the Unready\"?",
+          "category": "History",
+          "fact": "The nickname means \"badly advised\", not unprepared.",
+          "alts": [
+            "Ethelred",
+            "Aethelred",
+            "Ethelred the Unready"
+          ],
+          "options": [
+            "Edmund",
+            "Æthelred",
+            "Edward",
+            "Eadwig"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "text",
+          "question": "In Yorkshire and the Midlands, what short word describes someone who feels the cold easily?",
+          "category": "Language",
+          "fact": "",
+          "options": [
+            "Nesh",
+            "Canny",
+            "Gormless",
+            "Mardy"
+          ],
+          "answerIndex": 0
+        }
+      ]
+    },
+    {
+      "id": "picture",
+      "name": "Picture Round",
+      "questions": [
+        {
+          "type": "picture",
+          "question": "Name this landmark",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Royal.crescent.aerial.bath.arp.jpg/960px-Royal.crescent.aerial.bath.arp.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Royal.crescent.aerial.bath.arp.jpg/500px-Royal.crescent.aerial.bath.arp.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Royal Crescent",
+          "creditUrl": "https://en.wikipedia.org/wiki/Royal_Crescent",
+          "fact": "The Royal Crescent is a row of 30 terraced houses laid out in a sweeping crescent in the city of Bath, England.",
+          "alts": [
+            "Royal Crescent"
+          ],
+          "options": [
+            "Millennium Bridge",
+            "Angel of the North",
+            "Royal Crescent, Bath",
+            "Falkirk Wheel"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "picture",
+          "question": "Who is this?",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Florence_Nightingale_%28H_Hering_NPG_x82368%29.jpg/960px-Florence_Nightingale_%28H_Hering_NPG_x82368%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Florence_Nightingale_%28H_Hering_NPG_x82368%29.jpg/500px-Florence_Nightingale_%28H_Hering_NPG_x82368%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Florence Nightingale",
+          "creditUrl": "https://en.wikipedia.org/wiki/Florence_Nightingale",
+          "fact": "Florence Nightingale was an English social reformer, statistician and the founder of modern nursing.",
+          "alts": [],
+          "options": [
+            "Elizabeth I",
+            "Florence Nightingale",
+            "Emmeline Pankhurst",
+            "Isambard Kingdom Brunel"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "picture",
+          "question": "Name this animal",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Welsh_Pembroke_Corgi.jpg/960px-Welsh_Pembroke_Corgi.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Welsh_Pembroke_Corgi.jpg/500px-Welsh_Pembroke_Corgi.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Pembroke Welsh Corgi",
+          "creditUrl": "https://en.wikipedia.org/wiki/Pembroke_Welsh_Corgi",
+          "fact": "The Pembroke Welsh Corgi is a cattle herding dog breed that originated in Pembrokeshire, Wales.",
+          "alts": [
+            "Pembroke Welsh Corgi"
+          ],
+          "options": [
+            "Highland cattle",
+            "Corgi",
+            "Herdwick sheep",
+            "Otter"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "picture",
+          "question": "Name this castle",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Inveraray_Castle_-_south-west_facade.jpg/960px-Inveraray_Castle_-_south-west_facade.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Inveraray_Castle_-_south-west_facade.jpg/500px-Inveraray_Castle_-_south-west_facade.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Inveraray Castle",
+          "creditUrl": "https://en.wikipedia.org/wiki/Inveraray_Castle",
+          "fact": "Inveraray Castle is a country house near Inveraray in the county of Argyll, in western Scotland, on the shore of Loch Fyne, Scotland's longest sea loch.",
+          "alts": [],
+          "options": [
+            "Inveraray Castle",
+            "Dunluce Castle",
+            "Balmoral Castle",
+            "Beaumaris Castle"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "picture",
+          "question": "Who is this?",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Kate_Bush_Hounds_of_Love_%281985_EMI_publicity_photo%29_02_%28cropped%29.jpg/500px-Kate_Bush_Hounds_of_Love_%281985_EMI_publicity_photo%29_02_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Kate_Bush_Hounds_of_Love_%281985_EMI_publicity_photo%29_02_%28cropped%29.jpg/330px-Kate_Bush_Hounds_of_Love_%281985_EMI_publicity_photo%29_02_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Kate Bush",
+          "creditUrl": "https://en.wikipedia.org/wiki/Kate_Bush",
+          "fact": "Catherine Bush is an English singer, songwriter, musician, dancer and record producer.",
+          "alts": [],
+          "options": [
+            "Tom Jones",
+            "Adele",
+            "Harry Styles",
+            "Kate Bush"
+          ],
+          "answerIndex": 3
+        }
+      ]
+    },
+    {
+      "id": "music",
+      "name": "Guess the Song",
+      "questions": [
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/28/d5/53/28d553e1-67ec-70c6-9065-178b76f29503/mzaf_15247762593413595937.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/18/3c/81/183c8163-7541-7043-2f0c-e55c23b265f5/190295851286.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/perfect/1193682944?i=1193683175&uo=4",
+          "year": 2017,
+          "fact": "",
+          "options": [
+            "Someone You Loved — Lewis Capaldi",
+            "Levitating — Dua Lipa",
+            "Perfect — Ed Sheeran",
+            "Seventeen Going Under — Sam Fender"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c7/08/ad/c708ad11-b9e5-e0e8-d69d-67eebbaf6a93/mzaf_12087922195921855740.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music/y2005/m06/d27/h11/s06.nmthemvr.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/youre-beautiful/73612909?i=73612881&uo=4",
+          "year": 2005,
+          "fact": "",
+          "options": [
+            "Club Foot — Kasabian",
+            "You're Beautiful — James Blunt",
+            "Feel Good Inc. — Gorillaz",
+            "Acceptable in the 80s — Calvin Harris"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7c/71/c2/7c71c2ee-e5d7-df1f-eb08-25ccbc294dc4/mzaf_14985493186427789593.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/75/19/ab/7519ab7a-59c2-9c5b-682a-085a124cc864/5099920810252.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/only-you-2008-remaster/1436832513?i=1436832671&uo=4",
+          "year": 1982,
+          "fact": "",
+          "options": [
+            "London Calling — The Clash",
+            "Only You — Yazoo",
+            "Wake Me Up Before You Go-Go — Wham!",
+            "Our House — Madness"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/46/21/35/46213520-da4a-1806-0c59-5ca6ad008b4e/mzaf_5277404092043261430.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/07/60/ba/0760ba0f-148c-b18f-d0ff-169ee96f3af5/634904078164.png/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/karma-police/1097861387?i=1097861836&uo=4",
+          "year": 1997,
+          "fact": "",
+          "options": [
+            "Animal Nitrate — Suede",
+            "Firestarter — The Prodigy",
+            "Song 2 — Blur",
+            "Karma Police — Radiohead"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/27/e7/6f/27e76f1e-b4ef-e09d-2f9f-180cbbf54e7d/mzaf_790451223427161909.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/2c/48/fb/2c48fb55-33c8-b21d-3dd3-0dfc19868550/dj.srmpygrn.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/budapest/858633779?i=858633782&uo=4",
+          "year": 2014,
+          "fact": "",
+          "options": [
+            "Budapest — George Ezra",
+            "Don't Call Me Up — Mabel",
+            "Paradise — Coldplay",
+            "Do I Wanna Know? — Arctic Monkeys"
+          ],
+          "answerIndex": 0
+        }
+      ]
+    },
+    {
+      "id": "rare",
+      "name": "Rare Answer",
+      "questions": [
+        {
+          "type": "rare",
+          "question": "Name a British Prime Minister who served in the 20th century",
+          "answers": [
+            {
+              "name": "Winston Churchill",
+              "alts": [
+                "Churchill"
+              ],
+              "zone": 6,
+              "points": 10
+            },
+            {
+              "name": "Margaret Thatcher",
+              "alts": [
+                "Thatcher"
+              ],
+              "zone": 6,
+              "points": 10
+            },
+            {
+              "name": "Tony Blair",
+              "alts": [
+                "Blair"
+              ],
+              "zone": 6,
+              "points": 10
+            },
+            {
+              "name": "John Major",
+              "alts": [
+                "Major"
+              ],
+              "zone": 5,
+              "points": 25
+            },
+            {
+              "name": "Harold Wilson",
+              "alts": [
+                "Wilson"
+              ],
+              "zone": 5,
+              "points": 25
+            },
+            {
+              "name": "Clement Attlee",
+              "alts": [
+                "Attlee"
+              ],
+              "zone": 5,
+              "points": 25
+            },
+            {
+              "name": "Neville Chamberlain",
+              "alts": [
+                "Chamberlain"
+              ],
+              "zone": 5,
+              "points": 25
+            },
+            {
+              "name": "Edward Heath",
+              "alts": [
+                "Ted Heath",
+                "Heath"
+              ],
+              "zone": 4,
+              "points": 40
+            },
+            {
+              "name": "James Callaghan",
+              "alts": [
+                "Jim Callaghan",
+                "Callaghan"
+              ],
+              "zone": 4,
+              "points": 40
+            },
+            {
+              "name": "Harold Macmillan",
+              "alts": [
+                "Macmillan"
+              ],
+              "zone": 4,
+              "points": 40
+            },
+            {
+              "name": "Anthony Eden",
+              "alts": [
+                "Eden"
+              ],
+              "zone": 4,
+              "points": 40
+            },
+            {
+              "name": "David Lloyd George",
+              "alts": [
+                "Lloyd George"
+              ],
+              "zone": 4,
+              "points": 40
+            },
+            {
+              "name": "Stanley Baldwin",
+              "alts": [
+                "Baldwin"
+              ],
+              "zone": 3,
+              "points": 60
+            },
+            {
+              "name": "Ramsay MacDonald",
+              "alts": [
+                "MacDonald"
+              ],
+              "zone": 3,
+              "points": 60
+            },
+            {
+              "name": "Alec Douglas-Home",
+              "alts": [
+                "Douglas-Home",
+                "Alec Douglas Home"
+              ],
+              "zone": 3,
+              "points": 60
+            },
+            {
+              "name": "H. H. Asquith",
+              "alts": [
+                "Herbert Asquith",
+                "Asquith"
+              ],
+              "zone": 3,
+              "points": 60
+            },
+            {
+              "name": "Arthur Balfour",
+              "alts": [
+                "Balfour"
+              ],
+              "zone": 2,
+              "points": 80
+            },
+            {
+              "name": "Bonar Law",
+              "alts": [
+                "Andrew Bonar Law"
+              ],
+              "zone": 2,
+              "points": 80
+            },
+            {
+              "name": "Henry Campbell-Bannerman",
+              "alts": [
+                "Campbell-Bannerman"
+              ],
+              "zone": 2,
+              "points": 80
+            },
+            {
+              "name": "Lord Salisbury",
+              "alts": [
+                "Salisbury"
+              ],
+              "zone": 2,
+              "points": 80
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
