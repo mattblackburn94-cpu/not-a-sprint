@@ -1,0 +1,375 @@
+{
+  "date": "2026-12-08",
+  "theme": "",
+  "difficulty": {
+    "day": "Tuesday",
+    "label": "Steady"
+  },
+  "rounds": [
+    {
+      "id": "general",
+      "name": "General Knowledge",
+      "questions": [
+        {
+          "type": "text",
+          "question": "Which yeast extract spread has been made in Burton upon Trent since 1902?",
+          "category": "Food",
+          "fact": "",
+          "options": [
+            "Vegemite",
+            "Branston Pickle",
+            "Marmite",
+            "Bovril"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "text",
+          "question": "Which ancient stone circle stands on Salisbury Plain?",
+          "category": "History",
+          "fact": "",
+          "options": [
+            "Stonehenge",
+            "Avebury",
+            "Castlerigg",
+            "Callanish"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "text",
+          "question": "What is the monarch's official London residence?",
+          "category": "Royalty",
+          "fact": "",
+          "options": [
+            "Windsor Castle",
+            "Clarence House",
+            "Kensington Palace",
+            "Buckingham Palace"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "text",
+          "question": "How many pence are there in a pound?",
+          "category": "Money",
+          "fact": "Before decimalisation in 1971 there were 240 pence in a pound.",
+          "options": [
+            "20",
+            "12",
+            "100",
+            "240"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "text",
+          "question": "What is the name of Postman Pat's black and white cat?",
+          "category": "TV",
+          "fact": "",
+          "options": [
+            "Jess",
+            "Tom",
+            "Mog",
+            "Bagpuss"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "text",
+          "question": "Which club won the first Premier League title in 1992–93?",
+          "category": "Sport",
+          "fact": "",
+          "options": [
+            "Manchester United",
+            "Blackburn Rovers",
+            "Arsenal",
+            "Aston Villa"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "text",
+          "question": "What is the name of Winnie-the-Pooh's forest?",
+          "category": "Literature",
+          "fact": "",
+          "alts": [
+            "100 Acre Wood",
+            "Hundred Acre Woods"
+          ],
+          "options": [
+            "Sherwood Forest",
+            "Hundred Acre Wood",
+            "Wild Wood",
+            "Bluebell Wood"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "text",
+          "question": "Which Birmingham band was fronted by Ozzy Osbourne?",
+          "category": "Music",
+          "fact": "",
+          "options": [
+            "UB40",
+            "Judas Priest",
+            "ELO",
+            "Black Sabbath"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "text",
+          "question": "Which town, known as Camulodunum, was the first capital of Roman Britain?",
+          "category": "Geography",
+          "fact": "",
+          "options": [
+            "York",
+            "St Albans",
+            "Colchester",
+            "London"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "text",
+          "question": "Who worked out the double-helix structure of DNA with Francis Crick in 1953?",
+          "category": "Science",
+          "fact": "",
+          "options": [
+            "James Watson",
+            "Linus Pauling",
+            "Frederick Sanger",
+            "Max Perutz"
+          ],
+          "answerIndex": 0
+        }
+      ]
+    },
+    {
+      "id": "picture",
+      "name": "Picture Round",
+      "questions": [
+        {
+          "type": "picture",
+          "question": "Name this cathedral or abbey",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/LIVERPOOL_ANGLICAN_CATHEDRAL_SEP2012_%287916053494%29.jpg/960px-LIVERPOOL_ANGLICAN_CATHEDRAL_SEP2012_%287916053494%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/LIVERPOOL_ANGLICAN_CATHEDRAL_SEP2012_%287916053494%29.jpg/500px-LIVERPOOL_ANGLICAN_CATHEDRAL_SEP2012_%287916053494%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Liverpool Cathedral",
+          "creditUrl": "https://en.wikipedia.org/wiki/Liverpool_Cathedral",
+          "fact": "Liverpool Cathedral, formally the Cathedral Church of Christ in Liverpool, is a Church of England cathedral in the city of Liverpool, England.",
+          "alts": [],
+          "options": [
+            "Exeter Cathedral",
+            "Bath Abbey",
+            "Liverpool Metropolitan Cathedral",
+            "Liverpool Cathedral"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "picture",
+          "question": "Name this landmark",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Radcliffe_Camera%2C_Oxford_-_Oct_2006.jpg/960px-Radcliffe_Camera%2C_Oxford_-_Oct_2006.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Radcliffe_Camera%2C_Oxford_-_Oct_2006.jpg/500px-Radcliffe_Camera%2C_Oxford_-_Oct_2006.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Radcliffe Camera",
+          "creditUrl": "https://en.wikipedia.org/wiki/Radcliffe_Camera",
+          "fact": "The Radcliffe Camera is a building of the University of Oxford, England, designed by James Gibbs in a Baroque style and built in 1737–49 to house a library, ultimately becoming a reading room of the Bodleian Library, not open to the public, after the original library moved out.",
+          "alts": [],
+          "options": [
+            "Gateshead Millennium Bridge",
+            "London Eye",
+            "Ironbridge",
+            "Radcliffe Camera"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "picture",
+          "question": "Who is this?",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Diana%2C_Princess_of_Wales_1997_%282%29.jpg/500px-Diana%2C_Princess_of_Wales_1997_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Diana%2C_Princess_of_Wales_1997_%282%29.jpg/330px-Diana%2C_Princess_of_Wales_1997_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Diana, Princess of Wales",
+          "creditUrl": "https://en.wikipedia.org/wiki/Diana%2C_Princess_of_Wales",
+          "fact": "Diana, Princess of Wales, was a member of the British royal family.",
+          "alts": [],
+          "options": [
+            "Diana, Princess of Wales",
+            "Margaret Thatcher",
+            "William, Prince of Wales",
+            "Tony Blair"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "picture",
+          "question": "Who is this?",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Judi_Dench_2023.jpg/500px-Judi_Dench_2023.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Judi_Dench_2023.jpg/330px-Judi_Dench_2023.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Judi Dench",
+          "creditUrl": "https://en.wikipedia.org/wiki/Judi_Dench",
+          "fact": "Dame Judith Olivia Dench is an English actress.",
+          "alts": [],
+          "options": [
+            "Judi Dench",
+            "Olivia Colman",
+            "Anthony Hopkins",
+            "Gordon Ramsay"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "picture",
+          "question": "Name this dish",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Eels_1385.JPG/960px-Eels_1385.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Eels_1385.JPG/500px-Eels_1385.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Jellied eels",
+          "creditUrl": "https://en.wikipedia.org/wiki/Jellied_eels",
+          "fact": "Jellied eels is a traditional English dish that originated in the 18th century, primarily in the East End of London.",
+          "alts": [],
+          "options": [
+            "Jellied eels",
+            "Christmas pudding",
+            "Haggis",
+            "Eccles cake"
+          ],
+          "answerIndex": 0
+        }
+      ]
+    },
+    {
+      "id": "music",
+      "name": "Guess the Song",
+      "questions": [
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a0/99/25/a099256e-7499-fd8e-a580-a141c015d030/mzaf_13636690573961159983.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/37/2e/95/372e95f6-9501-caa8-eaaa-ffd73bbd1fc4/731455610567.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/step-on/1313447015?i=1313447051&uo=4",
+          "year": 1990,
+          "fact": "",
+          "options": [
+            "Step On — Happy Mondays",
+            "Sit Down — James",
+            "Creep — Radiohead",
+            "Alright — Supergrass"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/95/7f/3c/957f3c65-d179-e26e-6517-ebf2b10eaeb8/mzaf_8568102570237224733.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/05/f7/af/05f7af37-526e-5e6e-e4cd-9e4bc3da0756/18UMGIM52528.rgb.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/someone-you-loved/1441539148?i=1441539154&uo=4",
+          "year": 2018,
+          "fact": "",
+          "options": [
+            "Somebody Else — The 1975",
+            "Someone You Loved — Lewis Capaldi",
+            "Shout Out to My Ex — Little Mix",
+            "King — Years & Years"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/71/cb/ba/71cbbaa1-016b-0e73-dfc2-9f4ede9ddfc0/mzaf_16266777024198047150.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/69/9c/b5/699cb5d6-115c-ff73-9d26-e57ea4350d72/887828031795.png/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/do-i-wanna-know/663097964?i=663097965&uo=4",
+          "year": 2013,
+          "fact": "",
+          "options": [
+            "Stay With Me — Sam Smith",
+            "Paradise — Coldplay",
+            "Shotgun — George Ezra",
+            "Do I Wanna Know? — Arctic Monkeys"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bd/ac/1e/bdac1e72-6521-eef1-9dab-b54d1e37c307/mzaf_13129359310196766839.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/74/a9/67/74a967a5-0f6a-e8b5-8386-9793b7ebb4c2/00602547147370.rgb.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/words/1444116530?i=1444116654&uo=4",
+          "year": 1996,
+          "fact": "",
+          "options": [
+            "5,6,7,8 — Steps",
+            "Mulder and Scully — Catatonia",
+            "Words — Boyzone",
+            "Tubthumping — Chumbawamba"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/8b/03/e9/8b03e90a-2b51-001c-7fc5-6012a62996d6/mzaf_12292423776657864802.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/cc/71/e7/cc71e7e3-1206-3760-ac7b-cb7ce13d7b47/dj.hzncboqi.png/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/shout-out-to-my-ex-live-at-the-brits/1207929176?i=1207929188&uo=4",
+          "year": 2016,
+          "fact": "",
+          "options": [
+            "Another Love — Tom Odell",
+            "Shut Up — Stormzy",
+            "Shout Out to My Ex — Little Mix",
+            "The A Team — Ed Sheeran"
+          ],
+          "answerIndex": 2
+        }
+      ]
+    },
+    {
+      "id": "rare",
+      "name": "Rare Answer",
+      "questions": [
+        {
+          "type": "rare",
+          "question": "Name a county that borders Greater London",
+          "answers": [
+            {
+              "name": "Kent",
+              "alts": [],
+              "zone": 6,
+              "points": 10
+            },
+            {
+              "name": "Surrey",
+              "alts": [],
+              "zone": 6,
+              "points": 10
+            },
+            {
+              "name": "Essex",
+              "alts": [],
+              "zone": 6,
+              "points": 10
+            },
+            {
+              "name": "Hertfordshire",
+              "alts": [],
+              "zone": 5,
+              "points": 25
+            },
+            {
+              "name": "Buckinghamshire",
+              "alts": [],
+              "zone": 4,
+              "points": 40
+            },
+            {
+              "name": "Berkshire",
+              "alts": [],
+              "zone": 2,
+              "points": 80
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
