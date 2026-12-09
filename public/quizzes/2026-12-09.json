@@ -1,0 +1,374 @@
+{
+  "date": "2026-12-09",
+  "theme": "",
+  "difficulty": {
+    "day": "Wednesday",
+    "label": "Tricky"
+  },
+  "rounds": [
+    {
+      "id": "general",
+      "name": "General Knowledge",
+      "questions": [
+        {
+          "type": "text",
+          "question": "Which tree produces acorns?",
+          "category": "Nature",
+          "fact": "",
+          "options": [
+            "Elm",
+            "Beech",
+            "Ash",
+            "Oak"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "text",
+          "question": "Which fictional spy has the code number 007?",
+          "category": "Film",
+          "fact": "",
+          "alts": [
+            "Bond",
+            "007"
+          ],
+          "options": [
+            "Jason Bourne",
+            "James Bond",
+            "George Smiley",
+            "Harry Palmer"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "text",
+          "question": "In which fictional town is Coronation Street set?",
+          "category": "TV",
+          "fact": "",
+          "options": [
+            "Beckindale",
+            "Weatherfield",
+            "Holby",
+            "Walford"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "text",
+          "question": "Which football club is nicknamed \"the Toffees\"?",
+          "category": "Sport",
+          "fact": "",
+          "options": [
+            "Burnley",
+            "Liverpool",
+            "Everton",
+            "Tranmere Rovers"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "text",
+          "question": "What is the line of 0° longitude through Greenwich called?",
+          "category": "Science",
+          "fact": "",
+          "alts": [
+            "Greenwich Meridian",
+            "Meridian"
+          ],
+          "options": [
+            "International Date Line",
+            "Prime Meridian",
+            "Tropic of Cancer",
+            "Equator"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "text",
+          "question": "What is the ancient coronation stone also called the Stone of Destiny?",
+          "category": "Royalty",
+          "fact": "",
+          "alts": [
+            "Scone"
+          ],
+          "options": [
+            "Rosetta Stone",
+            "Blarney Stone",
+            "Hurlers Stone",
+            "Stone of Scone"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "text",
+          "question": "In which year did some women first win the right to vote in UK general elections?",
+          "category": "History",
+          "fact": "Equal voting rights with men followed in 1928.",
+          "options": [
+            "1918",
+            "1906",
+            "1945",
+            "1928"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "text",
+          "question": "What is the main ingredient of the Northumbrian dish pan haggerty?",
+          "category": "Food",
+          "fact": "",
+          "options": [
+            "Oats",
+            "Fish",
+            "Potatoes",
+            "Lamb"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "text",
+          "question": "Which is the largest county in England by area?",
+          "category": "Geography",
+          "fact": "",
+          "options": [
+            "North Yorkshire",
+            "Lincolnshire",
+            "Devon",
+            "Cumbria"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "text",
+          "question": "Which band's original line-up included Syd Barrett?",
+          "category": "Music",
+          "fact": "",
+          "options": [
+            "Small Faces",
+            "The Kinks",
+            "Cream",
+            "Pink Floyd"
+          ],
+          "answerIndex": 3
+        }
+      ]
+    },
+    {
+      "id": "picture",
+      "name": "Picture Round",
+      "questions": [
+        {
+          "type": "picture",
+          "question": "Who is this?",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/CassandraAusten-JaneAusten%28c.1810%29_hires.jpg/960px-CassandraAusten-JaneAusten%28c.1810%29_hires.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/CassandraAusten-JaneAusten%28c.1810%29_hires.jpg/500px-CassandraAusten-JaneAusten%28c.1810%29_hires.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Jane Austen",
+          "creditUrl": "https://en.wikipedia.org/wiki/Jane_Austen",
+          "fact": "Jane Austen was an English writer known primarily for her six novels, which implicitly interpret, critique, and comment on the English landed gentry at the end of the 18th century.",
+          "alts": [],
+          "options": [
+            "Isaac Newton",
+            "Elizabeth I",
+            "Jane Austen",
+            "Isambard Kingdom Brunel"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "picture",
+          "question": "Who is this?",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/HarryStylesWembley170623_%2865_of_93%29_%2852982678051%29_%28cropped_2%29.jpg/960px-HarryStylesWembley170623_%2865_of_93%29_%2852982678051%29_%28cropped_2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/HarryStylesWembley170623_%2865_of_93%29_%2852982678051%29_%28cropped_2%29.jpg/500px-HarryStylesWembley170623_%2865_of_93%29_%2852982678051%29_%28cropped_2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Harry Styles",
+          "creditUrl": "https://en.wikipedia.org/wiki/Harry_Styles",
+          "fact": "Harry Edward Styles is an English singer, songwriter, and actor.",
+          "alts": [],
+          "options": [
+            "Mick Jagger",
+            "Shirley Bassey",
+            "David Bowie",
+            "Harry Styles"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "picture",
+          "question": "Name this castle",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Cardiff_Castle_-_2022-08-18_%2818%29.jpg/960px-Cardiff_Castle_-_2022-08-18_%2818%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Cardiff_Castle_-_2022-08-18_%2818%29.jpg/500px-Cardiff_Castle_-_2022-08-18_%2818%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Cardiff Castle",
+          "creditUrl": "https://en.wikipedia.org/wiki/Cardiff_Castle",
+          "fact": "Cardiff Castle is a medieval castle and Victorian Gothic mansion located in the city centre of Cardiff, Wales.",
+          "alts": [],
+          "options": [
+            "Beaumaris Castle",
+            "Windsor Castle",
+            "Dover Castle",
+            "Cardiff Castle"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "picture",
+          "question": "Name this stadium",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Newcastle_st-james-park_stadium.jpg/960px-Newcastle_st-james-park_stadium.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Newcastle_st-james-park_stadium.jpg/500px-Newcastle_st-james-park_stadium.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — St James' Park",
+          "creditUrl": "https://en.wikipedia.org/wiki/St_James'_Park",
+          "fact": "St.",
+          "alts": [],
+          "options": [
+            "Anfield",
+            "Ibrox Stadium",
+            "Murrayfield Stadium",
+            "St James' Park"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "picture",
+          "question": "Name this dish",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Chicken_tikka_masala_%28cropped%29.jpg/960px-Chicken_tikka_masala_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Chicken_tikka_masala_%28cropped%29.jpg/500px-Chicken_tikka_masala_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Chicken tikka masala",
+          "creditUrl": "https://en.wikipedia.org/wiki/Chicken_tikka_masala",
+          "fact": "Chicken tikka masala is a curry consisting of roasted marinated chicken pieces in a creamy spiced sauce (masala).",
+          "alts": [],
+          "options": [
+            "Cornish pasty",
+            "Chicken tikka masala",
+            "Fish and chips",
+            "Eton mess"
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "music",
+      "name": "Guess the Song",
+      "questions": [
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ae/95/51/ae955114-cfd4-23bb-3e88-1a296be58c6b/mzaf_18403383228422181787.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/cb/8a/8f/cb8a8fd9-a870-5dd9-aaaa-ecab748cdd33/13UABIM52141.rgb.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/spice-up-your-life/724613654?i=724614188&uo=4",
+          "year": 1997,
+          "fact": "",
+          "options": [
+            "Animal Nitrate — Suede",
+            "Spice Up Your Life — Spice Girls",
+            "Girls & Boys — Blur",
+            "Sound of the Underground — Girls Aloud"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/af/68/bf/af68bfe9-c447-3d03-25dd-3edd5129c350/mzaf_3425295693121731744.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/13/96/50/139650ee-571d-a428-9ea4-ca6cf2d0bbbd/094638392057.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/im-gonna-be-500-miles/693789043?i=693789044&uo=4",
+          "year": 1988,
+          "fact": "",
+          "options": [
+            "I'm Gonna Be (500 Miles) — The Proclaimers",
+            "A Little Respect — Erasure",
+            "Faith — George Michael",
+            "This Charming Man — The Smiths"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7b/c8/25/7bc8251f-c3cc-b4c2-dddd-392a47ebc6c1/mzaf_17218623918291587421.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/6b/b6/72/6bb672a6-acc3-10c0-cf82-29db1426b3bb/196871403429.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/i-predict-a-riot/1729597543?i=1729597991&uo=4",
+          "year": 2004,
+          "fact": "",
+          "options": [
+            "Suddenly I See — KT Tunstall",
+            "You're Beautiful — James Blunt",
+            "America — Razorlight",
+            "I Predict a Riot — Kaiser Chiefs"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/13/0e/6b/130e6b69-0fd5-b7aa-9b84-98fa1bc8af99/mzaf_9718048732643603679.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music49/v4/c7/18/7a/c7187a0e-1119-9f32-946c-44c20f6bf4bf/dj.zyxtuymr.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/holding-back-the-years/281625025?i=281625342&uo=4",
+          "year": 1986,
+          "fact": "",
+          "options": [
+            "Don't You (Forget About Me) — Simple Minds",
+            "Holding Back the Years — Simply Red",
+            "In the Air Tonight — Phil Collins",
+            "Don't You Want Me — The Human League"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ef/4c/d8/ef4cd875-8874-a060-d707-577a0aae1fad/mzaf_4569947726894675965.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/da/d6/45/dad645c4-445f-4d1e-db04-81319b9d16a8/mzm.nibcpusg.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/another-love-radio-edit/1023316754?i=1023317162&uo=4",
+          "year": 2013,
+          "fact": "",
+          "options": [
+            "Another Love — Tom Odell",
+            "2002 — Anne-Marie",
+            "One Day Like This — Elbow",
+            "The A Team — Ed Sheeran"
+          ],
+          "answerIndex": 0
+        }
+      ]
+    },
+    {
+      "id": "rare",
+      "name": "Rare Answer",
+      "questions": [
+        {
+          "type": "rare",
+          "question": "Name a Teletubby",
+          "answers": [
+            {
+              "name": "Tinky Winky",
+              "alts": [],
+              "zone": 6,
+              "points": 10
+            },
+            {
+              "name": "Po",
+              "alts": [],
+              "zone": 6,
+              "points": 10
+            },
+            {
+              "name": "Laa-Laa",
+              "alts": [
+                "Laa Laa",
+                "Lala",
+                "La La"
+              ],
+              "zone": 5,
+              "points": 25
+            },
+            {
+              "name": "Dipsy",
+              "alts": [],
+              "zone": 5,
+              "points": 25
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
