@@ -1,0 +1,489 @@
+{
+  "date": "2026-12-10",
+  "theme": "",
+  "difficulty": {
+    "day": "Thursday",
+    "label": "Tough"
+  },
+  "rounds": [
+    {
+      "id": "general",
+      "name": "General Knowledge",
+      "questions": [
+        {
+          "type": "text",
+          "question": "Which country won the 1966 FIFA World Cup?",
+          "category": "Sport",
+          "fact": "",
+          "options": [
+            "Portugal",
+            "England",
+            "Brazil",
+            "West Germany"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "text",
+          "question": "Which band sang \"Wonderwall\"?",
+          "category": "Music",
+          "fact": "",
+          "options": [
+            "Blur",
+            "Pulp",
+            "The Verve",
+            "Oasis"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "text",
+          "question": "If you are \"skint\", what are you?",
+          "category": "Language",
+          "fact": "",
+          "alts": [
+            "Broke",
+            "Poor",
+            "Penniless",
+            "Hard up",
+            "Short of money",
+            "No money",
+            "Out of cash"
+          ],
+          "options": [
+            "Freezing cold",
+            "Very tired",
+            "Out of money",
+            "Drunk"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "text",
+          "question": "What is the smallest city in the UK by population?",
+          "category": "Geography",
+          "fact": "St Davids in Pembrokeshire has fewer than 2,000 residents.",
+          "options": [
+            "St Davids",
+            "St Asaph",
+            "Ely",
+            "Wells"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "text",
+          "question": "Which anonymous street artist is closely associated with Bristol?",
+          "category": "Art",
+          "fact": "",
+          "options": [
+            "Invader",
+            "Shepard Fairey",
+            "Stik",
+            "Banksy"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "text",
+          "question": "Which royal house did Queen Victoria belong to?",
+          "category": "Royalty",
+          "fact": "",
+          "options": [
+            "Stuart",
+            "Tudor",
+            "Windsor",
+            "Hanover"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "text",
+          "question": "In which year was the Battle of Agincourt?",
+          "category": "History",
+          "fact": "",
+          "options": [
+            "1415",
+            "1346",
+            "1356",
+            "1485"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "text",
+          "question": "Who was Prime Minister when the UK joined the EEC in 1973?",
+          "category": "Politics",
+          "fact": "",
+          "options": [
+            "Harold Macmillan",
+            "Edward Heath",
+            "Harold Wilson",
+            "James Callaghan"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "text",
+          "question": "What is a whole herring that has been split, salted and cold-smoked called?",
+          "category": "Food",
+          "fact": "",
+          "alts": [
+            "Kippers"
+          ],
+          "options": [
+            "Arbroath smokie",
+            "Kipper",
+            "Rollmop",
+            "Finnan haddie"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "text",
+          "question": "What is the name of the giant radio telescope at Jodrell Bank in Cheshire?",
+          "category": "Science",
+          "fact": "",
+          "alts": [
+            "Lovell"
+          ],
+          "options": [
+            "Lovell Telescope",
+            "Herschel Telescope",
+            "Hubble Telescope",
+            "Isaac Newton Telescope"
+          ],
+          "answerIndex": 0
+        }
+      ]
+    },
+    {
+      "id": "picture",
+      "name": "Picture Round",
+      "questions": [
+        {
+          "type": "picture",
+          "question": "Who is this?",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Alan_turing_header.jpg/500px-Alan_turing_header.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Alan_turing_header.jpg/330px-Alan_turing_header.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Alan Turing",
+          "creditUrl": "https://en.wikipedia.org/wiki/Alan_Turing",
+          "fact": "Alan Mathison Turing was an English mathematician and logician widely regarded as the father of theoretical computer science.",
+          "alts": [],
+          "options": [
+            "Queen Victoria",
+            "Emmeline Pankhurst",
+            "Oliver Cromwell",
+            "Alan Turing"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "picture",
+          "question": "Name this natural landmark",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Scafell_massif.jpg/960px-Scafell_massif.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Scafell_massif.jpg/500px-Scafell_massif.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Scafell Pike",
+          "creditUrl": "https://en.wikipedia.org/wiki/Scafell_Pike",
+          "fact": "Scafell Pike is a mountain in the Lake District region of Cumbria, England, but traditionally in the historic county of Cumberland.",
+          "alts": [],
+          "options": [
+            "White Cliffs of Dover",
+            "Scafell Pike",
+            "Durdle Door",
+            "Glen Coe"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "picture",
+          "question": "Name this landmark",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/London-Eye-2009.JPG/960px-London-Eye-2009.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/London-Eye-2009.JPG/500px-London-Eye-2009.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — London Eye",
+          "creditUrl": "https://en.wikipedia.org/wiki/London_Eye",
+          "fact": "The London Eye, originally the Millennium Wheel, is a cantilevered observation wheel on the South Bank of the River Thames in London.",
+          "alts": [],
+          "options": [
+            "Titanic Belfast",
+            "Gateshead Millennium Bridge",
+            "London Eye",
+            "Eden Project"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "picture",
+          "question": "Name this cathedral or abbey",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/WinCath30Je6-4836wiki.jpg/960px-WinCath30Je6-4836wiki.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/WinCath30Je6-4836wiki.jpg/500px-WinCath30Je6-4836wiki.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Winchester Cathedral",
+          "creditUrl": "https://en.wikipedia.org/wiki/Winchester_Cathedral",
+          "fact": "Winchester Cathedral, formally the Cathedral Church of the Holy Trinity and of Saint Peter and Saint Paul and of Saint Swithun in Winchester, is the cathedral of the city of Winchester, England, and is among the largest in Northern Europe.",
+          "alts": [],
+          "options": [
+            "Hereford Cathedral",
+            "Wells Cathedral",
+            "Winchester Cathedral",
+            "Salisbury Cathedral"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "picture",
+          "question": "Who is this?",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/David_Beckham_UNICEF_%28cropped2%29.jpg/500px-David_Beckham_UNICEF_%28cropped2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/David_Beckham_UNICEF_%28cropped2%29.jpg/330px-David_Beckham_UNICEF_%28cropped2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — David Beckham",
+          "creditUrl": "https://en.wikipedia.org/wiki/David_Beckham",
+          "fact": "Sir David Robert Joseph Beckham is an English former professional footballer, the president and co-owner of Inter Miami CF and co-owner of Salford City F.C..",
+          "alts": [],
+          "options": [
+            "Chris Hoy",
+            "Harry Kane",
+            "David Beckham",
+            "Bobby Moore"
+          ],
+          "answerIndex": 2
+        }
+      ]
+    },
+    {
+      "id": "music",
+      "name": "Guess the Song",
+      "questions": [
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a8/b4/44/a8b44446-28fd-c30f-a925-a7b4a0503227/mzaf_1527951293641633552.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/dd/07/e4/dd07e4cb-d4b3-2896-d4e5-2462bd748f67/886444678384.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/only-love-can-hurt-like-this/925879145?i=925879284&uo=4",
+          "year": 2014,
+          "fact": "",
+          "options": [
+            "Story of My Life — One Direction",
+            "Fire — Kasabian",
+            "Only Love Can Hurt Like This — Paloma Faith",
+            "Rather Be — Clean Bandit"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/35/7c/f7/357cf7a8-e162-ac52-d1a9-2f8cd8940682/mzaf_3377799065221763472.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/24/c8/75/24c8750b-30fe-894d-afed-13c71b8e9f5f/00602517212077.rgb.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/america/1443209903?i=1443209929&uo=4",
+          "year": 2006,
+          "fact": "",
+          "options": [
+            "Chasing Cars — Snow Patrol",
+            "What Makes You Beautiful — One Direction",
+            "America — Razorlight",
+            "Someone Like You — Adele"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/05/3b/80/053b8034-f220-2952-6220-8f4117d6e126/mzaf_9473828645058223239.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/d2/d8/d6/d2d8d6ad-85d4-7024-9726-e1f312beb522/603497889754.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/in-the-air-tonight/1076060805?i=1076060806&uo=4",
+          "year": 1981,
+          "fact": "",
+          "options": [
+            "Come On Eileen — Dexys Midnight Runners",
+            "Rockin' All Over the World — Status Quo",
+            "In the Air Tonight — Phil Collins",
+            "Baggy Trousers — Madness"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0a/3a/fb/0a3afb0c-ea06-4825-3448-8ef274b0c7b0/mzaf_9454770184011052005.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/3a/3d/0d/3a3d0dfb-e573-ddec-e680-14d4274f66fa/mzi.kygbtmhw.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/animal-nitrate/431233376?i=431233381&uo=4",
+          "year": 1993,
+          "fact": "",
+          "options": [
+            "She Drives Me Crazy — Fine Young Cannibals",
+            "Parklife — Blur",
+            "Firestarter — The Prodigy",
+            "Animal Nitrate — Suede"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/24/e7/0d/24e70d33-3210-cb67-de22-634204fd6198/mzaf_15342444168056439582.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/b1/31/1e/b1311edc-95ca-c57e-e5b3-30f46fb4c564/00602527746401.rgb.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/down-with-the-trumpets/1445853092?i=1445853097&uo=4",
+          "year": 2011,
+          "fact": "",
+          "options": [
+            "Burn — Ellie Goulding",
+            "Down with the Trumpets — Rizzle Kicks",
+            "Budapest — George Ezra",
+            "That's Not My Name — The Ting Tings"
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "rare",
+      "name": "Rare Answer",
+      "questions": [
+        {
+          "type": "rare",
+          "question": "Name a property on the UK Monopoly board (not a station or utility)",
+          "answers": [
+            {
+              "name": "Mayfair",
+              "alts": [],
+              "zone": 6,
+              "points": 10
+            },
+            {
+              "name": "Park Lane",
+              "alts": [],
+              "zone": 6,
+              "points": 10
+            },
+            {
+              "name": "Old Kent Road",
+              "alts": [],
+              "zone": 6,
+              "points": 10
+            },
+            {
+              "name": "Oxford Street",
+              "alts": [],
+              "zone": 5,
+              "points": 25
+            },
+            {
+              "name": "Regent Street",
+              "alts": [],
+              "zone": 5,
+              "points": 25
+            },
+            {
+              "name": "Bond Street",
+              "alts": [],
+              "zone": 5,
+              "points": 25
+            },
+            {
+              "name": "Trafalgar Square",
+              "alts": [],
+              "zone": 5,
+              "points": 25
+            },
+            {
+              "name": "Leicester Square",
+              "alts": [],
+              "zone": 5,
+              "points": 25
+            },
+            {
+              "name": "Piccadilly",
+              "alts": [],
+              "zone": 4,
+              "points": 40
+            },
+            {
+              "name": "Whitechapel Road",
+              "alts": [
+                "Whitechapel"
+              ],
+              "zone": 4,
+              "points": 40
+            },
+            {
+              "name": "Pall Mall",
+              "alts": [],
+              "zone": 4,
+              "points": 40
+            },
+            {
+              "name": "Fleet Street",
+              "alts": [],
+              "zone": 4,
+              "points": 40
+            },
+            {
+              "name": "Strand",
+              "alts": [
+                "The Strand"
+              ],
+              "zone": 4,
+              "points": 40
+            },
+            {
+              "name": "Coventry Street",
+              "alts": [],
+              "zone": 3,
+              "points": 60
+            },
+            {
+              "name": "Whitehall",
+              "alts": [],
+              "zone": 3,
+              "points": 60
+            },
+            {
+              "name": "Euston Road",
+              "alts": [],
+              "zone": 3,
+              "points": 60
+            },
+            {
+              "name": "Bow Street",
+              "alts": [],
+              "zone": 3,
+              "points": 60
+            },
+            {
+              "name": "The Angel Islington",
+              "alts": [
+                "Angel Islington",
+                "The Angel"
+              ],
+              "zone": 3,
+              "points": 60
+            },
+            {
+              "name": "Pentonville Road",
+              "alts": [],
+              "zone": 2,
+              "points": 80
+            },
+            {
+              "name": "Marlborough Street",
+              "alts": [],
+              "zone": 2,
+              "points": 80
+            },
+            {
+              "name": "Vine Street",
+              "alts": [],
+              "zone": 2,
+              "points": 80
+            },
+            {
+              "name": "Northumberland Avenue",
+              "alts": [],
+              "zone": 2,
+              "points": 80
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
