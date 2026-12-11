@@ -1,0 +1,397 @@
+{
+  "date": "2026-12-11",
+  "theme": "",
+  "difficulty": {
+    "day": "Friday",
+    "label": "Hard"
+  },
+  "rounds": [
+    {
+      "id": "general",
+      "name": "General Knowledge",
+      "questions": [
+        {
+          "type": "text",
+          "question": "Which Welsh dish is a savoury cheese sauce poured over toast?",
+          "category": "Food",
+          "fact": "",
+          "alts": [
+            "Welsh rabbit",
+            "Rarebit"
+          ],
+          "options": [
+            "Laverbread",
+            "Welsh rarebit",
+            "Cawl",
+            "Glamorgan sausage"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "text",
+          "question": "Which Roman emperor ordered a wall built across northern England?",
+          "category": "History",
+          "fact": "",
+          "options": [
+            "Augustus",
+            "Caligula",
+            "Nero",
+            "Hadrian"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "text",
+          "question": "Who became the first British winner of the Tour de France in 2012?",
+          "category": "Sport",
+          "fact": "",
+          "options": [
+            "Chris Froome",
+            "Geraint Thomas",
+            "Bradley Wiggins",
+            "Mark Cavendish"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "text",
+          "question": "In Blackadder, what is the name of Blackadder's dim servant?",
+          "category": "TV",
+          "fact": "",
+          "options": [
+            "Baldrick",
+            "Melchett",
+            "Darling",
+            "Percy"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "text",
+          "question": "What is the narrowest part of the English Channel called?",
+          "category": "Geography",
+          "fact": "",
+          "alts": [
+            "Dover Strait",
+            "Straits of Dover",
+            "Pas de Calais"
+          ],
+          "options": [
+            "Strait of Gibraltar",
+            "The Solent",
+            "Strait of Dover",
+            "Menai Strait"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "text",
+          "question": "Edward Jenner developed a vaccine against which disease?",
+          "category": "Science",
+          "fact": "",
+          "options": [
+            "Polio",
+            "Measles",
+            "Cholera",
+            "Smallpox"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "text",
+          "question": "Which British film about two Olympic runners won Best Picture in 1982?",
+          "category": "Film",
+          "fact": "",
+          "options": [
+            "Gandhi",
+            "Chariots of Fire",
+            "Shakespeare in Love",
+            "The English Patient"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "text",
+          "question": "Who was the father of Queen Elizabeth II?",
+          "category": "Royalty",
+          "fact": "",
+          "options": [
+            "George V",
+            "George VI",
+            "Edward VIII",
+            "Edward VII"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "text",
+          "question": "Keir Hardie was a founder of which political party?",
+          "category": "Politics",
+          "fact": "",
+          "options": [
+            "Labour",
+            "Liberal Democrats",
+            "SDP",
+            "Plaid Cymru"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "text",
+          "question": "Which novelist wrote \"Middlemarch\" under a male pen name?",
+          "category": "Literature",
+          "fact": "Her real name was Mary Ann Evans.",
+          "alts": [
+            "Eliot"
+          ],
+          "options": [
+            "George Eliot",
+            "Acton Bell",
+            "Currer Bell",
+            "Ellis Bell"
+          ],
+          "answerIndex": 0
+        }
+      ]
+    },
+    {
+      "id": "picture",
+      "name": "Picture Round",
+      "questions": [
+        {
+          "type": "picture",
+          "question": "Who is this?",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/2023_London_Marathon_-_Sir_Mo_Farah_%282%29_%28cropped%29.jpg/330px-2023_London_Marathon_-_Sir_Mo_Farah_%282%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/2023_London_Marathon_-_Sir_Mo_Farah_%282%29_%28cropped%29.jpg/330px-2023_London_Marathon_-_Sir_Mo_Farah_%282%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Mo Farah",
+          "creditUrl": "https://en.wikipedia.org/wiki/Mo_Farah",
+          "fact": "Sir Mohamed Muktar Jama Farah is a British former long-distance runner.",
+          "alts": [],
+          "options": [
+            "Emma Raducanu",
+            "Mo Farah",
+            "Bobby Moore",
+            "Harry Kane"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "picture",
+          "question": "Name this dish",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Sausage_and_mash_with_peas.jpg/960px-Sausage_and_mash_with_peas.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Sausage_and_mash_with_peas.jpg/500px-Sausage_and_mash_with_peas.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Bangers and mash",
+          "creditUrl": "https://en.wikipedia.org/wiki/Bangers_and_mash",
+          "fact": "Bangers and mash or sausages and mash is a traditional and popular British and Irish dish consisting of sausages and mashed potato.",
+          "alts": [],
+          "options": [
+            "Toad in the hole",
+            "Beef Wellington",
+            "Bangers and mash",
+            "Victoria sponge"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "picture",
+          "question": "Who is this?",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/HoratioNelson1.jpg/960px-HoratioNelson1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/HoratioNelson1.jpg/500px-HoratioNelson1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Horatio Nelson, 1st Viscount Nelson",
+          "creditUrl": "https://en.wikipedia.org/wiki/Horatio_Nelson%2C_1st_Viscount_Nelson",
+          "fact": "Vice-Admiral of the White Horatio Nelson, 1st Viscount Nelson was a Royal Navy officer whose leadership, grasp of strategy and unconventional tactics led to multiple decisive naval victories during the French Revolutionary and Napoleonic Wars.",
+          "alts": [
+            "Horatio Nelson, 1st Viscount Nelson"
+          ],
+          "options": [
+            "Queen Victoria",
+            "Florence Nightingale",
+            "Emmeline Pankhurst",
+            "Admiral Nelson"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "picture",
+          "question": "Name this landmark",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Newcastle-upon-Tyne-bridges-and-skyline_cropped.jpg/960px-Newcastle-upon-Tyne-bridges-and-skyline_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Newcastle-upon-Tyne-bridges-and-skyline_cropped.jpg/500px-Newcastle-upon-Tyne-bridges-and-skyline_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Gateshead Millennium Bridge",
+          "creditUrl": "https://en.wikipedia.org/wiki/Gateshead_Millennium_Bridge",
+          "fact": "The Gateshead Millennium Bridge is a pedestrian and cyclist tilt bridge spanning the River Tyne between Gateshead arts quarter on the south bank and Newcastle upon Tyne's Quayside area on the north bank.",
+          "alts": [],
+          "options": [
+            "Gateshead Millennium Bridge",
+            "Pontcysyllte Aqueduct",
+            "Eden Project",
+            "Spinnaker Tower"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "picture",
+          "question": "Name this British icon",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Aston_Martin_DB5_%28Skyfall%29.jpg/960px-Aston_Martin_DB5_%28Skyfall%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Aston_Martin_DB5_%28Skyfall%29.jpg/500px-Aston_Martin_DB5_%28Skyfall%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Aston Martin DB5",
+          "creditUrl": "https://en.wikipedia.org/wiki/Aston_Martin_DB5",
+          "fact": "The Aston Martin DB5 is a British grand tourer (GT) produced by Aston Martin and designed by Italian coachbuilder Carrozzeria Touring Superleggera.",
+          "alts": [],
+          "options": [
+            "Red telephone box",
+            "Penny Black",
+            "Concorde",
+            "Aston Martin DB5"
+          ],
+          "answerIndex": 3
+        }
+      ]
+    },
+    {
+      "id": "music",
+      "name": "Guess the Song",
+      "questions": [
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/30/bf/36/30bf36c4-e838-c113-887b-ba5a2c30724f/mzaf_10823613985745240222.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/76/0b/25/760b2571-3220-80ac-2374-0794494f88b0/13UAAIM44623.rgb.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/burn/1440817635?i=1440817913&uo=4",
+          "year": 2013,
+          "fact": "",
+          "options": [
+            "That's Not My Name — The Ting Tings",
+            "Mercy — Duffy",
+            "Burn — Ellie Goulding",
+            "2002 — Anne-Marie"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/83/e6/18/83e61841-fefa-5efd-3f75-b29873d2f8f8/mzaf_17885139495200073289.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/28/f4/8b/28f48b42-d3f9-829a-38c9-4d1de3729a97/cover.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/our-house-2009-remaster/1777028449?i=1777028455&uo=4",
+          "year": 1982,
+          "fact": "",
+          "options": [
+            "Message in a Bottle — The Police",
+            "Last Christmas — Wham!",
+            "Up the Junction — Squeeze",
+            "Our House — Madness"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fb/c1/e7/fbc1e7ac-2336-092a-8df9-08e27162894f/mzaf_4505609599697887179.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/f1/49/7f/f1497f9d-b925-fa25-0834-195616a19be3/5414939541971.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/you-really-got-me/1436281532?i=1436281753&uo=4",
+          "year": 1964,
+          "fact": "",
+          "options": [
+            "Space Oddity — David Bowie",
+            "Son of a Preacher Man — Dusty Springfield",
+            "It's Not Unusual — Tom Jones",
+            "You Really Got Me — The Kinks"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/85/81/1f/85811f8a-d1e0-36a8-7356-b8a3b14801c7/mzaf_29415853794239430.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music49/v4/06/20/9e/06209e89-3c17-0ac9-2a50-3d1c204248dd/5060158735853.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/cant-stand-me-now-live-at-the-o2-academy-glasgow/1076944888?i=1076945082&uo=4",
+          "year": 2004,
+          "fact": "",
+          "options": [
+            "Sound of the Underground — Girls Aloud",
+            "America — Razorlight",
+            "Can't Stand Me Now — The Libertines",
+            "Rehab — Amy Winehouse"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ee/fc/a2/eefca267-f237-1c85-fc55-a56b8eb5313b/mzaf_11368745055105092042.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/b7/ef/3c/b7ef3c51-6984-7af0-75ee-8ea985ee9279/00008811147921.rgb.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/the-day-we-caught-the-train/1444193618?i=1444193799&uo=4",
+          "year": 1996,
+          "fact": "",
+          "options": [
+            "Animal Nitrate — Suede",
+            "Words — Boyzone",
+            "The Day We Caught the Train — Ocean Colour Scene",
+            "Flying Without Wings — Westlife"
+          ],
+          "answerIndex": 2
+        }
+      ]
+    },
+    {
+      "id": "rare",
+      "name": "Rare Answer",
+      "questions": [
+        {
+          "type": "rare",
+          "question": "Name a planet in our solar system",
+          "answers": [
+            {
+              "name": "Mars",
+              "alts": [],
+              "zone": 6,
+              "points": 10
+            },
+            {
+              "name": "Jupiter",
+              "alts": [],
+              "zone": 6,
+              "points": 10
+            },
+            {
+              "name": "Earth",
+              "alts": [],
+              "zone": 6,
+              "points": 10
+            },
+            {
+              "name": "Saturn",
+              "alts": [],
+              "zone": 5,
+              "points": 25
+            },
+            {
+              "name": "Venus",
+              "alts": [],
+              "zone": 5,
+              "points": 25
+            },
+            {
+              "name": "Mercury",
+              "alts": [],
+              "zone": 4,
+              "points": 40
+            },
+            {
+              "name": "Neptune",
+              "alts": [],
+              "zone": 4,
+              "points": 40
+            },
+            {
+              "name": "Uranus",
+              "alts": [],
+              "zone": 3,
+              "points": 60
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
