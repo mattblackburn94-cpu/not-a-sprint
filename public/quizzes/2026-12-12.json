@@ -1,0 +1,406 @@
+{
+  "date": "2026-12-12",
+  "theme": "",
+  "difficulty": {
+    "day": "Saturday",
+    "label": "Very hard"
+  },
+  "rounds": [
+    {
+      "id": "general",
+      "name": "General Knowledge",
+      "questions": [
+        {
+          "type": "text",
+          "question": "Whose saint's day falls on 17 March?",
+          "category": "Culture",
+          "fact": "",
+          "options": [
+            "St Patrick",
+            "St Andrew",
+            "St David",
+            "St George"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "text",
+          "question": "Which nurse was known as \"the Lady with the Lamp\"?",
+          "category": "History",
+          "fact": "",
+          "options": [
+            "Edith Cavell",
+            "Florence Nightingale",
+            "Elizabeth Fry",
+            "Mary Seacole"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "text",
+          "question": "Which London-born director made \"Psycho\" and \"The Birds\"?",
+          "category": "Film",
+          "fact": "",
+          "options": [
+            "Carol Reed",
+            "Ridley Scott",
+            "Alfred Hitchcock",
+            "David Lean"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "text",
+          "question": "How many MPs sit in the House of Commons?",
+          "category": "Politics",
+          "fact": "",
+          "options": [
+            "600",
+            "700",
+            "650",
+            "635"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "text",
+          "question": "Which seabird is nicknamed the \"sea parrot\"?",
+          "category": "Nature",
+          "fact": "",
+          "options": [
+            "Gannet",
+            "Razorbill",
+            "Puffin",
+            "Guillemot"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "text",
+          "question": "Who won heptathlon gold for Great Britain at London 2012?",
+          "category": "Sport",
+          "fact": "",
+          "alts": [
+            "Jessica Ennis-Hill",
+            "Jess Ennis"
+          ],
+          "options": [
+            "Denise Lewis",
+            "Katarina Johnson-Thompson",
+            "Kelly Holmes",
+            "Jessica Ennis"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "text",
+          "question": "Who was Poet Laureate from 1984 until 1998?",
+          "category": "Literature",
+          "fact": "",
+          "options": [
+            "Ted Hughes",
+            "Philip Larkin",
+            "John Betjeman",
+            "Andrew Motion"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "text",
+          "question": "Who composed the \"Enigma Variations\"?",
+          "category": "Music",
+          "fact": "",
+          "options": [
+            "Benjamin Britten",
+            "Gustav Holst",
+            "Ralph Vaughan Williams",
+            "Edward Elgar"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "text",
+          "question": "Which railway, opened in 1825, was the first public railway to use steam locomotives?",
+          "category": "Transport",
+          "fact": "",
+          "alts": [
+            "Stockton & Darlington"
+          ],
+          "options": [
+            "Liverpool and Manchester Railway",
+            "Stockton and Darlington Railway",
+            "London and Birmingham Railway",
+            "Great Western Railway"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "text",
+          "question": "In Northern Ireland, what is fadge?",
+          "category": "Food",
+          "fact": "",
+          "alts": [
+            "Potato farl",
+            "Potato cake",
+            "Tattie bread",
+            "Potato bread"
+          ],
+          "options": [
+            "Potato bread",
+            "Oatcake",
+            "Fruit loaf",
+            "Soda bread"
+          ],
+          "answerIndex": 0
+        }
+      ]
+    },
+    {
+      "id": "picture",
+      "name": "Picture Round",
+      "questions": [
+        {
+          "type": "picture",
+          "question": "Name this dish",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/One_scotch_egg_%28No_jar_of_Marmite%29.jpg/960px-One_scotch_egg_%28No_jar_of_Marmite%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/One_scotch_egg_%28No_jar_of_Marmite%29.jpg/500px-One_scotch_egg_%28No_jar_of_Marmite%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Scotch egg",
+          "creditUrl": "https://en.wikipedia.org/wiki/Scotch_egg",
+          "fact": "A Scotch egg is a hard-boiled egg wrapped in sausage meat, coated in breadcrumbs and baked or deep-fried.",
+          "alts": [],
+          "options": [
+            "Welsh cake",
+            "Mince pie",
+            "Eccles cake",
+            "Scotch egg"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "picture",
+          "question": "Name this British icon",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Penny_black.jpg/330px-Penny_black.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Penny_black.jpg/330px-Penny_black.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Penny Black",
+          "creditUrl": "https://en.wikipedia.org/wiki/Penny_Black",
+          "fact": "The Penny Black was the world's first adhesive postage stamp used in a public postal system.",
+          "alts": [],
+          "options": [
+            "Aston Martin DB5",
+            "Black cab",
+            "Penny Black",
+            "Post box"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "picture",
+          "question": "Name this cathedral or abbey",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/St_Davids_Cathedral_Sept2018.jpg/960px-St_Davids_Cathedral_Sept2018.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/St_Davids_Cathedral_Sept2018.jpg/500px-St_Davids_Cathedral_Sept2018.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — St Davids Cathedral",
+          "creditUrl": "https://en.wikipedia.org/wiki/St_Davids_Cathedral",
+          "fact": "St Davids Cathedral is a Church in Wales cathedral situated in St Davids, Britain's smallest city, in the county of Pembrokeshire, near the most westerly point of Wales.",
+          "alts": [],
+          "options": [
+            "St Davids Cathedral",
+            "Ely Cathedral",
+            "Lincoln Cathedral",
+            "Liverpool Metropolitan Cathedral"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "picture",
+          "question": "Name this animal",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Border_Collie_600.jpg/500px-Border_Collie_600.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Border_Collie_600.jpg/330px-Border_Collie_600.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Border Collie",
+          "creditUrl": "https://en.wikipedia.org/wiki/Border_Collie",
+          "fact": "The Border Collie is a breed of British herding dog of the collie type of medium size.",
+          "alts": [],
+          "options": [
+            "Adder",
+            "Red squirrel",
+            "Mountain hare",
+            "Border Collie"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "picture",
+          "question": "Who is this?",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/David-Bowie_Chicago_2002-08-08_photoby_Adam-Bielawski-cropped.jpg/330px-David-Bowie_Chicago_2002-08-08_photoby_Adam-Bielawski-cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/David-Bowie_Chicago_2002-08-08_photoby_Adam-Bielawski-cropped.jpg/330px-David-Bowie_Chicago_2002-08-08_photoby_Adam-Bielawski-cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — David Bowie",
+          "creditUrl": "https://en.wikipedia.org/wiki/David_Bowie",
+          "fact": "David Robert Jones, known as David Bowie, was an English singer, songwriter and actor.",
+          "alts": [],
+          "options": [
+            "Elton John",
+            "David Bowie",
+            "Dua Lipa",
+            "Paul McCartney"
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "music",
+      "name": "Guess the Song",
+      "questions": [
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a9/45/14/a9451405-650f-d7e0-a28b-d556df39311a/mzaf_14518933615444673954.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/aa/1d/80/aa1d8016-d66e-71cc-42ac-6ec25948d6e1/15UMGIM55858.rgb.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/wild-thing/1443146981?i=1443147583&uo=4",
+          "year": 1966,
+          "fact": "",
+          "options": [
+            "Maggie May — Rod Stewart",
+            "He Ain't Heavy, He's My Brother — The Hollies",
+            "Wild Thing — The Troggs",
+            "Your Song — Elton John"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/69/1d/f8/691df8dd-5ab4-c6f7-3b6f-b0a3289daeec/mzaf_14082243196704419848.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a0/d0/03/a0d003fa-430f-bf0b-b150-94ff9a66e14e/dj.bmegvknk.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/true/693097094?i=693097096&uo=4",
+          "year": 1983,
+          "fact": "",
+          "options": [
+            "Don't Stop Me Now — Queen",
+            "True — Spandau Ballet",
+            "Tainted Love — Soft Cell",
+            "Message in a Bottle — The Police"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d2/38/f0/d238f015-847a-6a10-09e4-9f00391a59bb/mzaf_6669203872576217423.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/28/6e/43/286e43ed-12e3-f007-966f-ebd6c25b96bf/15UMGIM42148.rgb.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/dont-you-forget-about-me-12-version/1443233330?i=1443234133&uo=4",
+          "year": 1985,
+          "fact": "",
+          "options": [
+            "Only You — Yazoo",
+            "Rio — Duran Duran",
+            "Don't You (Forget About Me) — Simple Minds",
+            "True — Spandau Ballet"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/86/a9/f2/86a9f254-b93f-82ab-c623-93aa430cfb80/mzaf_5851022853375591244.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/40/e9/a0/40e9a0eb-a64b-a2ca-1b94-ef9bcc2da8fc/5414939486470.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/needles-and-pins/1439694791?i=1439694815&uo=4",
+          "year": 1964,
+          "fact": "",
+          "options": [
+            "A Whiter Shade of Pale — Procol Harum",
+            "Needles and Pins — The Searchers",
+            "Hey Jude — The Beatles",
+            "My Generation — The Who"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/47/45/08/47450805-94b9-2f0b-06ac-0daec1ef24f1/mzaf_15359995274010238416.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Features/32/47/7a/dj.dsykcein.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/i-bet-you-look-good-on-the-dancefloor/81018981?i=81018975&uo=4",
+          "year": 2005,
+          "fact": "",
+          "options": [
+            "I Bet You Look Good on the Dancefloor — Arctic Monkeys",
+            "Club Foot — Kasabian",
+            "Chasing Pavements — Adele",
+            "About You Now — Sugababes"
+          ],
+          "answerIndex": 0
+        }
+      ]
+    },
+    {
+      "id": "rare",
+      "name": "Rare Answer",
+      "questions": [
+        {
+          "type": "rare",
+          "question": "Name a character from A. A. Milne's Winnie-the-Pooh books",
+          "answers": [
+            {
+              "name": "Winnie-the-Pooh",
+              "alts": [
+                "Winnie the Pooh",
+                "Pooh",
+                "Pooh Bear"
+              ],
+              "zone": 6,
+              "points": 10
+            },
+            {
+              "name": "Tigger",
+              "alts": [],
+              "zone": 6,
+              "points": 10
+            },
+            {
+              "name": "Eeyore",
+              "alts": [],
+              "zone": 6,
+              "points": 10
+            },
+            {
+              "name": "Piglet",
+              "alts": [],
+              "zone": 6,
+              "points": 10
+            },
+            {
+              "name": "Christopher Robin",
+              "alts": [],
+              "zone": 5,
+              "points": 25
+            },
+            {
+              "name": "Owl",
+              "alts": [],
+              "zone": 5,
+              "points": 25
+            },
+            {
+              "name": "Rabbit",
+              "alts": [],
+              "zone": 5,
+              "points": 25
+            },
+            {
+              "name": "Kanga",
+              "alts": [],
+              "zone": 4,
+              "points": 40
+            },
+            {
+              "name": "Roo",
+              "alts": [],
+              "zone": 4,
+              "points": 40
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
