@@ -1,0 +1,536 @@
+{
+  "date": "2026-12-13",
+  "theme": "",
+  "difficulty": {
+    "day": "Sunday",
+    "label": "Brutal"
+  },
+  "rounds": [
+    {
+      "id": "general",
+      "name": "General Knowledge",
+      "questions": [
+        {
+          "type": "text",
+          "question": "Which country shares the island of Ireland with Northern Ireland but is not part of the UK?",
+          "category": "Geography",
+          "fact": "",
+          "alts": [
+            "Ireland",
+            "Eire",
+            "Southern Ireland"
+          ],
+          "options": [
+            "Wales",
+            "Scotland",
+            "Republic of Ireland",
+            "Isle of Man"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "text",
+          "question": "In Scotland, a small whisky is \"a wee...\" what?",
+          "category": "Language",
+          "fact": "",
+          "alts": [
+            "Wee dram"
+          ],
+          "options": [
+            "Glen",
+            "Ceilidh",
+            "Bothy",
+            "Dram"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "text",
+          "question": "In which city is the Crucible Theatre, home of the World Snooker Championship?",
+          "category": "Sport",
+          "fact": "",
+          "options": [
+            "Sheffield",
+            "Manchester",
+            "Nottingham",
+            "Leeds"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "text",
+          "question": "Who was the first actor to play James Bond in an Eon Productions film?",
+          "category": "Film",
+          "fact": "",
+          "options": [
+            "David Niven",
+            "George Lazenby",
+            "Sean Connery",
+            "Roger Moore"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "text",
+          "question": "The Tolpuddle Martyrs came from which county?",
+          "category": "History",
+          "fact": "",
+          "options": [
+            "Devon",
+            "Somerset",
+            "Dorset",
+            "Wiltshire"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "text",
+          "question": "What is the chemical symbol for tin?",
+          "category": "Science",
+          "fact": "It comes from the Latin \"stannum\".",
+          "options": [
+            "Si",
+            "Ti",
+            "Tn",
+            "Sn"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "text",
+          "question": "Which comedian co-created and starred in \"Phoenix Nights\"?",
+          "category": "TV",
+          "fact": "",
+          "options": [
+            "Johnny Vegas",
+            "Steve Coogan",
+            "Paddy McGuinness",
+            "Peter Kay"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "text",
+          "question": "Which cheese may, by law, only be made in Leicestershire, Derbyshire and Nottinghamshire?",
+          "category": "Food",
+          "fact": "",
+          "options": [
+            "Stilton",
+            "Red Leicester",
+            "Wensleydale",
+            "Double Gloucester"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "text",
+          "question": "Which queen reigned jointly with her husband William III?",
+          "category": "Royalty",
+          "fact": "",
+          "options": [
+            "Catherine of Braganza",
+            "Mary II",
+            "Anne",
+            "Mary I"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "text",
+          "question": "What was David Bowie's real surname?",
+          "category": "Music",
+          "fact": "He was born David Robert Jones in Brixton in 1947.",
+          "options": [
+            "Jones",
+            "Smith",
+            "Davies",
+            "Bolan"
+          ],
+          "answerIndex": 0
+        }
+      ]
+    },
+    {
+      "id": "picture",
+      "name": "Picture Round",
+      "questions": [
+        {
+          "type": "picture",
+          "question": "Name this dish",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Stornoway_Black_Pudding.jpg/960px-Stornoway_Black_Pudding.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Stornoway_Black_Pudding.jpg/500px-Stornoway_Black_Pudding.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Black pudding",
+          "creditUrl": "https://en.wikipedia.org/wiki/Black_pudding",
+          "fact": "Black pudding is a type of blood sausage originating in the United Kingdom and Ireland.",
+          "alts": [],
+          "options": [
+            "Black pudding",
+            "Bakewell tart",
+            "Shepherd's pie",
+            "Welsh rarebit"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "picture",
+          "question": "Name this landmark",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Battersea_Power_Station_from_the_river.jpg/960px-Battersea_Power_Station_from_the_river.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Battersea_Power_Station_from_the_river.jpg/500px-Battersea_Power_Station_from_the_river.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Battersea Power Station",
+          "creditUrl": "https://en.wikipedia.org/wiki/Battersea_Power_Station",
+          "fact": "Battersea Power Station is a preserved coal-fired power station located on the south bank of the River Thames in Nine Elms in the London Borough of Wandsworth.",
+          "alts": [],
+          "options": [
+            "Houses of Parliament",
+            "Radcliffe Camera",
+            "Battersea Power Station",
+            "Spinnaker Tower"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "picture",
+          "question": "Name this stadium",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Lords-Cricket-Ground-Pavilion-06-08-2017.jpg/960px-Lords-Cricket-Ground-Pavilion-06-08-2017.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Lords-Cricket-Ground-Pavilion-06-08-2017.jpg/500px-Lords-Cricket-Ground-Pavilion-06-08-2017.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Lord's",
+          "creditUrl": "https://en.wikipedia.org/wiki/Lord's",
+          "fact": "Lord's Cricket Ground, better known as Lord's, is a cricket venue at St John's Wood, historically in Middlesex and now in the City of Westminster, England.",
+          "alts": [],
+          "options": [
+            "Wembley Stadium",
+            "Lord's",
+            "Twickenham Stadium",
+            "Celtic Park"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "picture",
+          "question": "Who is this?",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Charles_Darwin_seated_crop.jpg/960px-Charles_Darwin_seated_crop.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Charles_Darwin_seated_crop.jpg/500px-Charles_Darwin_seated_crop.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Charles Darwin",
+          "creditUrl": "https://en.wikipedia.org/wiki/Charles_Darwin",
+          "fact": "Charles Robert Darwin was an English naturalist, geologist, and biologist, widely known for his contributions to evolutionary biology.",
+          "alts": [],
+          "options": [
+            "Charles Darwin",
+            "Isambard Kingdom Brunel",
+            "Charles Dickens",
+            "Oliver Cromwell"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "picture",
+          "question": "Name this cathedral or abbey",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/York_Minster_%282797690%29.jpg/960px-York_Minster_%282797690%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/York_Minster_%282797690%29.jpg/500px-York_Minster_%282797690%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — York Minster",
+          "creditUrl": "https://en.wikipedia.org/wiki/York_Minster",
+          "fact": "York Minster, formally the Cathedral and Metropolitical Church of St Peter in York, is an Anglican cathedral in the city of York, North Yorkshire, England.",
+          "alts": [],
+          "options": [
+            "Wells Cathedral",
+            "York Minster",
+            "St Giles' Cathedral",
+            "Exeter Cathedral"
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "music",
+      "name": "Guess the Song",
+      "questions": [
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e8/d2/fc/e8d2fc70-afa6-230b-4e0f-32f1f99ea8b1/mzaf_18434333048034740247.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/b0/47/cf/b047cf32-2af6-7ed5-754e-e4eed488be27/886446561875.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/shotgun/1331589118?i=1331589486&uo=4",
+          "year": 2018,
+          "fact": "",
+          "options": [
+            "Stay With Me — Sam Smith",
+            "Burn — Ellie Goulding",
+            "Chaise Longue — Wet Leg",
+            "Shotgun — George Ezra"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d7/d8/87/d7d8871d-fe84-118e-67a3-4041f99615ec/mzaf_4181826253487065954.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c6/3d/2e/c63d2e45-4189-8c60-d453-df57d743fe32/13UABIM51624.rgb.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/dont-you-want-me-remastered/726172503?i=726172619&uo=4",
+          "year": 1981,
+          "fact": "",
+          "options": [
+            "Everybody Wants to Rule the World — Tears For Fears",
+            "Don't You Want Me — The Human League",
+            "West End Girls — Pet Shop Boys",
+            "Roxanne — The Police"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2a/93/b8/2a93b896-0482-09c8-7596-b831398a8b11/mzaf_11608803345305453228.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/7c/a5/df/7ca5df5e-c59d-3267-4571-6ce0dac1a383/00602547280381.rgb.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/king/1440817042?i=1440817254&uo=4",
+          "year": 2015,
+          "fact": "",
+          "options": [
+            "Next to Me — Emeli Sandé",
+            "King — Years & Years",
+            "Stay With Me — Sam Smith",
+            "Don't Call Me Up — Mabel"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cb/7b/ad/cb7bad7f-5dce-e5ea-2f07-058b545b9d26/mzaf_14635043105101811279.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/7b/d7/8f/7bd78f1a-0030-131a-5e70-a8ffe15d6887/0724383335053.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/alright/1437461696?i=1437461702&uo=4",
+          "year": 1995,
+          "fact": "",
+          "options": [
+            "The Day We Caught the Train — Ocean Colour Scene",
+            "Animal Nitrate — Suede",
+            "Alright — Supergrass",
+            "A Design for Life — Manic Street Preachers"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/28/de/9d/28de9d70-b9c9-be23-5529-df4b10c5030f/mzaf_18047850957021090475.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/22/c5/a0/22c5a086-f246-98fd-c26e-2db44f39aef2/887829123284.png/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/chaise-longue/1569685744?i=1569685987&uo=4",
+          "year": 2021,
+          "fact": "",
+          "options": [
+            "Chaise Longue — Wet Leg",
+            "Shape of You — Ed Sheeran",
+            "As It Was — Harry Styles",
+            "Shout Out to My Ex — Little Mix"
+          ],
+          "answerIndex": 0
+        }
+      ]
+    },
+    {
+      "id": "rare",
+      "name": "Rare Answer",
+      "questions": [
+        {
+          "type": "rare",
+          "question": "Name a sea area from the BBC Shipping Forecast",
+          "answers": [
+            {
+              "name": "Dogger",
+              "alts": [],
+              "zone": 6,
+              "points": 10
+            },
+            {
+              "name": "Viking",
+              "alts": [],
+              "zone": 5,
+              "points": 25
+            },
+            {
+              "name": "Thames",
+              "alts": [],
+              "zone": 5,
+              "points": 25
+            },
+            {
+              "name": "Dover",
+              "alts": [],
+              "zone": 5,
+              "points": 25
+            },
+            {
+              "name": "Irish Sea",
+              "alts": [],
+              "zone": 5,
+              "points": 25
+            },
+            {
+              "name": "Fisher",
+              "alts": [],
+              "zone": 4,
+              "points": 40
+            },
+            {
+              "name": "German Bight",
+              "alts": [],
+              "zone": 4,
+              "points": 40
+            },
+            {
+              "name": "Humber",
+              "alts": [],
+              "zone": 4,
+              "points": 40
+            },
+            {
+              "name": "Wight",
+              "alts": [],
+              "zone": 4,
+              "points": 40
+            },
+            {
+              "name": "Portland",
+              "alts": [],
+              "zone": 4,
+              "points": 40
+            },
+            {
+              "name": "Plymouth",
+              "alts": [],
+              "zone": 4,
+              "points": 40
+            },
+            {
+              "name": "Biscay",
+              "alts": [],
+              "zone": 4,
+              "points": 40
+            },
+            {
+              "name": "Rockall",
+              "alts": [],
+              "zone": 4,
+              "points": 40
+            },
+            {
+              "name": "Malin",
+              "alts": [],
+              "zone": 4,
+              "points": 40
+            },
+            {
+              "name": "Hebrides",
+              "alts": [],
+              "zone": 4,
+              "points": 40
+            },
+            {
+              "name": "Fastnet",
+              "alts": [],
+              "zone": 4,
+              "points": 40
+            },
+            {
+              "name": "Lundy",
+              "alts": [],
+              "zone": 4,
+              "points": 40
+            },
+            {
+              "name": "Forth",
+              "alts": [],
+              "zone": 4,
+              "points": 40
+            },
+            {
+              "name": "Tyne",
+              "alts": [],
+              "zone": 4,
+              "points": 40
+            },
+            {
+              "name": "Cromarty",
+              "alts": [],
+              "zone": 3,
+              "points": 60
+            },
+            {
+              "name": "Forties",
+              "alts": [],
+              "zone": 3,
+              "points": 60
+            },
+            {
+              "name": "Shannon",
+              "alts": [],
+              "zone": 3,
+              "points": 60
+            },
+            {
+              "name": "Fair Isle",
+              "alts": [],
+              "zone": 3,
+              "points": 60
+            },
+            {
+              "name": "Faeroes",
+              "alts": [
+                "Faroes",
+                "Faroe"
+              ],
+              "zone": 3,
+              "points": 60
+            },
+            {
+              "name": "Bailey",
+              "alts": [],
+              "zone": 3,
+              "points": 60
+            },
+            {
+              "name": "Sole",
+              "alts": [],
+              "zone": 3,
+              "points": 60
+            },
+            {
+              "name": "Trafalgar",
+              "alts": [],
+              "zone": 3,
+              "points": 60
+            },
+            {
+              "name": "FitzRoy",
+              "alts": [
+                "Fitz Roy"
+              ],
+              "zone": 2,
+              "points": 80
+            },
+            {
+              "name": "North Utsire",
+              "alts": [],
+              "zone": 2,
+              "points": 80
+            },
+            {
+              "name": "South Utsire",
+              "alts": [],
+              "zone": 2,
+              "points": 80
+            },
+            {
+              "name": "Southeast Iceland",
+              "alts": [
+                "South East Iceland"
+              ],
+              "zone": 2,
+              "points": 80
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
