@@ -1,0 +1,411 @@
+{
+  "date": "2026-12-14",
+  "theme": "",
+  "difficulty": {
+    "day": "Monday",
+    "label": "Gentle"
+  },
+  "rounds": [
+    {
+      "id": "general",
+      "name": "General Knowledge",
+      "questions": [
+        {
+          "type": "text",
+          "question": "Which county is nicknamed \"God's Own County\"?",
+          "category": "Geography",
+          "fact": "",
+          "options": [
+            "Kent",
+            "Devon",
+            "Cornwall",
+            "Yorkshire"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "text",
+          "question": "Which football club is nicknamed \"the Red Devils\"?",
+          "category": "Sport",
+          "fact": "",
+          "alts": [
+            "Man Utd",
+            "Man United",
+            "United"
+          ],
+          "options": [
+            "Nottingham Forest",
+            "Liverpool",
+            "Arsenal",
+            "Manchester United"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "text",
+          "question": "Which ITV quiz show pits contestants against \"the Chaser\"?",
+          "category": "TV",
+          "fact": "",
+          "options": [
+            "The Chase",
+            "Tipping Point",
+            "Eggheads",
+            "Pointless"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "text",
+          "question": "Which actor plays Mr Bean?",
+          "category": "Film",
+          "fact": "",
+          "options": [
+            "Stephen Fry",
+            "Hugh Laurie",
+            "Rowan Atkinson",
+            "John Cleese"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "text",
+          "question": "At sea level, at what temperature in Celsius does water boil?",
+          "category": "Science",
+          "fact": "",
+          "options": [
+            "80",
+            "90",
+            "212",
+            "100"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "text",
+          "question": "Which king abdicated in 1936?",
+          "category": "History",
+          "fact": "",
+          "options": [
+            "Edward VIII",
+            "Edward VII",
+            "George VI",
+            "George V"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "text",
+          "question": "What is the flat, round bread loaf from the North East, often filled with ham and pease pudding, called?",
+          "category": "Food",
+          "fact": "",
+          "alts": [
+            "Stottie cake",
+            "Stotty",
+            "Stotty cake"
+          ],
+          "options": [
+            "Stottie",
+            "Barm cake",
+            "Cob",
+            "Bap"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "text",
+          "question": "On which street is the Prime Minister's official residence?",
+          "category": "Politics",
+          "fact": "",
+          "alts": [
+            "Number 10",
+            "No 10",
+            "10 Downing Street"
+          ],
+          "options": [
+            "Whitehall",
+            "Pall Mall",
+            "The Strand",
+            "Downing Street"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "text",
+          "question": "Which architect designed the Shard?",
+          "category": "Art",
+          "fact": "",
+          "options": [
+            "Richard Rogers",
+            "Renzo Piano",
+            "Zaha Hadid",
+            "Norman Foster"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "text",
+          "question": "Which charity single was the UK Christmas number one in 1984?",
+          "category": "Music",
+          "fact": "",
+          "alts": [
+            "Band Aid",
+            "Do They Know Its Christmas"
+          ],
+          "options": [
+            "Last Christmas",
+            "Merry Xmas Everybody",
+            "Fairytale of New York",
+            "Do They Know It's Christmas?"
+          ],
+          "answerIndex": 3
+        }
+      ]
+    },
+    {
+      "id": "picture",
+      "name": "Picture Round",
+      "questions": [
+        {
+          "type": "picture",
+          "question": "Name this natural landmark",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Kynance_087.jpg/960px-Kynance_087.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Kynance_087.jpg/500px-Kynance_087.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Kynance Cove",
+          "creditUrl": "https://en.wikipedia.org/wiki/Kynance_Cove",
+          "fact": "Kynance Cove is a cove on the eastern side of Mount's Bay, Cornwall, England.",
+          "alts": [],
+          "options": [
+            "Kynance Cove",
+            "Arthur's Seat",
+            "Scafell Pike",
+            "White Cliffs of Dover"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "picture",
+          "question": "Name this dish",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Eton_Mess_2025-2_%28cropped%29.jpg/960px-Eton_Mess_2025-2_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Eton_Mess_2025-2_%28cropped%29.jpg/500px-Eton_Mess_2025-2_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Eton mess",
+          "creditUrl": "https://en.wikipedia.org/wiki/Eton_mess",
+          "fact": "Eton mess is a traditional English dessert consisting of a mixture of strawberries or other berries, meringue, and whipped cream.",
+          "alts": [],
+          "options": [
+            "Eton mess",
+            "Sunday roast",
+            "Bangers and mash",
+            "Bread and butter pudding"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "picture",
+          "question": "Name this British icon",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Spitfire_-_Season_Premiere_Airshow_2018_%28cropped%29.jpg/960px-Spitfire_-_Season_Premiere_Airshow_2018_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Spitfire_-_Season_Premiere_Airshow_2018_%28cropped%29.jpg/500px-Spitfire_-_Season_Premiere_Airshow_2018_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Supermarine Spitfire",
+          "creditUrl": "https://en.wikipedia.org/wiki/Supermarine_Spitfire",
+          "fact": "The Supermarine Spitfire is a British single-seat fighter aircraft that was used by the Royal Air Force and other Allied countries before, during, and after World War II.",
+          "alts": [
+            "Supermarine Spitfire"
+          ],
+          "options": [
+            "Mallard",
+            "Spitfire",
+            "Jaguar E-Type",
+            "Mini"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "picture",
+          "question": "Name this animal",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Lepus_timidus_-_%D0%95%D0%B2%D0%B3%D0%B5%D0%BD%D0%B8%D0%B9_%D0%95%D0%B3%D0%BE%D1%80%D0%B5%D0%B9%D1%87%D0%B5%D0%BD%D0%BA%D0%BE%D0%B2_-_96446302.jpeg/960px-Lepus_timidus_-_%D0%95%D0%B2%D0%B3%D0%B5%D0%BD%D0%B8%D0%B9_%D0%95%D0%B3%D0%BE%D1%80%D0%B5%D0%B9%D1%87%D0%B5%D0%BD%D0%BA%D0%BE%D0%B2_-_96446302.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Lepus_timidus_-_%D0%95%D0%B2%D0%B3%D0%B5%D0%BD%D0%B8%D0%B9_%D0%95%D0%B3%D0%BE%D1%80%D0%B5%D0%B9%D1%87%D0%B5%D0%BD%D0%BA%D0%BE%D0%B2_-_96446302.jpeg/500px-Lepus_timidus_-_%D0%95%D0%B2%D0%B3%D0%B5%D0%BD%D0%B8%D0%B9_%D0%95%D0%B3%D0%BE%D1%80%D0%B5%D0%B9%D1%87%D0%B5%D0%BD%D0%BA%D0%BE%D0%B2_-_96446302.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Mountain hare",
+          "creditUrl": "https://en.wikipedia.org/wiki/Mountain_hare",
+          "fact": "The mountain hare or arctic hare, also known as blue hare, tundra hare, variable hare, white hare, snow hare, alpine hare, and Irish hare, is a species of hare that is largely adapted to polar and mountainous habitats in the Palearctic realm.",
+          "alts": [],
+          "options": [
+            "Grey seal",
+            "Mountain hare",
+            "Highland cattle",
+            "Badger"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "picture",
+          "question": "Name this castle",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/LindisfarneCastleHolyIsland.jpg/960px-LindisfarneCastleHolyIsland.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/LindisfarneCastleHolyIsland.jpg/500px-LindisfarneCastleHolyIsland.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Lindisfarne Castle",
+          "creditUrl": "https://en.wikipedia.org/wiki/Lindisfarne_Castle",
+          "fact": "Lindisfarne Castle is a 16th-century castle located on Holy Island, near Berwick-upon-Tweed, Northumberland, England, much altered by Sir Edwin Lutyens in 1901.",
+          "alts": [],
+          "options": [
+            "Corfe Castle",
+            "Warwick Castle",
+            "Lindisfarne Castle",
+            "Windsor Castle"
+          ],
+          "answerIndex": 2
+        }
+      ]
+    },
+    {
+      "id": "music",
+      "name": "Guess the Song",
+      "questions": [
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/93/16/4f/93164f25-ad79-9774-39bf-af4c9dc5aaa9/mzaf_3905829786335187160.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/48/5e/29/485e29e0-7ff6-7e79-5dc1-8939ab389ddb/mzi.byipgken.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/acceptable-in-the-80s/256277919?i=256277985&uo=4",
+          "year": 2007,
+          "fact": "",
+          "options": [
+            "The A Team — Ed Sheeran",
+            "Acceptable in the 80s — Calvin Harris",
+            "About You Now — Sugababes",
+            "Club Foot — Kasabian"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1b/a9/ed/1ba9edf2-e7ee-ac0e-0281-4a0aeb9d51ae/mzaf_711779754571172731.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/e0/f3/40/e0f34081-7305-765f-8855-6dbd2ca72410/4050538356748.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/downtown/1620863757?i=1620863759&uo=4",
+          "year": 1964,
+          "fact": "",
+          "options": [
+            "Itchycoo Park — Small Faces",
+            "Downtown — Petula Clark",
+            "Help! — The Beatles",
+            "Paint It Black — The Rolling Stones"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/86/f4/31/86f431cf-7796-ca37-3654-fea4d4476d40/mzaf_16729675522481742188.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/d7/f6/93/d7f69365-6fd1-f201-600a-efb548f3fd3d/190296133619.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/she-drives-me-crazy/1621292505?i=1621292519&uo=4",
+          "year": 1989,
+          "fact": "",
+          "options": [
+            "A Little Respect — Erasure",
+            "Two Tribes — Frankie Goes To Hollywood",
+            "Animal Nitrate — Suede",
+            "She Drives Me Crazy — Fine Young Cannibals"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/45/3d/ac/453dac1a-3491-ac5d-5cde-30863125edba/mzaf_15176544829399343427.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/62/22/de/6222decd-b867-fd1d-e7c8-8b223400d9f4/dj.qeomarik.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/west-end-girls/696083863?i=696087915&uo=4",
+          "year": 1985,
+          "fact": "",
+          "options": [
+            "Tainted Love — Soft Cell",
+            "Venus — Bananarama",
+            "West End Girls — Pet Shop Boys",
+            "Come On Eileen — Dexys Midnight Runners"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0a/59/f2/0a59f205-382d-f0a0-32ac-e7a61ad840d0/mzaf_7929677222644259686.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/eb/4a/f9/eb4af984-fc68-56ab-7b89-1d070c04e1dd/5099765318524.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/last-christmas-single-version/202117886?i=202117984&uo=4",
+          "year": 1984,
+          "fact": "",
+          "options": [
+            "Last Christmas — Wham!",
+            "Karma Chameleon — Culture Club",
+            "Cars — Gary Numan",
+            "Roxanne — The Police"
+          ],
+          "answerIndex": 0
+        }
+      ]
+    },
+    {
+      "id": "rare",
+      "name": "Rare Answer",
+      "questions": [
+        {
+          "type": "rare",
+          "question": "Name a Tudor monarch",
+          "answers": [
+            {
+              "name": "Henry VIII",
+              "alts": [
+                "Henry the Eighth",
+                "Henry 8"
+              ],
+              "zone": 6,
+              "points": 10
+            },
+            {
+              "name": "Elizabeth I",
+              "alts": [
+                "Elizabeth the First",
+                "Elizabeth 1"
+              ],
+              "zone": 6,
+              "points": 10
+            },
+            {
+              "name": "Henry VII",
+              "alts": [
+                "Henry the Seventh",
+                "Henry 7"
+              ],
+              "zone": 5,
+              "points": 25
+            },
+            {
+              "name": "Mary I",
+              "alts": [
+                "Mary Tudor",
+                "Bloody Mary",
+                "Mary 1",
+                "Mary the First"
+              ],
+              "zone": 4,
+              "points": 40
+            },
+            {
+              "name": "Edward VI",
+              "alts": [
+                "Edward the Sixth",
+                "Edward 6"
+              ],
+              "zone": 3,
+              "points": 60
+            },
+            {
+              "name": "Lady Jane Grey",
+              "alts": [
+                "Jane Grey"
+              ],
+              "zone": 1,
+              "points": 100
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
