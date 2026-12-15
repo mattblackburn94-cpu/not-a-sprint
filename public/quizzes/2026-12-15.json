@@ -1,0 +1,388 @@
+{
+  "date": "2026-12-15",
+  "theme": "",
+  "difficulty": {
+    "day": "Tuesday",
+    "label": "Steady"
+  },
+  "rounds": [
+    {
+      "id": "general",
+      "name": "General Knowledge",
+      "questions": [
+        {
+          "type": "text",
+          "question": "In which year did the Great Fire of London happen?",
+          "category": "History",
+          "fact": "",
+          "options": [
+            "1666",
+            "1605",
+            "1702",
+            "1066"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "text",
+          "question": "Whose catchphrase was \"Nice to see you, to see you nice\"?",
+          "category": "TV",
+          "fact": "",
+          "alts": [
+            "Brucie"
+          ],
+          "options": [
+            "Bob Monkhouse",
+            "Terry Wogan",
+            "Bruce Forsyth",
+            "Des O'Connor"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "text",
+          "question": "If someone offers you a \"cuppa\", what are you being offered?",
+          "category": "Food",
+          "fact": "",
+          "options": [
+            "Soup",
+            "Cake",
+            "Tea",
+            "Beer"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "text",
+          "question": "Land's End is in which county?",
+          "category": "Geography",
+          "fact": "",
+          "options": [
+            "Devon",
+            "Dorset",
+            "Cornwall",
+            "Somerset"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "text",
+          "question": "What does \"gobsmacked\" mean?",
+          "category": "Language",
+          "fact": "",
+          "alts": [
+            "Amazed",
+            "Shocked",
+            "Stunned",
+            "Surprised",
+            "Speechless",
+            "Flabbergasted"
+          ],
+          "options": [
+            "Astonished",
+            "Punched",
+            "Hungry",
+            "Embarrassed"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "text",
+          "question": "At which country house did Alan Turing work as a codebreaker in the Second World War?",
+          "category": "Science",
+          "fact": "",
+          "options": [
+            "Jodrell Bank",
+            "Bletchley Park",
+            "Chartwell",
+            "Porton Down"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "text",
+          "question": "Which author created Middle-earth?",
+          "category": "Literature",
+          "fact": "",
+          "options": [
+            "J.R.R. Tolkien",
+            "Lewis Carroll",
+            "C.S. Lewis",
+            "Terry Pratchett"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "text",
+          "question": "Who was the first monarch of the House of Windsor?",
+          "category": "Royalty",
+          "fact": "The name was adopted in 1917, replacing Saxe-Coburg and Gotha.",
+          "options": [
+            "George V",
+            "Victoria",
+            "George VI",
+            "Edward VII"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "text",
+          "question": "In which year did England win the Rugby World Cup?",
+          "category": "Sport",
+          "fact": "",
+          "options": [
+            "1999",
+            "2007",
+            "2019",
+            "2003"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "text",
+          "question": "Which is the UK's smallest bird, named after the gold stripe on its head?",
+          "category": "Nature",
+          "fact": "",
+          "alts": [
+            "Gold crest"
+          ],
+          "options": [
+            "Goldcrest",
+            "Long-tailed tit",
+            "Blue tit",
+            "Wren"
+          ],
+          "answerIndex": 0
+        }
+      ]
+    },
+    {
+      "id": "picture",
+      "name": "Picture Round",
+      "questions": [
+        {
+          "type": "picture",
+          "question": "Who is this?",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Sir_Winston_Churchill_-_19086236948_%28restored%29.jpg/960px-Sir_Winston_Churchill_-_19086236948_%28restored%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Sir_Winston_Churchill_-_19086236948_%28restored%29.jpg/500px-Sir_Winston_Churchill_-_19086236948_%28restored%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Winston Churchill",
+          "creditUrl": "https://en.wikipedia.org/wiki/Winston_Churchill",
+          "fact": "Sir Winston Leonard Spencer Churchill was a British statesman, military officer, and writer who was Prime Minister of the United Kingdom from 1940 to 1945, during the Second World War, and again from 1951 to 1955.",
+          "alts": [],
+          "options": [
+            "Winston Churchill",
+            "Admiral Nelson",
+            "Isaac Newton",
+            "Jane Austen"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "picture",
+          "question": "Name this British icon",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Jaguar_E-Type_Series_1_3.8_Litre_1961.jpg/960px-Jaguar_E-Type_Series_1_3.8_Litre_1961.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Jaguar_E-Type_Series_1_3.8_Litre_1961.jpg/500px-Jaguar_E-Type_Series_1_3.8_Litre_1961.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Jaguar E-Type",
+          "creditUrl": "https://en.wikipedia.org/wiki/Jaguar_E-Type",
+          "fact": "The Jaguar E-Type, or the Jaguar XK-E for the North American market, is a British front-engined sports car that was manufactured by Jaguar Cars Ltd from 1961 to 1974.",
+          "alts": [],
+          "options": [
+            "Vulcan bomber",
+            "Sutton Hoo helmet",
+            "Jaguar E-Type",
+            "Aston Martin DB5"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "picture",
+          "question": "Name this natural landmark",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Scotland-Staffa-Fingals-Cave-1900.jpg/960px-Scotland-Staffa-Fingals-Cave-1900.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Scotland-Staffa-Fingals-Cave-1900.jpg/500px-Scotland-Staffa-Fingals-Cave-1900.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Fingal's Cave",
+          "creditUrl": "https://en.wikipedia.org/wiki/Fingal's_Cave",
+          "fact": "Fingal's Cave is a sea cave on the uninhabited island of Staffa, in the Inner Hebrides of Scotland, known for its natural acoustics.",
+          "alts": [],
+          "options": [
+            "Fingal's Cave",
+            "Old Man of Hoy",
+            "Loch Ness",
+            "Old Man of Storr"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "picture",
+          "question": "Name this castle",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Caernarfon_Castle_1994.jpg/960px-Caernarfon_Castle_1994.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Caernarfon_Castle_1994.jpg/500px-Caernarfon_Castle_1994.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Caernarfon Castle",
+          "creditUrl": "https://en.wikipedia.org/wiki/Caernarfon_Castle",
+          "fact": "Caernarfon Castle is a medieval fortress in Gwynedd, north-west Wales.",
+          "alts": [],
+          "options": [
+            "Urquhart Castle",
+            "Carrickfergus Castle",
+            "Conwy Castle",
+            "Caernarfon Castle"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "picture",
+          "question": "Name this dish",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Scotland_Haggis.jpg/960px-Scotland_Haggis.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Scotland_Haggis.jpg/500px-Scotland_Haggis.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Haggis",
+          "creditUrl": "https://en.wikipedia.org/wiki/Haggis",
+          "fact": "Haggis is a savoury pudding and sausage containing sheep's pluck, minced with chopped onion, oatmeal, suet, seasonings, and salt, mixed with stock, and cooked while traditionally encased in the animal's stomach though now an artificial casing is often used instead.",
+          "alts": [],
+          "options": [
+            "Welsh cake",
+            "Beef Wellington",
+            "Haggis",
+            "Sunday roast"
+          ],
+          "answerIndex": 2
+        }
+      ]
+    },
+    {
+      "id": "music",
+      "name": "Guess the Song",
+      "questions": [
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d9/07/de/d907de57-4278-6d01-bf79-12591cbc4b5f/mzaf_17810630535208521925.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/01/05/18/0105189c-9608-fb39-975c-a4dbc066da7e/21UMGIM57237.rgb.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/wannabe/1582664359?i=1582664367&uo=4",
+          "year": 1996,
+          "fact": "",
+          "options": [
+            "Don't Look Back in Anger — Oasis",
+            "Alright — Supergrass",
+            "Wannabe — Spice Girls",
+            "Sit Down — James"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0f/24/ca/0f24cae7-922b-5d94-7cb5-f31ed211ec2e/mzaf_5861073984927278865.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/89/e0/59/89e0595b-6cfb-ee43-eb31-89e5eb8c3a69/634904074050.png/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/hello/1051332740?i=1051333148&uo=4",
+          "year": 2015,
+          "fact": "",
+          "options": [
+            "Story of My Life — One Direction",
+            "Only Love Can Hurt Like This — Paloma Faith",
+            "Shout Out to My Ex — Little Mix",
+            "Hello — Adele"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bf/0c/88/bf0c881e-2598-fd60-2376-9a48b4e6d015/mzaf_18161330722267240538.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/7b/c5/97/7bc59704-5dcc-16e5-d223-3a3c9dc15cbd/00602537947058.rgb.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/going-underground/1442895266?i=1442895802&uo=4",
+          "year": 1980,
+          "fact": "",
+          "options": [
+            "Don't Stop Me Now — Queen",
+            "Going Underground — The Jam",
+            "This Charming Man — The Smiths",
+            "Rockin' All Over the World — Status Quo"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/21/c0/a8/21c0a8a9-dadf-55e5-aeba-50dcc704a736/mzaf_5583157979505295580.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/62/97/32/62973286-5bb3-0de7-c051-8b2de8d95472/cover.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/running-up-that-hill-a-deal-with-god-2018-remaster/1675560565?i=1675560578&uo=4",
+          "year": 1985,
+          "fact": "",
+          "options": [
+            "Holding Back the Years — Simply Red",
+            "Total Eclipse of the Heart — Bonnie Tyler",
+            "True — Spandau Ballet",
+            "Running Up That Hill — Kate Bush"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4b/2b/35/4b2b3543-fb8a-f6cc-b5c3-4c66f039dcd0/mzaf_7222614924240630429.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/29/7e/cf/297ecf27-cda8-b045-0a7a-22414a9408a6/13UABIM73980.rgb.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/pompeii/715531101?i=715531601&uo=4",
+          "year": 2013,
+          "fact": "",
+          "options": [
+            "Down with the Trumpets — Rizzle Kicks",
+            "2002 — Anne-Marie",
+            "Another Love — Tom Odell",
+            "Pompeii — Bastille"
+          ],
+          "answerIndex": 3
+        }
+      ]
+    },
+    {
+      "id": "rare",
+      "name": "Rare Answer",
+      "questions": [
+        {
+          "type": "rare",
+          "question": "Name a Wallace and Gromit film",
+          "answers": [
+            {
+              "name": "The Wrong Trousers",
+              "alts": [],
+              "zone": 6,
+              "points": 10
+            },
+            {
+              "name": "A Close Shave",
+              "alts": [],
+              "zone": 6,
+              "points": 10
+            },
+            {
+              "name": "A Grand Day Out",
+              "alts": [],
+              "zone": 5,
+              "points": 25
+            },
+            {
+              "name": "The Curse of the Were-Rabbit",
+              "alts": [
+                "Curse of the Were-Rabbit",
+                "Curse of the Were Rabbit"
+              ],
+              "zone": 5,
+              "points": 25
+            },
+            {
+              "name": "A Matter of Loaf and Death",
+              "alts": [],
+              "zone": 4,
+              "points": 40
+            },
+            {
+              "name": "Vengeance Most Fowl",
+              "alts": [],
+              "zone": 4,
+              "points": 40
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
