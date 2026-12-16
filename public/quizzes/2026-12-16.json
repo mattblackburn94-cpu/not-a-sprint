@@ -1,0 +1,596 @@
+{
+  "date": "2026-12-16",
+  "theme": "",
+  "difficulty": {
+    "day": "Wednesday",
+    "label": "Tricky"
+  },
+  "rounds": [
+    {
+      "id": "general",
+      "name": "General Knowledge",
+      "questions": [
+        {
+          "type": "text",
+          "question": "Which famous horse race is run at Aintree?",
+          "category": "Sport",
+          "fact": "",
+          "options": [
+            "The St Leger",
+            "The Grand National",
+            "The Derby",
+            "The Gold Cup"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "text",
+          "question": "Who was the first Tudor monarch?",
+          "category": "History",
+          "fact": "",
+          "alts": [
+            "Henry Tudor",
+            "Henry 7"
+          ],
+          "options": [
+            "Richard III",
+            "Elizabeth I",
+            "Henry VIII",
+            "Henry VII"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "text",
+          "question": "What is the name of the rail tunnel between England and France?",
+          "category": "Transport",
+          "fact": "",
+          "alts": [
+            "Eurotunnel",
+            "Chunnel"
+          ],
+          "options": [
+            "Channel Tunnel",
+            "Dover Tunnel",
+            "Severn Tunnel",
+            "Seikan Tunnel"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "text",
+          "question": "In which city is the film \"Trainspotting\" mainly set?",
+          "category": "Film",
+          "fact": "",
+          "options": [
+            "Glasgow",
+            "Edinburgh",
+            "Aberdeen",
+            "Dundee"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "text",
+          "question": "What is the name of the pub in Coronation Street?",
+          "category": "TV",
+          "fact": "",
+          "alts": [
+            "Rovers",
+            "The Rovers"
+          ],
+          "options": [
+            "The Queen Vic",
+            "The Woolpack",
+            "The Rovers Return",
+            "The Bull"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "text",
+          "question": "Which city is nicknamed \"the Granite City\"?",
+          "category": "Geography",
+          "fact": "",
+          "options": [
+            "Aberdeen",
+            "Dundee",
+            "Perth",
+            "Inverness"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "text",
+          "question": "Who painted \"The Hay Wain\"?",
+          "category": "Art",
+          "fact": "",
+          "options": [
+            "J.M.W. Turner",
+            "John Constable",
+            "William Hogarth",
+            "Thomas Gainsborough"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "text",
+          "question": "Which novel opens \"It was a bright cold day in April, and the clocks were striking thirteen\"?",
+          "category": "Literature",
+          "fact": "",
+          "alts": [
+            "1984",
+            "Nineteen Eighty Four"
+          ],
+          "options": [
+            "The Day of the Triffids",
+            "Nineteen Eighty-Four",
+            "Brave New World",
+            "Animal Farm"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "text",
+          "question": "Which English scientist identified hydrogen as an element in 1766?",
+          "category": "Science",
+          "fact": "",
+          "options": [
+            "Joseph Priestley",
+            "John Dalton",
+            "Henry Cavendish",
+            "Humphry Davy"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "text",
+          "question": "Which Prime Minister's government introduced the Community Charge, or \"poll tax\"?",
+          "category": "Politics",
+          "fact": "",
+          "options": [
+            "Margaret Thatcher",
+            "Edward Heath",
+            "James Callaghan",
+            "John Major"
+          ],
+          "answerIndex": 0
+        }
+      ]
+    },
+    {
+      "id": "picture",
+      "name": "Picture Round",
+      "questions": [
+        {
+          "type": "picture",
+          "question": "Name this dish",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Bread_pudding_June_2020.jpg/960px-Bread_pudding_June_2020.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Bread_pudding_June_2020.jpg/500px-Bread_pudding_June_2020.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Bread and butter pudding",
+          "creditUrl": "https://en.wikipedia.org/wiki/Bread_and_butter_pudding",
+          "fact": "Bread and butter pudding is a bread pudding in British cuisine.",
+          "alts": [],
+          "options": [
+            "Ploughman's lunch",
+            "Fish and chips",
+            "Bread and butter pudding",
+            "Toad in the hole"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "picture",
+          "question": "Name this natural landmark",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Windermere_Lake_District_from_hill.JPG/960px-Windermere_Lake_District_from_hill.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Windermere_Lake_District_from_hill.JPG/500px-Windermere_Lake_District_from_hill.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Windermere",
+          "creditUrl": "https://en.wikipedia.org/wiki/Windermere",
+          "fact": "Windermere is a ribbon lake in Cumbria, England.",
+          "alts": [],
+          "options": [
+            "Ben Nevis",
+            "White Cliffs of Dover",
+            "Windermere",
+            "Malham Cove"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "picture",
+          "question": "Who is this?",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Olivia_Colman_2022_%28cropped_%29.jpg/960px-Olivia_Colman_2022_%28cropped_%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Olivia_Colman_2022_%28cropped_%29.jpg/500px-Olivia_Colman_2022_%28cropped_%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Olivia Colman",
+          "creditUrl": "https://en.wikipedia.org/wiki/Olivia_Colman",
+          "fact": "Sarah Caroline Sinclair, known professionally as Olivia Colman, is an English actress.",
+          "alts": [],
+          "options": [
+            "Kate Winslet",
+            "David Attenborough",
+            "Olivia Colman",
+            "Benedict Cumberbatch"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "picture",
+          "question": "Who is this?",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Dickens_Gurney_head.jpg/500px-Dickens_Gurney_head.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Dickens_Gurney_head.jpg/330px-Dickens_Gurney_head.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Charles Dickens",
+          "creditUrl": "https://en.wikipedia.org/wiki/Charles_Dickens",
+          "fact": "Charles John Huffam Dickens was an English writer and journalist.",
+          "alts": [],
+          "options": [
+            "Isambard Kingdom Brunel",
+            "Charles Dickens",
+            "Robert Burns",
+            "Charles Darwin"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "picture",
+          "question": "Who is this?",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Prostate_Cancer_Roundtable_with_Sir_Chris_Hoy_%28cropped%29.jpg/960px-Prostate_Cancer_Roundtable_with_Sir_Chris_Hoy_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Prostate_Cancer_Roundtable_with_Sir_Chris_Hoy_%28cropped%29.jpg/500px-Prostate_Cancer_Roundtable_with_Sir_Chris_Hoy_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Chris Hoy",
+          "creditUrl": "https://en.wikipedia.org/wiki/Chris_Hoy",
+          "fact": "Sir Christopher Andrew Hoy is a former track cyclist and racing driver from Scotland who represented Great Britain at the Olympic and World Championships and Scotland at the Commonwealth Games.",
+          "alts": [],
+          "options": [
+            "Bobby Moore",
+            "Harry Kane",
+            "George Best",
+            "Chris Hoy"
+          ],
+          "answerIndex": 3
+        }
+      ]
+    },
+    {
+      "id": "music",
+      "name": "Guess the Song",
+      "questions": [
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/65/eb/89/65eb89f3-63b5-51d1-84e9-362ddb0259e1/mzaf_13469396206931835946.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/ad/d3/3d/add33dea-0a4d-9509-643b-939ba6735733/dj.vpugapfp.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/sweet-dreams-are-made-of-this/207056852?i=207057617&uo=4",
+          "year": 1983,
+          "fact": "",
+          "options": [
+            "Just Can't Get Enough — Depeche Mode",
+            "Red Red Wine — UB40",
+            "Sweet Dreams (Are Made of This) — Eurythmics",
+            "Wake Me Up Before You Go-Go — Wham!"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6e/6b/05/6e6b05df-fd44-5a73-05e0-d2b72641c8a7/mzaf_8003247032181462054.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/8a/71/66/8a71664b-3baa-537b-e008-b32d86da27bc/5099997227755.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/parklife/699665183?i=699665745&uo=4",
+          "year": 1994,
+          "fact": "",
+          "options": [
+            "Karma Police — Radiohead",
+            "Praise You — Fatboy Slim",
+            "Creep — Radiohead",
+            "Parklife — Blur"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ef/6f/a5/ef6fa579-37e9-9cc0-8862-6f1b27e1f67f/mzaf_3582171929390464471.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/fe/73/ea/fe73ea34-fad2-9775-d506-dd3007c4650e/dj.rnstbiqx.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/anyone-who-had-a-heart/722440962?i=722441092&uo=4",
+          "year": 1964,
+          "fact": "",
+          "options": [
+            "Itchycoo Park — Small Faces",
+            "Needles and Pins — The Searchers",
+            "Keep On Running — The Spencer Davis Group",
+            "Anyone Who Had a Heart — Cilla Black"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4f/e8/fd/4fe8fd5d-4800-945f-514e-643f19e24e44/mzaf_12519591212722616735.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/1f/92/a1/1f92a1c3-8b9b-ea86-4188-3acaaf026b83/18UMGIM12449.rgb.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/two-tribes/1367992369?i=1367996012&uo=4",
+          "year": 1984,
+          "fact": "",
+          "options": [
+            "This Charming Man — The Smiths",
+            "Two Tribes — Frankie Goes To Hollywood",
+            "Rio — Duran Duran",
+            "Our House — Madness"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/73/25/a6/7325a6cc-dccb-6db3-a3fd-2adbf892a6d1/mzaf_14664411410531698571.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1b/0e/2b/1b0e2b31-ca19-731c-4302-77d6129ac4b3/0077774623858.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/he-aint-heavy-hes-my-brother/1750072287?i=1750073186&uo=4",
+          "year": 1969,
+          "fact": "",
+          "options": [
+            "Paint It Black — The Rolling Stones",
+            "Waterloo Sunset — The Kinks",
+            "He Ain't Heavy, He's My Brother — The Hollies",
+            "Ballroom Blitz — Sweet"
+          ],
+          "answerIndex": 2
+        }
+      ]
+    },
+    {
+      "id": "rare",
+      "name": "Rare Answer",
+      "questions": [
+        {
+          "type": "rare",
+          "question": "Name a play by William Shakespeare",
+          "answers": [
+            {
+              "name": "Romeo and Juliet",
+              "alts": [
+                "Romeo & Juliet"
+              ],
+              "zone": 6,
+              "points": 10
+            },
+            {
+              "name": "Hamlet",
+              "alts": [],
+              "zone": 6,
+              "points": 10
+            },
+            {
+              "name": "Macbeth",
+              "alts": [],
+              "zone": 6,
+              "points": 10
+            },
+            {
+              "name": "Othello",
+              "alts": [],
+              "zone": 5,
+              "points": 25
+            },
+            {
+              "name": "King Lear",
+              "alts": [],
+              "zone": 5,
+              "points": 25
+            },
+            {
+              "name": "A Midsummer Night's Dream",
+              "alts": [
+                "Midsummer Night's Dream"
+              ],
+              "zone": 5,
+              "points": 25
+            },
+            {
+              "name": "The Merchant of Venice",
+              "alts": [
+                "Merchant of Venice"
+              ],
+              "zone": 5,
+              "points": 25
+            },
+            {
+              "name": "Julius Caesar",
+              "alts": [],
+              "zone": 5,
+              "points": 25
+            },
+            {
+              "name": "Twelfth Night",
+              "alts": [],
+              "zone": 5,
+              "points": 25
+            },
+            {
+              "name": "The Tempest",
+              "alts": [],
+              "zone": 5,
+              "points": 25
+            },
+            {
+              "name": "Much Ado About Nothing",
+              "alts": [],
+              "zone": 5,
+              "points": 25
+            },
+            {
+              "name": "As You Like It",
+              "alts": [],
+              "zone": 4,
+              "points": 40
+            },
+            {
+              "name": "Richard III",
+              "alts": [],
+              "zone": 4,
+              "points": 40
+            },
+            {
+              "name": "Henry V",
+              "alts": [],
+              "zone": 4,
+              "points": 40
+            },
+            {
+              "name": "The Taming of the Shrew",
+              "alts": [
+                "Taming of the Shrew"
+              ],
+              "zone": 4,
+              "points": 40
+            },
+            {
+              "name": "Antony and Cleopatra",
+              "alts": [
+                "Antony & Cleopatra"
+              ],
+              "zone": 4,
+              "points": 40
+            },
+            {
+              "name": "The Winter's Tale",
+              "alts": [
+                "Winter's Tale"
+              ],
+              "zone": 4,
+              "points": 40
+            },
+            {
+              "name": "The Comedy of Errors",
+              "alts": [
+                "Comedy of Errors"
+              ],
+              "zone": 4,
+              "points": 40
+            },
+            {
+              "name": "Measure for Measure",
+              "alts": [],
+              "zone": 4,
+              "points": 40
+            },
+            {
+              "name": "The Merry Wives of Windsor",
+              "alts": [
+                "Merry Wives of Windsor"
+              ],
+              "zone": 4,
+              "points": 40
+            },
+            {
+              "name": "Henry IV",
+              "alts": [
+                "Henry IV Part 1",
+                "Henry IV Part 2"
+              ],
+              "zone": 3,
+              "points": 60
+            },
+            {
+              "name": "Richard II",
+              "alts": [],
+              "zone": 3,
+              "points": 60
+            },
+            {
+              "name": "King John",
+              "alts": [],
+              "zone": 3,
+              "points": 60
+            },
+            {
+              "name": "Coriolanus",
+              "alts": [],
+              "zone": 3,
+              "points": 60
+            },
+            {
+              "name": "Titus Andronicus",
+              "alts": [],
+              "zone": 3,
+              "points": 60
+            },
+            {
+              "name": "Troilus and Cressida",
+              "alts": [],
+              "zone": 3,
+              "points": 60
+            },
+            {
+              "name": "All's Well That Ends Well",
+              "alts": [],
+              "zone": 3,
+              "points": 60
+            },
+            {
+              "name": "Love's Labour's Lost",
+              "alts": [],
+              "zone": 3,
+              "points": 60
+            },
+            {
+              "name": "Cymbeline",
+              "alts": [],
+              "zone": 3,
+              "points": 60
+            },
+            {
+              "name": "The Two Gentlemen of Verona",
+              "alts": [
+                "Two Gentlemen of Verona"
+              ],
+              "zone": 3,
+              "points": 60
+            },
+            {
+              "name": "Henry VI",
+              "alts": [
+                "Henry VI Part 1",
+                "Henry VI Part 2",
+                "Henry VI Part 3"
+              ],
+              "zone": 3,
+              "points": 60
+            },
+            {
+              "name": "Henry VIII",
+              "alts": [],
+              "zone": 3,
+              "points": 60
+            },
+            {
+              "name": "Timon of Athens",
+              "alts": [],
+              "zone": 2,
+              "points": 80
+            },
+            {
+              "name": "Pericles",
+              "alts": [
+                "Pericles, Prince of Tyre"
+              ],
+              "zone": 2,
+              "points": 80
+            },
+            {
+              "name": "The Two Noble Kinsmen",
+              "alts": [
+                "Two Noble Kinsmen"
+              ],
+              "zone": 1,
+              "points": 100
+            },
+            {
+              "name": "Edward III",
+              "alts": [],
+              "zone": 1,
+              "points": 100
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
