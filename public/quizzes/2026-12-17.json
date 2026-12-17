@@ -1,0 +1,406 @@
+{
+  "date": "2026-12-17",
+  "theme": "",
+  "difficulty": {
+    "day": "Thursday",
+    "label": "Tough"
+  },
+  "rounds": [
+    {
+      "id": "general",
+      "name": "General Knowledge",
+      "questions": [
+        {
+          "type": "text",
+          "question": "What is the longest river in Scotland?",
+          "category": "Geography",
+          "fact": "",
+          "options": [
+            "River Clyde",
+            "River Spey",
+            "River Tay",
+            "River Tweed"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "text",
+          "question": "How many wives did Henry VIII have?",
+          "category": "History",
+          "fact": "",
+          "options": [
+            "Seven",
+            "Four",
+            "Six",
+            "Five"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "text",
+          "question": "Which prickly plant is the national emblem of Scotland?",
+          "category": "Culture",
+          "fact": "",
+          "options": [
+            "Gorse",
+            "Thistle",
+            "Holly",
+            "Heather"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "text",
+          "question": "What is the name of the pub in EastEnders?",
+          "category": "TV",
+          "fact": "",
+          "alts": [
+            "Queen Victoria",
+            "The Vic",
+            "Vic"
+          ],
+          "options": [
+            "The Woolpack",
+            "The Rovers Return",
+            "The Nag's Head",
+            "The Queen Vic"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "text",
+          "question": "Which Welsh poet wrote \"Under Milk Wood\"?",
+          "category": "Literature",
+          "fact": "",
+          "options": [
+            "R.S. Thomas",
+            "Dylan Thomas",
+            "Ted Hughes",
+            "Seamus Heaney"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "text",
+          "question": "What is the name of Newcastle United's ground?",
+          "category": "Sport",
+          "fact": "",
+          "options": [
+            "Elland Road",
+            "Stadium of Light",
+            "Riverside Stadium",
+            "St James' Park"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "text",
+          "question": "Who traced an 1854 cholera outbreak in Soho to a single water pump?",
+          "category": "Science",
+          "fact": "",
+          "options": [
+            "John Snow",
+            "Edwin Chadwick",
+            "William Harvey",
+            "Joseph Lister"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "text",
+          "question": "Which traditional British meatball, made with offal and served in gravy, shares its name with a bundle of sticks?",
+          "category": "Food",
+          "fact": "",
+          "alts": [
+            "Faggots"
+          ],
+          "options": [
+            "Rissole",
+            "Scotch egg",
+            "Haslet",
+            "Faggot"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "text",
+          "question": "Which Bristol studio makes the Wallace and Gromit films?",
+          "category": "Film",
+          "fact": "",
+          "alts": [
+            "Aardman"
+          ],
+          "options": [
+            "Cosgrove Hall",
+            "Pixar",
+            "Laika",
+            "Aardman Animations"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "text",
+          "question": "Which series featured the \"Dead Parrot\" sketch?",
+          "category": "TV",
+          "fact": "",
+          "alts": [
+            "Monty Python",
+            "Flying Circus"
+          ],
+          "options": [
+            "Not the Nine O'Clock News",
+            "The Fast Show",
+            "Monty Python's Flying Circus",
+            "The Goodies"
+          ],
+          "answerIndex": 2
+        }
+      ]
+    },
+    {
+      "id": "picture",
+      "name": "Picture Round",
+      "questions": [
+        {
+          "type": "picture",
+          "question": "Name this castle",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Dunnottar_Castle_-_geograph.org.uk_-_8057610.jpg/960px-Dunnottar_Castle_-_geograph.org.uk_-_8057610.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Dunnottar_Castle_-_geograph.org.uk_-_8057610.jpg/500px-Dunnottar_Castle_-_geograph.org.uk_-_8057610.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Dunnottar Castle",
+          "creditUrl": "https://en.wikipedia.org/wiki/Dunnottar_Castle",
+          "fact": "Dunnottar Castle is a ruined medieval fortress located upon a rocky headland on the northeast coast of Scotland, about 2 miles south of Stonehaven in Aberdeenshire.",
+          "alts": [],
+          "options": [
+            "Balmoral Castle",
+            "Dunnottar Castle",
+            "Arundel Castle",
+            "Bamburgh Castle"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "picture",
+          "question": "Name this cathedral or abbey",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Hereford_Cathedral_Exterior_from_NW%2C_Herefordshire%2C_UK_-_Diliff.jpg/960px-Hereford_Cathedral_Exterior_from_NW%2C_Herefordshire%2C_UK_-_Diliff.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Hereford_Cathedral_Exterior_from_NW%2C_Herefordshire%2C_UK_-_Diliff.jpg/500px-Hereford_Cathedral_Exterior_from_NW%2C_Herefordshire%2C_UK_-_Diliff.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Hereford Cathedral",
+          "creditUrl": "https://en.wikipedia.org/wiki/Hereford_Cathedral",
+          "fact": "Hereford Cathedral, formally the Cathedral of Saint Mary the Virgin and Saint Ethelbert the King in Hereford, is a Church of England cathedral in Hereford, England.",
+          "alts": [],
+          "options": [
+            "Ely Cathedral",
+            "Hereford Cathedral",
+            "Glasgow Cathedral",
+            "Exeter Cathedral"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "picture",
+          "question": "Name this dish",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Cornish_Pasty_%28cropped%29.jpeg/960px-Cornish_Pasty_%28cropped%29.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Cornish_Pasty_%28cropped%29.jpeg/500px-Cornish_Pasty_%28cropped%29.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Pasty",
+          "creditUrl": "https://en.wikipedia.org/wiki/Pasty",
+          "fact": "A pasty is a British baked turnover, a variety of which is particularly associated with Cornwall and Devon but has spread all over the United Kingdom and elsewhere through the Cornish diaspora.",
+          "alts": [
+            "Pasty"
+          ],
+          "options": [
+            "Trifle",
+            "Black pudding",
+            "Sticky toffee pudding",
+            "Cornish pasty"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "picture",
+          "question": "Name this landmark",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Millenium_bridge_2015.jpg/960px-Millenium_bridge_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Millenium_bridge_2015.jpg/500px-Millenium_bridge_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Millennium Bridge, London",
+          "creditUrl": "https://en.wikipedia.org/wiki/Millennium_Bridge%2C_London",
+          "fact": "The Millennium Bridge, officially known as the London Millennium Footbridge, is a steel suspension bridge for pedestrians crossing the River Thames in London, England, linking Bankside with the City of London.",
+          "alts": [
+            "Millennium Bridge, London"
+          ],
+          "options": [
+            "Ribblehead Viaduct",
+            "Tate Modern",
+            "Millennium Bridge",
+            "The Gherkin"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "picture",
+          "question": "Who is this?",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/William_Shakespeare_by_John_Taylor%2C_edited.jpg/960px-William_Shakespeare_by_John_Taylor%2C_edited.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/William_Shakespeare_by_John_Taylor%2C_edited.jpg/500px-William_Shakespeare_by_John_Taylor%2C_edited.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — William Shakespeare",
+          "creditUrl": "https://en.wikipedia.org/wiki/William_Shakespeare",
+          "fact": "William Shakespeare was an English playwright, poet and actor.",
+          "alts": [],
+          "options": [
+            "Jane Austen",
+            "Charles Darwin",
+            "William Shakespeare",
+            "Charles Dickens"
+          ],
+          "answerIndex": 2
+        }
+      ]
+    },
+    {
+      "id": "music",
+      "name": "Guess the Song",
+      "questions": [
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ab/e3/86/abe38654-12c3-4cc8-c2f6-5d0bcc47fdae/mzaf_15284605624218473260.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/1b/49/c7/1b49c71d-20a9-56e1-d3a5-cbeac094f2ba/00600753284933.rgb.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/keep-on-running/1440727091?i=1440727118&uo=4",
+          "year": 1965,
+          "fact": "",
+          "options": [
+            "It's Not Unusual — Tom Jones",
+            "She Loves You — The Beatles",
+            "Keep On Running — The Spencer Davis Group",
+            "Paint It Black — The Rolling Stones"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/40/de/cd/40decdaf-e59c-539d-a879-a48905d815c4/mzaf_5897989624836865313.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/9d/b2/b0/9db2b04c-d7b2-050b-5c9e-4f64c6e03a3a/745099189228.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/this-charming-man/799995884?i=799995891&uo=4",
+          "year": 1983,
+          "fact": "",
+          "options": [
+            "This Charming Man — The Smiths",
+            "Two Tribes — Frankie Goes To Hollywood",
+            "Don't You (Forget About Me) — Simple Minds",
+            "Another Brick in the Wall — Pink Floyd"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3d/08/f5/3d08f5d7-1e0a-99d9-1085-d50ecc972bb9/mzaf_1689604474306790314.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/a6/8b/65/a68b657c-cac6-68e6-3bde-b79d58fbc795/18UMGIM30762.rgb.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/hey-jude/1441133100?i=1441133277&uo=4",
+          "year": 1968,
+          "fact": "",
+          "options": [
+            "Maggie May — Rod Stewart",
+            "Downtown — Petula Clark",
+            "Itchycoo Park — Small Faces",
+            "Hey Jude — The Beatles"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/84/03/5f/84035f94-1bfc-584c-9561-0ab35176946d/mzaf_4071120147661419512.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/43/30/21/433021e2-ac4b-ab3f-0d51-ea0a34edc5be/13UABIM50636.rgb.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/red-red-wine/724633277?i=724633552&uo=4",
+          "year": 1983,
+          "fact": "",
+          "options": [
+            "Red Red Wine — UB40",
+            "Tainted Love — Soft Cell",
+            "Another Brick in the Wall — Pink Floyd",
+            "Message in a Bottle — The Police"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/81/59/e0/8159e01e-fa32-c607-f76c-f3fd4f95192a/mzaf_15903337756715110889.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/41/b0/4a/41b04abc-ebea-f7ae-93ff-eb55a454daf3/825646290994.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/feel-good-inc/850583573?i=850583586&uo=4",
+          "year": 2005,
+          "fact": "",
+          "options": [
+            "Sound of the Underground — Girls Aloud",
+            "Little Lion Man — Mumford & Sons",
+            "Feel Good Inc. — Gorillaz",
+            "Bleeding Love — Leona Lewis"
+          ],
+          "answerIndex": 2
+        }
+      ]
+    },
+    {
+      "id": "rare",
+      "name": "Rare Answer",
+      "questions": [
+        {
+          "type": "rare",
+          "question": "Name a Spice Girl (real name or nickname)",
+          "answers": [
+            {
+              "name": "Victoria Beckham",
+              "alts": [
+                "Posh",
+                "Posh Spice",
+                "Victoria Adams",
+                "Victoria"
+              ],
+              "zone": 6,
+              "points": 10
+            },
+            {
+              "name": "Geri Halliwell",
+              "alts": [
+                "Ginger",
+                "Ginger Spice",
+                "Geri Horner",
+                "Geri"
+              ],
+              "zone": 5,
+              "points": 25
+            },
+            {
+              "name": "Mel B",
+              "alts": [
+                "Melanie Brown",
+                "Scary",
+                "Scary Spice"
+              ],
+              "zone": 5,
+              "points": 25
+            },
+            {
+              "name": "Emma Bunton",
+              "alts": [
+                "Baby",
+                "Baby Spice",
+                "Emma"
+              ],
+              "zone": 4,
+              "points": 40
+            },
+            {
+              "name": "Mel C",
+              "alts": [
+                "Melanie Chisholm",
+                "Sporty",
+                "Sporty Spice"
+              ],
+              "zone": 4,
+              "points": 40
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
