@@ -1,0 +1,365 @@
+{
+  "date": "2026-12-18",
+  "theme": "",
+  "difficulty": {
+    "day": "Friday",
+    "label": "Hard"
+  },
+  "rounds": [
+    {
+      "id": "general",
+      "name": "General Knowledge",
+      "questions": [
+        {
+          "type": "text",
+          "question": "In Only Fools and Horses, what is Del Boy's surname?",
+          "category": "TV",
+          "fact": "",
+          "options": [
+            "Mitchell",
+            "Fowler",
+            "Trotter",
+            "Butcher"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "text",
+          "question": "Which sport is played at Wimbledon?",
+          "category": "Sport",
+          "fact": "",
+          "options": [
+            "Cricket",
+            "Golf",
+            "Croquet",
+            "Tennis"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "text",
+          "question": "In which fictional village is \"Hot Fuzz\" set?",
+          "category": "Film",
+          "fact": "",
+          "options": [
+            "Midsomer Norton",
+            "Sandford",
+            "Royston Vasey",
+            "Ambridge"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "text",
+          "question": "Which northern dialect word, beginning with G, means a narrow alleyway between houses?",
+          "category": "Language",
+          "fact": "",
+          "alts": [
+            "Gennel"
+          ],
+          "options": [
+            "Ginnel",
+            "Gansey",
+            "Gimmer",
+            "Gurning"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "text",
+          "question": "Kendal mint cake comes from which modern county?",
+          "category": "Food",
+          "fact": "",
+          "options": [
+            "Lancashire",
+            "North Yorkshire",
+            "Northumberland",
+            "Cumbria"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "text",
+          "question": "At which 1805 battle was Admiral Nelson killed?",
+          "category": "History",
+          "fact": "",
+          "options": [
+            "Trafalgar",
+            "Copenhagen",
+            "The Nile",
+            "Waterloo"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "text",
+          "question": "Which river forms part of the border between England and Scotland?",
+          "category": "Geography",
+          "fact": "",
+          "options": [
+            "River Wear",
+            "River Eden",
+            "River Tweed",
+            "River Tyne"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "text",
+          "question": "Which Scottish physicist wrote the equations of electromagnetism?",
+          "category": "Science",
+          "fact": "",
+          "options": [
+            "Peter Higgs",
+            "Lord Kelvin",
+            "James Clerk Maxwell",
+            "John Logie Baird"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "text",
+          "question": "What was George Orwell's real name?",
+          "category": "Literature",
+          "fact": "",
+          "alts": [
+            "Eric Arthur Blair"
+          ],
+          "options": [
+            "Ernest Wright",
+            "Eric Blair",
+            "Hugh Morgan",
+            "Arthur Lane"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "text",
+          "question": "Which fish is used for an Arbroath smokie?",
+          "category": "Food",
+          "fact": "",
+          "options": [
+            "Herring",
+            "Haddock",
+            "Cod",
+            "Mackerel"
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "picture",
+      "name": "Picture Round",
+      "questions": [
+        {
+          "type": "picture",
+          "question": "Name this animal",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Focas_grises_%28Halichoerus_grypus%29%2C_playa_de_Horsey%2C_Norfolk%2C_Inglaterra%2C_2022-11-20%2C_DD_11.jpg/960px-Focas_grises_%28Halichoerus_grypus%29%2C_playa_de_Horsey%2C_Norfolk%2C_Inglaterra%2C_2022-11-20%2C_DD_11.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Focas_grises_%28Halichoerus_grypus%29%2C_playa_de_Horsey%2C_Norfolk%2C_Inglaterra%2C_2022-11-20%2C_DD_11.jpg/500px-Focas_grises_%28Halichoerus_grypus%29%2C_playa_de_Horsey%2C_Norfolk%2C_Inglaterra%2C_2022-11-20%2C_DD_11.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Grey seal",
+          "creditUrl": "https://en.wikipedia.org/wiki/Grey_seal",
+          "fact": "The grey seal, or gray seal in the United States, is a large seal of the family Phocidae, which are commonly referred to as \"true seals\" or \"earless seals\".",
+          "alts": [],
+          "options": [
+            "Herdwick sheep",
+            "Grey seal",
+            "Border Collie",
+            "Hedgehog"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "picture",
+          "question": "Name this castle",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Balmoral_Castle.jpg/960px-Balmoral_Castle.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Balmoral_Castle.jpg/500px-Balmoral_Castle.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Balmoral Castle",
+          "creditUrl": "https://en.wikipedia.org/wiki/Balmoral_Castle",
+          "fact": "Balmoral Castle is a large estate house in Aberdeenshire, Scotland, and a residence of the British royal family.",
+          "alts": [],
+          "options": [
+            "Caernarfon Castle",
+            "Stirling Castle",
+            "Arundel Castle",
+            "Balmoral Castle"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "picture",
+          "question": "Name this natural landmark",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Lulworth_Cove-44.jpg/960px-Lulworth_Cove-44.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Lulworth_Cove-44.jpg/500px-Lulworth_Cove-44.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Lulworth Cove",
+          "creditUrl": "https://en.wikipedia.org/wiki/Lulworth_Cove",
+          "fact": "Lulworth Cove is a cove near the village of West Lulworth, on the Jurassic Coast in Dorset, southern England.",
+          "alts": [],
+          "options": [
+            "Seven Sisters",
+            "Lulworth Cove",
+            "Durdle Door",
+            "Snowdon"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "picture",
+          "question": "Who is this?",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/RStonesHydePark030722_%2849_of_125%29_%2852193656268%29_%28cropped%29.jpg/960px-RStonesHydePark030722_%2849_of_125%29_%2852193656268%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/RStonesHydePark030722_%2849_of_125%29_%2852193656268%29_%28cropped%29.jpg/500px-RStonesHydePark030722_%2849_of_125%29_%2852193656268%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Mick Jagger",
+          "creditUrl": "https://en.wikipedia.org/wiki/Mick_Jagger",
+          "fact": "Sir Michael Philip Jagger is an English musician, songwriter, and film producer known as the lead singer and founder member of the Rolling Stones.",
+          "alts": [],
+          "options": [
+            "Elton John",
+            "Kate Bush",
+            "Mick Jagger",
+            "Freddie Mercury"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "picture",
+          "question": "Name this landmark",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Hadrians_Wall_map.svg/500px-Hadrians_Wall_map.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Hadrians_Wall_map.svg/330px-Hadrians_Wall_map.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Hadrian's Wall",
+          "creditUrl": "https://en.wikipedia.org/wiki/Hadrian's_Wall",
+          "fact": "Hadrian's Wall is a former defensive fortification of the Roman province of Britannia, begun in AD 122 in the reign of the Emperor Hadrian.",
+          "alts": [],
+          "options": [
+            "Blackpool Tower",
+            "Tower of London",
+            "Hadrian's Wall",
+            "Brighton Palace Pier"
+          ],
+          "answerIndex": 2
+        }
+      ]
+    },
+    {
+      "id": "music",
+      "name": "Guess the Song",
+      "questions": [
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/84/ab/e5/84abe549-c9d6-3de2-cdd0-90e9256a637e/mzaf_7958095177960014950.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f8/df/0a/f8df0ac9-ae76-9dae-86d3-4e913fc54fb1/634904152062.png/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/rolling-in-the-deep/403037872?i=403037877&uo=4",
+          "year": 2010,
+          "fact": "",
+          "options": [
+            "Rolling in the Deep — Adele",
+            "Rehab — Amy Winehouse",
+            "Banquet — Bloc Party",
+            "Feel Good Inc. — Gorillaz"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e4/52/8b/e4528b1d-0bab-7f2d-b935-43f935cffb0c/mzaf_16286667099988702087.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ff/03/1c/ff031c38-f38f-7382-e129-c7510a49c88e/00602517127074.rgb.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/chelsea-dagger/1440782897?i=1440783311&uo=4",
+          "year": 2006,
+          "fact": "",
+          "options": [
+            "Chasing Pavements — Adele",
+            "Rehab — Amy Winehouse",
+            "Chelsea Dagger — The Fratellis",
+            "Supermassive Black Hole — Muse"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e8/be/18/e8be18a2-f7eb-d88b-a5d5-9c09f6f6738c/mzaf_17234196611300958608.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/18/3c/81/183c8163-7541-7043-2f0c-e55c23b265f5/190295851286.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/shape-of-you/1193682944?i=1193683174&uo=4",
+          "year": 2017,
+          "fact": "",
+          "options": [
+            "Levitating — Dua Lipa",
+            "Shape of You — Ed Sheeran",
+            "Doja — Central Cee",
+            "Story of My Life — One Direction"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1b/09/d0/1b09d087-2be6-fd42-1cef-f70d5666c038/mzaf_7829975988089780628.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/b0/5b/22/b05b22d2-7944-7916-40df-6b2eda0e8245/13ULAIM49419.rgb.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/virginia-plain/724922081?i=724922279&uo=4",
+          "year": 1972,
+          "fact": "",
+          "options": [
+            "Itchycoo Park — Small Faces",
+            "Virginia Plain — Roxy Music",
+            "Rockin' All Over the World — Status Quo",
+            "Merry Xmas Everybody — Slade"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/90/41/bf/9041bf4d-21d7-be0b-f48d-1da261cdc9b7/mzaf_13449384614633248572.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/70/87/d6/7087d62d-f751-c9c3-5c5c-d3fe7caa307b/13UABIM56247.rgb.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/angels/727505795?i=727506102&uo=4",
+          "year": 1997,
+          "fact": "",
+          "options": [
+            "A Design for Life — Manic Street Preachers",
+            "Angels — Robbie Williams",
+            "Insomnia — Faithless",
+            "Live Forever — Oasis"
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "rare",
+      "name": "Rare Answer",
+      "questions": [
+        {
+          "type": "rare",
+          "question": "Name a Hogwarts house",
+          "answers": [
+            {
+              "name": "Gryffindor",
+              "alts": [],
+              "zone": 6,
+              "points": 10
+            },
+            {
+              "name": "Slytherin",
+              "alts": [],
+              "zone": 6,
+              "points": 10
+            },
+            {
+              "name": "Hufflepuff",
+              "alts": [],
+              "zone": 5,
+              "points": 25
+            },
+            {
+              "name": "Ravenclaw",
+              "alts": [],
+              "zone": 4,
+              "points": 40
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
