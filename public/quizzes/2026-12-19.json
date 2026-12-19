@@ -1,0 +1,397 @@
+{
+  "date": "2026-12-19",
+  "theme": "",
+  "difficulty": {
+    "day": "Saturday",
+    "label": "Very hard"
+  },
+  "rounds": [
+    {
+      "id": "general",
+      "name": "General Knowledge",
+      "questions": [
+        {
+          "type": "text",
+          "question": "Which bear lives with the Brown family at 32 Windsor Gardens?",
+          "category": "Literature",
+          "fact": "",
+          "options": [
+            "Paddington",
+            "Rupert",
+            "Winnie-the-Pooh",
+            "Fozzie"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "text",
+          "question": "Which baking competition takes place in a large tent?",
+          "category": "TV",
+          "fact": "",
+          "alts": [
+            "Bake Off",
+            "Great British Bake Off",
+            "GBBO"
+          ],
+          "options": [
+            "MasterChef",
+            "Ready Steady Cook",
+            "Come Dine with Me",
+            "The Great British Bake Off"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "text",
+          "question": "Which engineer designed the Clifton Suspension Bridge?",
+          "category": "Transport",
+          "fact": "",
+          "options": [
+            "Isambard Kingdom Brunel",
+            "George Stephenson",
+            "Robert Stephenson",
+            "Thomas Telford"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "text",
+          "question": "Which Tudor warship, raised from the Solent in 1982, is now displayed in Portsmouth?",
+          "category": "History",
+          "fact": "",
+          "options": [
+            "Golden Hind",
+            "HMS Victory",
+            "Henry Grace à Dieu",
+            "Mary Rose"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "text",
+          "question": "What does a Scouser mean by \"boss\"?",
+          "category": "Language",
+          "fact": "",
+          "alts": [
+            "Great",
+            "Excellent",
+            "Amazing",
+            "Ace",
+            "Good",
+            "Fantastic",
+            "Brill"
+          ],
+          "options": [
+            "Brilliant",
+            "Bossy",
+            "Bored",
+            "Angry"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "text",
+          "question": "Unst, the UK's most northerly inhabited island, is part of which group?",
+          "category": "Geography",
+          "fact": "",
+          "options": [
+            "Shetland",
+            "Faroe Islands",
+            "Orkney",
+            "Outer Hebrides"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "text",
+          "question": "Which Manchester boxer was nicknamed \"the Hitman\"?",
+          "category": "Sport",
+          "fact": "",
+          "options": [
+            "Ricky Hatton",
+            "Lennox Lewis",
+            "Joe Calzaghe",
+            "Naseem Hamed"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "text",
+          "question": "Which Derbyshire town is famous for its pudding?",
+          "category": "Food",
+          "fact": "",
+          "options": [
+            "Matlock",
+            "Buxton",
+            "Ashbourne",
+            "Bakewell"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "text",
+          "question": "Which British physicist discovered the electron in 1897?",
+          "category": "Science",
+          "fact": "",
+          "options": [
+            "J.J. Thomson",
+            "James Chadwick",
+            "Michael Faraday",
+            "Ernest Rutherford"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "text",
+          "question": "Who is regarded as Britain's first and longest-serving Prime Minister?",
+          "category": "History",
+          "fact": "",
+          "options": [
+            "Lord Liverpool",
+            "William Pitt the Younger",
+            "Robert Walpole",
+            "Margaret Thatcher"
+          ],
+          "answerIndex": 2
+        }
+      ]
+    },
+    {
+      "id": "picture",
+      "name": "Picture Round",
+      "questions": [
+        {
+          "type": "picture",
+          "question": "Name this animal",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Squirrel_posing.jpg/960px-Squirrel_posing.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Squirrel_posing.jpg/500px-Squirrel_posing.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Red squirrel",
+          "creditUrl": "https://en.wikipedia.org/wiki/Red_squirrel",
+          "fact": "The red squirrel, also called Eurasian red squirrel, is a species of tree squirrel in the genus Sciurus.",
+          "alts": [],
+          "options": [
+            "Red squirrel",
+            "Highland cattle",
+            "Corgi",
+            "Mountain hare"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "picture",
+          "question": "Who is this?",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Benedict_Cumberbatch-67555.jpg/960px-Benedict_Cumberbatch-67555.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Benedict_Cumberbatch-67555.jpg/500px-Benedict_Cumberbatch-67555.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Benedict Cumberbatch",
+          "creditUrl": "https://en.wikipedia.org/wiki/Benedict_Cumberbatch",
+          "fact": "Benedict Timothy Carlton Cumberbatch is an English actor.",
+          "alts": [],
+          "options": [
+            "David Attenborough",
+            "Helen Mirren",
+            "Benedict Cumberbatch",
+            "Michael Caine"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "picture",
+          "question": "Name this dish",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Mary_Berry_treacle_tart_%288131434026%29.jpg/500px-Mary_Berry_treacle_tart_%288131434026%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Mary_Berry_treacle_tart_%288131434026%29.jpg/330px-Mary_Berry_treacle_tart_%288131434026%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Treacle tart",
+          "creditUrl": "https://en.wikipedia.org/wiki/Treacle_tart",
+          "fact": "Treacle tart is a British tart with a filling made from golden syrup.",
+          "alts": [],
+          "options": [
+            "Toad in the hole",
+            "Lancashire hotpot",
+            "Kedgeree",
+            "Treacle tart"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "picture",
+          "question": "Name this British icon",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Morris_Mini-Minor_1959_%28621_AOK%29.jpg/960px-Morris_Mini-Minor_1959_%28621_AOK%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Morris_Mini-Minor_1959_%28621_AOK%29.jpg/500px-Morris_Mini-Minor_1959_%28621_AOK%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Mini",
+          "creditUrl": "https://en.wikipedia.org/wiki/Mini",
+          "fact": "The Mini is a two-door, four-seat small car produced for four decades over a single generation, with many names and variants, by the British Motor Corporation (BMC) and its successors British Leyland and the Rover Group, and finally (briefly) under BMW ownership.",
+          "alts": [],
+          "options": [
+            "Mini",
+            "Red telephone box",
+            "Aston Martin DB5",
+            "Imperial State Crown"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "picture",
+          "question": "Name this natural landmark",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/The_Needles%2C_IW%2C_UK.jpg/960px-The_Needles%2C_IW%2C_UK.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/The_Needles%2C_IW%2C_UK.jpg/500px-The_Needles%2C_IW%2C_UK.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — The Needles",
+          "creditUrl": "https://en.wikipedia.org/wiki/The_Needles",
+          "fact": "The Needles are a row of three stacks of chalk that rise about 30 metres (98 ft) out of the sea off the western extremity of the Isle of Wight in the English Channel, United Kingdom, close to Alum Bay and Scratchell's Bay, and part of Totland, the westernmost civil parish of the Isle of Wight.",
+          "alts": [],
+          "options": [
+            "Windermere",
+            "The Needles",
+            "Ben Nevis",
+            "Scafell Pike"
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "music",
+      "name": "Guess the Song",
+      "questions": [
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e0/58/cd/e058cd51-e8c2-29a9-4d47-bb45c9d97df7/mzaf_613167147587740918.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d3/95/5a/d3955ade-d65f-9a8d-ef5a-0f1b48dd1c67/06UMGIM31043.rgb.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/somewhere-only-we-know/1440798025?i=1440798037&uo=4",
+          "year": 2004,
+          "fact": "",
+          "options": [
+            "Clocks — Coldplay",
+            "Back to Black — Amy Winehouse",
+            "Somewhere Only We Know — Keane",
+            "Supermassive Black Hole — Muse"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dd/64/37/dd643760-b584-257c-7164-5583a6092af9/mzaf_3173246845056449979.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/8f/75/ba/8f75baed-c1a3-1396-40c7-23c133523d9e/22UMGIM73395.rgb.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/rocket-man-i-think-its-going-to-be-a-long-long-time/1667276747?i=1667277688&uo=4",
+          "year": 1972,
+          "fact": "",
+          "options": [
+            "Rocket Man — Elton John",
+            "Get It On — T. Rex",
+            "Son of a Preacher Man — Dusty Springfield",
+            "Space Oddity — David Bowie"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b0/15/88/b01588bf-1e42-d92f-ba96-6ca1b3d34609/mzaf_11624048288309628528.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/1e/7e/6d/1e7e6db9-42b6-014e-3d10-828ff08af882/00600753724477.rgb.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/son-of-a-preacher-man-live-bbc-dlt-1970/1443329186?i=1443330369&uo=4",
+          "year": 1968,
+          "fact": "",
+          "options": [
+            "She Loves You — The Beatles",
+            "Hey Jude — The Beatles",
+            "My Generation — The Who",
+            "Son of a Preacher Man — Dusty Springfield"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3d/a5/39/3da539af-9d2c-4a11-6bf8-d16ec65b04ca/mzaf_4586771464429644005.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c9/4b/68/c94b68b9-cb94-7a8a-88ec-32945674de24/12UMGIM19960.rgb.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/my-generation/1442711247?i=1442711422&uo=4",
+          "year": 1965,
+          "fact": "",
+          "options": [
+            "My Generation — The Who",
+            "Son of a Preacher Man — Dusty Springfield",
+            "Itchycoo Park — Small Faces",
+            "It's Not Unusual — Tom Jones"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c7/a4/2e/c7a42e65-dd21-37ae-7c9c-5ebf73dd82fa/mzaf_10931627502096605384.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/43/2c/dd/432cdd03-2b30-2539-d3c5-79381354e672/607618019884.png/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/the-only-one-i-know/1450132766?i=1450132767&uo=4",
+          "year": 1990,
+          "fact": "",
+          "options": [
+            "The Only One I Know — The Charlatans",
+            "Never Gonna Give You Up — Rick Astley",
+            "A Little Respect — Erasure",
+            "Sit Down — James"
+          ],
+          "answerIndex": 0
+        }
+      ]
+    },
+    {
+      "id": "rare",
+      "name": "Rare Answer",
+      "questions": [
+        {
+          "type": "rare",
+          "question": "Name one of the Brontë siblings",
+          "answers": [
+            {
+              "name": "Charlotte",
+              "alts": [
+                "Charlotte Bronte"
+              ],
+              "zone": 6,
+              "points": 10
+            },
+            {
+              "name": "Emily",
+              "alts": [
+                "Emily Bronte"
+              ],
+              "zone": 6,
+              "points": 10
+            },
+            {
+              "name": "Anne",
+              "alts": [
+                "Anne Bronte"
+              ],
+              "zone": 5,
+              "points": 25
+            },
+            {
+              "name": "Branwell",
+              "alts": [
+                "Branwell Bronte"
+              ],
+              "zone": 2,
+              "points": 80
+            },
+            {
+              "name": "Maria",
+              "alts": [
+                "Maria Bronte"
+              ],
+              "zone": 1,
+              "points": 100
+            },
+            {
+              "name": "Elizabeth",
+              "alts": [
+                "Elizabeth Bronte"
+              ],
+              "zone": 1,
+              "points": 100
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
