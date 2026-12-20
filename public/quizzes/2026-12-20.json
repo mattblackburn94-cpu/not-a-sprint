@@ -1,0 +1,377 @@
+{
+  "date": "2026-12-20",
+  "theme": "",
+  "difficulty": {
+    "day": "Sunday",
+    "label": "Brutal"
+  },
+  "rounds": [
+    {
+      "id": "general",
+      "name": "General Knowledge",
+      "questions": [
+        {
+          "type": "text",
+          "question": "Which cheese takes its name from a village in Somerset?",
+          "category": "Food",
+          "fact": "",
+          "options": [
+            "Stilton",
+            "Caerphilly",
+            "Cheddar",
+            "Wensleydale"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "text",
+          "question": "Which Welsh island is reached by the Menai Suspension Bridge?",
+          "category": "Geography",
+          "fact": "",
+          "options": [
+            "Bardsey",
+            "Caldey",
+            "Anglesey",
+            "Skomer"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "text",
+          "question": "Who founded the Women's Social and Political Union, the Suffragettes?",
+          "category": "History",
+          "fact": "",
+          "options": [
+            "Emily Wilding Davison",
+            "Millicent Fawcett",
+            "Emmeline Pankhurst",
+            "Nancy Astor"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "text",
+          "question": "Which comedy duo performed the \"Four Candles\" sketch?",
+          "category": "TV",
+          "fact": "",
+          "alts": [
+            "Ronnies",
+            "Ronnie Barker and Ronnie Corbett"
+          ],
+          "options": [
+            "French and Saunders",
+            "Morecambe and Wise",
+            "Fry and Laurie",
+            "The Two Ronnies"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "text",
+          "question": "Who kicked the winning drop goal in the 2003 Rugby World Cup final?",
+          "category": "Sport",
+          "fact": "",
+          "options": [
+            "Martin Johnson",
+            "Jason Robinson",
+            "Jonny Wilkinson",
+            "Will Greenwood"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "text",
+          "question": "Which Belfast-born scientist gives his name to the unit of absolute temperature?",
+          "category": "Science",
+          "fact": "",
+          "alts": [
+            "Kelvin",
+            "William Thomson"
+          ],
+          "options": [
+            "Daniel Fahrenheit",
+            "James Joule",
+            "Lord Kelvin",
+            "Anders Celsius"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "text",
+          "question": "In which year was EastEnders first broadcast?",
+          "category": "TV",
+          "fact": "",
+          "options": [
+            "1988",
+            "1985",
+            "1982",
+            "1979"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "text",
+          "question": "What was the first programme shown on Channel 4 when it launched in 1982?",
+          "category": "TV",
+          "fact": "",
+          "options": [
+            "Brookside",
+            "Countdown",
+            "The Tube",
+            "Treasure Hunt"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "text",
+          "question": "Which suffragette died after running in front of the King's horse at the 1913 Derby?",
+          "category": "History",
+          "fact": "",
+          "options": [
+            "Annie Kenney",
+            "Emmeline Pankhurst",
+            "Emily Wilding Davison",
+            "Sylvia Pankhurst"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "text",
+          "question": "Which monarch was restored to the throne in 1660?",
+          "category": "History",
+          "fact": "",
+          "options": [
+            "William III",
+            "James II",
+            "Charles I",
+            "Charles II"
+          ],
+          "answerIndex": 3
+        }
+      ]
+    },
+    {
+      "id": "picture",
+      "name": "Picture Round",
+      "questions": [
+        {
+          "type": "picture",
+          "question": "Name this landmark",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/1350342_II_BT_COMMUNICATION_TOWER%2C_CLEVELAND_MEWS_Camden_London_20250612_0003.jpg/960px-1350342_II_BT_COMMUNICATION_TOWER%2C_CLEVELAND_MEWS_Camden_London_20250612_0003.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/1350342_II_BT_COMMUNICATION_TOWER%2C_CLEVELAND_MEWS_Camden_London_20250612_0003.jpg/500px-1350342_II_BT_COMMUNICATION_TOWER%2C_CLEVELAND_MEWS_Camden_London_20250612_0003.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — BT Tower",
+          "creditUrl": "https://en.wikipedia.org/wiki/BT_Tower",
+          "fact": "The BT Tower is a communications tower in Fitzrovia, London, England, constructed in 1964.",
+          "alts": [],
+          "options": [
+            "Hadrian's Wall",
+            "Cutty Sark",
+            "Gateshead Millennium Bridge",
+            "BT Tower"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "picture",
+          "question": "Who is this?",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Emmeline_Pankhurst%2C_seated_%281913%29.jpg/960px-Emmeline_Pankhurst%2C_seated_%281913%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Emmeline_Pankhurst%2C_seated_%281913%29.jpg/500px-Emmeline_Pankhurst%2C_seated_%281913%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Emmeline Pankhurst",
+          "creditUrl": "https://en.wikipedia.org/wiki/Emmeline_Pankhurst",
+          "fact": "Emmeline Pankhurst was a British political activist who organised the British suffragette movement and helped women to win the right to vote in Great Britain and Ireland in 1918.",
+          "alts": [],
+          "options": [
+            "Winston Churchill",
+            "Robert Burns",
+            "Admiral Nelson",
+            "Emmeline Pankhurst"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "picture",
+          "question": "Who is this?",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Transylvania_Open_2026_-_Emma_Raducanu_vs_Greet_Minnen_6-0%2C_6-4_-_01.02.2026_%2855076013277%29_%28cropped%29.jpg/500px-Transylvania_Open_2026_-_Emma_Raducanu_vs_Greet_Minnen_6-0%2C_6-4_-_01.02.2026_%2855076013277%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Transylvania_Open_2026_-_Emma_Raducanu_vs_Greet_Minnen_6-0%2C_6-4_-_01.02.2026_%2855076013277%29_%28cropped%29.jpg/330px-Transylvania_Open_2026_-_Emma_Raducanu_vs_Greet_Minnen_6-0%2C_6-4_-_01.02.2026_%2855076013277%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Emma Raducanu",
+          "creditUrl": "https://en.wikipedia.org/wiki/Emma_Raducanu",
+          "fact": "Emma Raducanu is a British professional tennis player.",
+          "alts": [],
+          "options": [
+            "Andy Murray",
+            "Emma Raducanu",
+            "Mo Farah",
+            "Jessica Ennis-Hill"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "picture",
+          "question": "Name this animal",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Portrait_of_a_red_fox_in_Rautas_fj%C3%A4llurskog_%284%C3%973%29.jpg/960px-Portrait_of_a_red_fox_in_Rautas_fj%C3%A4llurskog_%284%C3%973%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Portrait_of_a_red_fox_in_Rautas_fj%C3%A4llurskog_%284%C3%973%29.jpg/500px-Portrait_of_a_red_fox_in_Rautas_fj%C3%A4llurskog_%284%C3%973%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Red fox",
+          "creditUrl": "https://en.wikipedia.org/wiki/Red_fox",
+          "fact": "The red fox is the largest of the true foxes, and the most widely distributed member of the order Carnivora.",
+          "alts": [],
+          "options": [
+            "Shetland pony",
+            "Hedgehog",
+            "Red fox",
+            "Robin"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "picture",
+          "question": "Name this stadium",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/City_of_Manchester_Stadium_2023_cropped.jpg/960px-City_of_Manchester_Stadium_2023_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/City_of_Manchester_Stadium_2023_cropped.jpg/500px-City_of_Manchester_Stadium_2023_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Etihad Stadium",
+          "creditUrl": "https://en.wikipedia.org/wiki/Etihad_Stadium",
+          "fact": "The Etihad Stadium is the home of Premier League club Manchester City, with a domestic football capacity of 61,038, making it the 6th-largest football stadium in England and 8th-largest stadium in the United Kingdom.",
+          "alts": [
+            "City of Manchester Stadium"
+          ],
+          "options": [
+            "Etihad Stadium",
+            "Principality Stadium",
+            "Anfield",
+            "Hampden Park"
+          ],
+          "answerIndex": 0
+        }
+      ]
+    },
+    {
+      "id": "music",
+      "name": "Guess the Song",
+      "questions": [
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b0/00/12/b0001223-6811-a3e6-821b-fde710e23567/mzaf_8004256470886717691.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f2/98/fb/f298fb48-1e0e-6ad4-4cff-fb824b77f02e/15UMGIM59587.rgb.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/she-loves-you/1440833098?i=1440833539&uo=4",
+          "year": 1963,
+          "fact": "",
+          "options": [
+            "She Loves You — The Beatles",
+            "Waterloo Sunset — The Kinks",
+            "You Really Got Me — The Kinks",
+            "Wild Thing — The Troggs"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/58/c5/fe/58c5fe3f-3137-fe50-dc41-098d44a8539f/mzaf_6352215246567202083.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f5/57/07/f55707e4-4192-9a3d-63b1-1a2cb8be9775/5037300817682.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/kids-in-america/1757448752?i=1757449534&uo=4",
+          "year": 1981,
+          "fact": "",
+          "options": [
+            "Everybody Wants to Rule the World — Tears For Fears",
+            "Two Tribes — Frankie Goes To Hollywood",
+            "Kids in America — Kim Wilde",
+            "London Calling — The Clash"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/69/a8/60/69a860a4-22e0-acf2-ee5e-0ee2adc6911e/mzaf_13346004038842782241.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a1/35/fe/a135fe18-654d-9f23-4235-c06614add855/886447942017.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/virtual-insanity/1479062290?i=1479062292&uo=4",
+          "year": 1996,
+          "fact": "",
+          "options": [
+            "Mulder and Scully — Catatonia",
+            "Virtual Insanity — Jamiroquai",
+            "Why Does It Always Rain on Me? — Travis",
+            "Stay Another Day — East 17"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/85/f4/5e/85f45e08-8724-4144-54c0-d87f0ac42f51/mzaf_17953656609560449107.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/a9/52/e6/a952e6c5-a5e1-a56d-a6f4-b01ca42a4368/06UMGIM50695.rgb.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/your-song/1440810640?i=1440810937&uo=4",
+          "year": 1971,
+          "fact": "",
+          "options": [
+            "Maggie May — Rod Stewart",
+            "Virginia Plain — Roxy Music",
+            "Your Song — Elton John",
+            "Waterloo Sunset — The Kinks"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f4/32/e0/f432e0e6-0407-81a9-2df6-014f0928eb62/mzaf_7076474175883358690.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/61/23/8f/61238f51-aadd-d5ed-1a23-0ee6639684eb/18UMGIM41818.rgb.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/suddenly-i-see/1412068696?i=1412069509&uo=4",
+          "year": 2005,
+          "fact": "",
+          "options": [
+            "Chasing Pavements — Adele",
+            "Sound of the Underground — Girls Aloud",
+            "Fire — Kasabian",
+            "Suddenly I See — KT Tunstall"
+          ],
+          "answerIndex": 3
+        }
+      ]
+    },
+    {
+      "id": "rare",
+      "name": "Rare Answer",
+      "questions": [
+        {
+          "type": "rare",
+          "question": "Name one of Enid Blyton's Famous Five",
+          "answers": [
+            {
+              "name": "Timmy",
+              "alts": [],
+              "zone": 6,
+              "points": 10
+            },
+            {
+              "name": "George",
+              "alts": [
+                "Georgina"
+              ],
+              "zone": 5,
+              "points": 25
+            },
+            {
+              "name": "Julian",
+              "alts": [],
+              "zone": 5,
+              "points": 25
+            },
+            {
+              "name": "Dick",
+              "alts": [],
+              "zone": 4,
+              "points": 40
+            },
+            {
+              "name": "Anne",
+              "alts": [],
+              "zone": 4,
+              "points": 40
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
