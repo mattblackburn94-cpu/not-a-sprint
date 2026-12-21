@@ -1,0 +1,429 @@
+{
+  "date": "2026-12-21",
+  "theme": "",
+  "difficulty": {
+    "day": "Monday",
+    "label": "Gentle"
+  },
+  "rounds": [
+    {
+      "id": "general",
+      "name": "General Knowledge",
+      "questions": [
+        {
+          "type": "text",
+          "question": "Which river flows through central London?",
+          "category": "Geography",
+          "fact": "",
+          "options": [
+            "River Trent",
+            "River Severn",
+            "River Mersey",
+            "River Thames"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "text",
+          "question": "Who described the laws of motion and universal gravitation?",
+          "category": "Science",
+          "fact": "",
+          "options": [
+            "Isaac Newton",
+            "Galileo Galilei",
+            "Michael Faraday",
+            "Charles Darwin"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "text",
+          "question": "In the Wallace and Gromit films, which character is the dog?",
+          "category": "TV",
+          "fact": "",
+          "options": [
+            "Shaun",
+            "Feathers McGraw",
+            "Wallace",
+            "Gromit"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "text",
+          "question": "How many points is the black ball worth in snooker?",
+          "category": "Sport",
+          "fact": "",
+          "options": [
+            "8",
+            "10",
+            "7",
+            "6"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "text",
+          "question": "Which poet is celebrated on Burns Night?",
+          "category": "Culture",
+          "fact": "",
+          "options": [
+            "Walter Scott",
+            "Robert the Bruce",
+            "Robert Burns",
+            "William Wallace"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "text",
+          "question": "Who was the first Labour Prime Minister?",
+          "category": "History",
+          "fact": "",
+          "options": [
+            "Keir Hardie",
+            "Harold Wilson",
+            "Ramsay MacDonald",
+            "Clement Attlee"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "text",
+          "question": "Which city is credited with popularising the balti curry?",
+          "category": "Food",
+          "fact": "",
+          "options": [
+            "Glasgow",
+            "Birmingham",
+            "Leicester",
+            "Bradford"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "text",
+          "question": "Which band did Freddie Mercury front?",
+          "category": "Music",
+          "fact": "",
+          "options": [
+            "Queen",
+            "Roxy Music",
+            "Yes",
+            "Genesis"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "text",
+          "question": "Which football club is nicknamed \"the Potters\"?",
+          "category": "Sport",
+          "fact": "",
+          "alts": [
+            "Stoke"
+          ],
+          "options": [
+            "Stoke City",
+            "Crewe Alexandra",
+            "Port Vale",
+            "Burnley"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "text",
+          "question": "Which is the oldest professional club in the Football League?",
+          "category": "Sport",
+          "fact": "",
+          "alts": [
+            "Notts"
+          ],
+          "options": [
+            "Nottingham Forest",
+            "Notts County",
+            "Sheffield FC",
+            "Stoke City"
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "picture",
+      "name": "Picture Round",
+      "questions": [
+        {
+          "type": "picture",
+          "question": "Name this cathedral or abbey",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Exeter-28Ap11-wyrdlight.jpg/960px-Exeter-28Ap11-wyrdlight.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Exeter-28Ap11-wyrdlight.jpg/500px-Exeter-28Ap11-wyrdlight.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Exeter Cathedral",
+          "creditUrl": "https://en.wikipedia.org/wiki/Exeter_Cathedral",
+          "fact": "Exeter Cathedral, properly known as the Cathedral Church of Saint Peter in Exeter, is an Anglican cathedral, and the seat of the Bishop of Exeter, in the city of Exeter, Devon, in South West England.",
+          "alts": [],
+          "options": [
+            "Glasgow Cathedral",
+            "Canterbury Cathedral",
+            "St Davids Cathedral",
+            "Exeter Cathedral"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "picture",
+          "question": "Name this dish",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Sunday_roast_lamb_Cock_Inn_Henham_Essex_England_01.jpg/960px-Sunday_roast_lamb_Cock_Inn_Henham_Essex_England_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Sunday_roast_lamb_Cock_Inn_Henham_Essex_England_01.jpg/500px-Sunday_roast_lamb_Cock_Inn_Henham_Essex_England_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Sunday roast",
+          "creditUrl": "https://en.wikipedia.org/wiki/Sunday_roast",
+          "fact": "A Sunday roast or roast dinner is a British dish traditionally eaten on Sunday.",
+          "alts": [],
+          "options": [
+            "Welsh cake",
+            "Full English breakfast",
+            "Welsh rarebit",
+            "Sunday roast"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "picture",
+          "question": "Name this castle",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Leeds_castle.JPG/960px-Leeds_castle.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Leeds_castle.JPG/500px-Leeds_castle.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Leeds Castle",
+          "creditUrl": "https://en.wikipedia.org/wiki/Leeds_Castle",
+          "fact": "Leeds Castle is a castle in Kent, England, 7 miles (11 km) southeast of Maidstone.",
+          "alts": [],
+          "options": [
+            "Lindisfarne Castle",
+            "Leeds Castle",
+            "Beaumaris Castle",
+            "Harlech Castle"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "picture",
+          "question": "Name this British icon",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/British_Airways_Concorde_G-BOAC_03.jpg/960px-British_Airways_Concorde_G-BOAC_03.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/British_Airways_Concorde_G-BOAC_03.jpg/500px-British_Airways_Concorde_G-BOAC_03.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Concorde",
+          "creditUrl": "https://en.wikipedia.org/wiki/Concorde",
+          "fact": "Concorde is a retired Anglo-French supersonic airliner jointly developed and manufactured by Sud Aviation and the British Aircraft Corporation (BAC).",
+          "alts": [],
+          "options": [
+            "Bagpipes",
+            "Vulcan bomber",
+            "Concorde",
+            "Red telephone box"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "picture",
+          "question": "Who is this?",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/After_Hans_Holbein_the_Younger_-_Portrait_of_Henry_VIII_-_Google_Art_Project.jpg/960px-After_Hans_Holbein_the_Younger_-_Portrait_of_Henry_VIII_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/After_Hans_Holbein_the_Younger_-_Portrait_of_Henry_VIII_-_Google_Art_Project.jpg/500px-After_Hans_Holbein_the_Younger_-_Portrait_of_Henry_VIII_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Henry VIII",
+          "creditUrl": "https://en.wikipedia.org/wiki/Henry_VIII",
+          "fact": "Henry VIII was King of England from 22 April 1509 until his death in 1547.",
+          "alts": [],
+          "options": [
+            "Isaac Newton",
+            "Florence Nightingale",
+            "Emmeline Pankhurst",
+            "Henry VIII"
+          ],
+          "answerIndex": 3
+        }
+      ]
+    },
+    {
+      "id": "music",
+      "name": "Guess the Song",
+      "questions": [
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/47/3d/35/473d35b3-b379-12d9-8fbf-88299e3cad7e/mzaf_5191559564499798673.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/20/74/b8/2074b81d-d546-b0c2-d85b-dda3a5e17661/886448236856.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/total-eclipse-of-the-heart/1504111277?i=1504111288&uo=4",
+          "year": 1983,
+          "fact": "",
+          "options": [
+            "Kids in America — Kim Wilde",
+            "Don't You (Forget About Me) — Simple Minds",
+            "Total Eclipse of the Heart — Bonnie Tyler",
+            "Just Like Heaven — The Cure"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3d/89/37/3d8937c0-0af8-8e56-7a05-84eb313bebf1/mzaf_6649517434617225776.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/4c/28/ba/4c28ba7a-8e8d-cf8c-3081-c7a9faf67520/5099996563359.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/hungry-like-the-wolf/693610443?i=693610779&uo=4",
+          "year": 1982,
+          "fact": "",
+          "options": [
+            "In the Air Tonight — Phil Collins",
+            "Faith — George Michael",
+            "Hungry Like the Wolf — Duran Duran",
+            "Sweet Dreams (Are Made of This) — Eurythmics"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/40/d6/40/40d640c2-957a-6b21-077f-9dd965dda114/mzaf_12321428067849299464.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/38/24/49/3824496b-f594-8a98-2817-fb625dfd1af8/634904531362.png/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/chasing-pavements/295832758?i=295832771&uo=4",
+          "year": 2008,
+          "fact": "",
+          "options": [
+            "Rehab — Amy Winehouse",
+            "Chasing Pavements — Adele",
+            "Do I Wanna Know? — Arctic Monkeys",
+            "I Bet You Look Good on the Dancefloor — Arctic Monkeys"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/eb/93/47/eb9347d9-cef9-d44e-be99-9c9d0f3595bb/mzaf_4427932652544332916.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/1b/ce/e3/1bcee3fd-2ff6-e727-421c-368881941dd5/639842819725.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/stay-another-day/1313406909?i=1313407184&uo=4",
+          "year": 1994,
+          "fact": "",
+          "options": [
+            "Wannabe — Spice Girls",
+            "I Wanna Be Adored — The Stone Roses",
+            "Song 2 — Blur",
+            "Stay Another Day — East 17"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ce/66/cd/ce66cd7c-9054-774d-e94b-1580a7bec45e/mzaf_15981046867869578972.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/bb/55/fd/bb55fdde-11dc-3d59-a969-802ebaea1a6a/00602557878837.rgb.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/god-save-the-queen-remastered-2012/1443347631?i=1443347779&uo=4",
+          "year": 1977,
+          "fact": "",
+          "options": [
+            "God Save the Queen — Sex Pistols",
+            "Only You — Yazoo",
+            "Hungry Like the Wolf — Duran Duran",
+            "Rockin' All Over the World — Status Quo"
+          ],
+          "answerIndex": 0
+        }
+      ]
+    },
+    {
+      "id": "rare",
+      "name": "Rare Answer",
+      "questions": [
+        {
+          "type": "rare",
+          "question": "Name a London mainline railway terminus",
+          "answers": [
+            {
+              "name": "King's Cross",
+              "alts": [
+                "Kings Cross"
+              ],
+              "zone": 6,
+              "points": 10
+            },
+            {
+              "name": "Paddington",
+              "alts": [],
+              "zone": 6,
+              "points": 10
+            },
+            {
+              "name": "Waterloo",
+              "alts": [],
+              "zone": 6,
+              "points": 10
+            },
+            {
+              "name": "Euston",
+              "alts": [],
+              "zone": 6,
+              "points": 10
+            },
+            {
+              "name": "Victoria",
+              "alts": [],
+              "zone": 5,
+              "points": 25
+            },
+            {
+              "name": "Liverpool Street",
+              "alts": [],
+              "zone": 5,
+              "points": 25
+            },
+            {
+              "name": "St Pancras",
+              "alts": [
+                "Saint Pancras"
+              ],
+              "zone": 5,
+              "points": 25
+            },
+            {
+              "name": "London Bridge",
+              "alts": [],
+              "zone": 4,
+              "points": 40
+            },
+            {
+              "name": "Charing Cross",
+              "alts": [],
+              "zone": 4,
+              "points": 40
+            },
+            {
+              "name": "Marylebone",
+              "alts": [],
+              "zone": 4,
+              "points": 40
+            },
+            {
+              "name": "Cannon Street",
+              "alts": [],
+              "zone": 3,
+              "points": 60
+            },
+            {
+              "name": "Fenchurch Street",
+              "alts": [],
+              "zone": 3,
+              "points": 60
+            },
+            {
+              "name": "Blackfriars",
+              "alts": [],
+              "zone": 2,
+              "points": 80
+            },
+            {
+              "name": "Moorgate",
+              "alts": [],
+              "zone": 2,
+              "points": 80
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
