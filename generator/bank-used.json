@@ -466,11 +466,33 @@
     "music:Adele|Chasing Pavements": "2026-12-21",
     "music:East 17|Stay Another Day": "2026-12-21",
     "music:Sex Pistols|God Save the Queen": "2026-12-21",
-    "rare:Name a London mainline railway terminus": "2026-12-21"
+    "rare:Name a London mainline railway terminus": "2026-12-21",
+    "gk:What colour are traditional London buses?": "2026-12-22",
+    "gk:Which football club plays at Anfield?": "2026-12-22",
+    "gk:What is celebrated in the UK on 5 November?": "2026-12-22",
+    "gk:What is the capital of Scotland?": "2026-12-22",
+    "gk:What is the traditional meat in a Lancashire hotpot?": "2026-12-22",
+    "gk:Which architect designed St Paul's Cathedral after the Great Fire?": "2026-12-22",
+    "gk:In Gavin & Stacey, which Welsh town is Stacey from?": "2026-12-22",
+    "gk:What is the UK's largest native land mammal?": "2026-12-22",
+    "gk:What name is given to the 1819 massacre of protesters in Manchester?": "2026-12-22",
+    "gk:Which county is home to stargazy pie, with fish heads poking through the crust?": "2026-12-22",
+    "pic:Brighton Palace Pier": "2026-12-22",
+    "pic:Herdwick": "2026-12-22",
+    "pic:Welsh rarebit": "2026-12-22",
+    "pic:Malham Cove": "2026-12-22",
+    "pic:Twickenham Stadium": "2026-12-22",
+    "music:Spandau Ballet|Gold": "2026-12-22",
+    "music:Robbie Williams|Let Me Entertain You": "2026-12-22",
+    "music:Westlife|Flying Without Wings": "2026-12-22",
+    "music:Dua Lipa|New Rules": "2026-12-22",
+    "music:Sugababes|About You Now": "2026-12-22",
+    "rare:Name a member of Monty Python": "2026-12-22"
   },
   "broken": [
     "music:Muse|Starlight",
     "music:S Club 7|Reach",
-    "music:Mumford & Sons|Little Lion Man"
+    "music:Mumford & Sons|Little Lion Man",
+    "pic:Tom Jones"
   ]
 }

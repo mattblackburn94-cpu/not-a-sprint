@@ -1,0 +1,394 @@
+{
+  "date": "2026-12-22",
+  "theme": "",
+  "difficulty": {
+    "day": "Tuesday",
+    "label": "Steady"
+  },
+  "rounds": [
+    {
+      "id": "general",
+      "name": "General Knowledge",
+      "questions": [
+        {
+          "type": "text",
+          "question": "What colour are traditional London buses?",
+          "category": "Transport",
+          "fact": "",
+          "options": [
+            "Blue",
+            "Green",
+            "Red",
+            "Yellow"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "text",
+          "question": "Which football club plays at Anfield?",
+          "category": "Sport",
+          "fact": "",
+          "options": [
+            "Leeds United",
+            "Manchester City",
+            "Everton",
+            "Liverpool"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "text",
+          "question": "What is celebrated in the UK on 5 November?",
+          "category": "Culture",
+          "fact": "",
+          "alts": [
+            "Guy Fawkes Night",
+            "Fireworks Night",
+            "Guy Fawkes"
+          ],
+          "options": [
+            "St George's Day",
+            "Burns Night",
+            "Halloween",
+            "Bonfire Night"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "text",
+          "question": "What is the capital of Scotland?",
+          "category": "Geography",
+          "fact": "",
+          "options": [
+            "Aberdeen",
+            "Edinburgh",
+            "Stirling",
+            "Glasgow"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "text",
+          "question": "What is the traditional meat in a Lancashire hotpot?",
+          "category": "Food",
+          "fact": "",
+          "alts": [
+            "Mutton"
+          ],
+          "options": [
+            "Pork",
+            "Beef",
+            "Lamb",
+            "Chicken"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "text",
+          "question": "Which architect designed St Paul's Cathedral after the Great Fire?",
+          "category": "History",
+          "fact": "",
+          "options": [
+            "Inigo Jones",
+            "Christopher Wren",
+            "John Nash",
+            "Nicholas Hawksmoor"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "text",
+          "question": "In Gavin & Stacey, which Welsh town is Stacey from?",
+          "category": "TV",
+          "fact": "",
+          "options": [
+            "Newport",
+            "Cardiff",
+            "Barry",
+            "Swansea"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "text",
+          "question": "What is the UK's largest native land mammal?",
+          "category": "Nature",
+          "fact": "",
+          "alts": [
+            "Red stag"
+          ],
+          "options": [
+            "Red deer",
+            "Fallow deer",
+            "Badger",
+            "Wild boar"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "text",
+          "question": "What name is given to the 1819 massacre of protesters in Manchester?",
+          "category": "History",
+          "fact": "",
+          "options": [
+            "Newport Rising",
+            "Bloody Sunday",
+            "Peterloo",
+            "Tolpuddle"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "text",
+          "question": "Which county is home to stargazy pie, with fish heads poking through the crust?",
+          "category": "Food",
+          "fact": "",
+          "options": [
+            "Yorkshire",
+            "Cornwall",
+            "Devon",
+            "Norfolk"
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "picture",
+      "name": "Picture Round",
+      "questions": [
+        {
+          "type": "picture",
+          "question": "Name this landmark",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Brighton_Pier%2C_Brighton%2C_East_Sussex%2C_England-2Oct2011_%281%29.jpg/960px-Brighton_Pier%2C_Brighton%2C_East_Sussex%2C_England-2Oct2011_%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Brighton_Pier%2C_Brighton%2C_East_Sussex%2C_England-2Oct2011_%281%29.jpg/500px-Brighton_Pier%2C_Brighton%2C_East_Sussex%2C_England-2Oct2011_%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Brighton Palace Pier",
+          "creditUrl": "https://en.wikipedia.org/wiki/Brighton_Palace_Pier",
+          "fact": "The Brighton Palace Pier, commonly known as Brighton Pier or the Palace Pier, is a Grade II* listed pleasure pier in Brighton, England, located in the city centre opposite the Old Steine.",
+          "alts": [],
+          "options": [
+            "Spinnaker Tower",
+            "Brighton Palace Pier",
+            "Royal Crescent, Bath",
+            "The Shard"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "picture",
+          "question": "Name this animal",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Herdwick_ewe1.jpg/500px-Herdwick_ewe1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Herdwick_ewe1.jpg/330px-Herdwick_ewe1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Herdwick",
+          "creditUrl": "https://en.wikipedia.org/wiki/Herdwick",
+          "fact": "The Herdwick is a breed of domestic sheep native to the Lake District in North West England.",
+          "alts": [
+            "Herdwick"
+          ],
+          "options": [
+            "Herdwick sheep",
+            "Highland cattle",
+            "Grey seal",
+            "Brown hare"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "picture",
+          "question": "Name this dish",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Welsh_rarebit.JPG/960px-Welsh_rarebit.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Welsh_rarebit.JPG/500px-Welsh_rarebit.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Welsh rarebit",
+          "creditUrl": "https://en.wikipedia.org/wiki/Welsh_rarebit",
+          "fact": "Welsh rarebit, also spelled Welsh rabbit, is a dish of hot cheese sauce, often including ale, mustard, or Worcestershire sauce, served on toasted bread.",
+          "alts": [],
+          "options": [
+            "Cullen skink",
+            "Scotch egg",
+            "Jam roly-poly",
+            "Welsh rarebit"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "picture",
+          "question": "Name this natural landmark",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Malham_Cove_Yorkshire_Dales.jpg/960px-Malham_Cove_Yorkshire_Dales.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Malham_Cove_Yorkshire_Dales.jpg/500px-Malham_Cove_Yorkshire_Dales.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Malham Cove",
+          "creditUrl": "https://en.wikipedia.org/wiki/Malham_Cove",
+          "fact": "Malham Cove is a large curved limestone formation 0.6 miles (1 km) north of the village of Malham, North Yorkshire, England.",
+          "alts": [],
+          "options": [
+            "Brimham Rocks",
+            "The Needles",
+            "Malham Cove",
+            "Lulworth Cove"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "picture",
+          "question": "Name this stadium",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Stade_de_Twickenham_%C3%A0_Londres.jpg/960px-Stade_de_Twickenham_%C3%A0_Londres.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Stade_de_Twickenham_%C3%A0_Londres.jpg/500px-Stade_de_Twickenham_%C3%A0_Londres.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Twickenham Stadium",
+          "creditUrl": "https://en.wikipedia.org/wiki/Twickenham_Stadium",
+          "fact": "Twickenham Stadium is a rugby union stadium in Twickenham, London, England.",
+          "alts": [],
+          "options": [
+            "Villa Park",
+            "Twickenham Stadium",
+            "Etihad Stadium",
+            "Tottenham Hotspur Stadium"
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "music",
+      "name": "Guess the Song",
+      "questions": [
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d0/b2/a5/d0b2a504-f7a6-c51d-0c88-37f9723e24d8/mzaf_5872187315013521967.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/25/3b/b1/253bb1a0-2ce8-a9ef-c5f9-771c45426d1f/825646416097.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/gold-remastered/722361524?i=722361649&uo=4",
+          "year": 1983,
+          "fact": "",
+          "options": [
+            "Gold — Spandau Ballet",
+            "Venus — Bananarama",
+            "Going Underground — The Jam",
+            "Everybody Wants to Rule the World — Tears For Fears"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/67/3a/ea/673aea3c-a8e3-1538-c097-8913647d5bb5/mzaf_8103810732210463235.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c9/50/d2/c950d226-d3db-c41e-808e-ae28f4ee57d1/16UMGIM75252.rgb.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/let-me-entertain-you/1440864572?i=1440864975&uo=4",
+          "year": 1998,
+          "fact": "",
+          "options": [
+            "Let Me Entertain You — Robbie Williams",
+            "Flying Without Wings — Westlife",
+            "Spice Up Your Life — Spice Girls",
+            "Bitter Sweet Symphony — The Verve"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/66/db/9c/66db9cd2-25bc-bfd1-3646-65fe90089e16/mzaf_11759998360389686558.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/28/0d/ae/280dae2c-12ce-d908-4f4f-779a351b1694/dj.yracbysk.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/flying-without-wings/266441658?i=266441700&uo=4",
+          "year": 1999,
+          "fact": "",
+          "options": [
+            "Live Forever — Oasis",
+            "Flying Without Wings — Westlife",
+            "Words — Boyzone",
+            "Let Me Entertain You — Robbie Williams"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6e/19/d9/6e19d9ca-1321-1eea-e797-51d7ab5b56c2/mzaf_5898999508314966855.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c1/54/2d/c1542d45-c6c2-12ca-7308-6eacd762c562/190295807870.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/new-rules/1228739599?i=1228739609&uo=4",
+          "year": 2017,
+          "fact": "",
+          "options": [
+            "Another Love — Tom Odell",
+            "Do I Wanna Know? — Arctic Monkeys",
+            "Burn — Ellie Goulding",
+            "New Rules — Dua Lipa"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fa/84/fd/fa84fdbb-062a-ece6-4bdc-3f96b24c03b7/mzaf_14900225197419306948.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/1a/6e/10/1a6e108c-12d6-5a48-05eb-f47b9b16e8b7/00602517504059.rgb.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/about-you-now/1442699374?i=1442699380&uo=4",
+          "year": 2007,
+          "fact": "",
+          "options": [
+            "About You Now — Sugababes",
+            "Somewhere Only We Know — Keane",
+            "She's So Lovely — Scouting For Girls",
+            "Paradise — Coldplay"
+          ],
+          "answerIndex": 0
+        }
+      ]
+    },
+    {
+      "id": "rare",
+      "name": "Rare Answer",
+      "questions": [
+        {
+          "type": "rare",
+          "question": "Name a member of Monty Python",
+          "answers": [
+            {
+              "name": "John Cleese",
+              "alts": [
+                "Cleese"
+              ],
+              "zone": 6,
+              "points": 10
+            },
+            {
+              "name": "Michael Palin",
+              "alts": [
+                "Palin"
+              ],
+              "zone": 5,
+              "points": 25
+            },
+            {
+              "name": "Eric Idle",
+              "alts": [
+                "Idle"
+              ],
+              "zone": 5,
+              "points": 25
+            },
+            {
+              "name": "Terry Jones",
+              "alts": [],
+              "zone": 4,
+              "points": 40
+            },
+            {
+              "name": "Terry Gilliam",
+              "alts": [
+                "Gilliam"
+              ],
+              "zone": 4,
+              "points": 40
+            },
+            {
+              "name": "Graham Chapman",
+              "alts": [
+                "Chapman"
+              ],
+              "zone": 3,
+              "points": 60
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
