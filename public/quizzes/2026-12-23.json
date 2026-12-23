@@ -1,0 +1,387 @@
+{
+  "date": "2026-12-23",
+  "theme": "",
+  "difficulty": {
+    "day": "Wednesday",
+    "label": "Tricky"
+  },
+  "rounds": [
+    {
+      "id": "general",
+      "name": "General Knowledge",
+      "questions": [
+        {
+          "type": "text",
+          "question": "What is the capital of Northern Ireland?",
+          "category": "Geography",
+          "fact": "Belfast's shipyards built the Titanic.",
+          "options": [
+            "Armagh",
+            "Belfast",
+            "Newry",
+            "Derry"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "text",
+          "question": "Which singer released the hit album \"21\" in 2011?",
+          "category": "Music",
+          "fact": "",
+          "options": [
+            "Amy Winehouse",
+            "Florence Welch",
+            "Duffy",
+            "Adele"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "text",
+          "question": "What is the name of the royal estate in Aberdeenshire?",
+          "category": "Royalty",
+          "fact": "",
+          "options": [
+            "Sandringham",
+            "Holyrood",
+            "Glamis",
+            "Balmoral"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "text",
+          "question": "Which F1 driver from Stevenage has won seven world titles?",
+          "category": "Sport",
+          "fact": "",
+          "options": [
+            "Jenson Button",
+            "Lewis Hamilton",
+            "Damon Hill",
+            "Nigel Mansell"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "text",
+          "question": "In Cockney rhyming slang, what are your \"plates of meat\"?",
+          "category": "Language",
+          "fact": "",
+          "options": [
+            "Eyes",
+            "Hands",
+            "Teeth",
+            "Feet"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "text",
+          "question": "Who led the National Union of Mineworkers during the 1984–85 strike?",
+          "category": "History",
+          "fact": "",
+          "options": [
+            "Tony Benn",
+            "Joe Gormley",
+            "Neil Kinnock",
+            "Arthur Scargill"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "text",
+          "question": "Who gave the first public demonstration of television in 1926?",
+          "category": "Science",
+          "fact": "",
+          "options": [
+            "Tim Berners-Lee",
+            "John Logie Baird",
+            "Guglielmo Marconi",
+            "Alexander Graham Bell"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "text",
+          "question": "Which actor played the first Doctor in Doctor Who?",
+          "category": "TV",
+          "fact": "",
+          "options": [
+            "Jon Pertwee",
+            "William Hartnell",
+            "Tom Baker",
+            "Patrick Troughton"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "text",
+          "question": "Eccles cakes take their name from a town in which historic county?",
+          "category": "Food",
+          "fact": "",
+          "options": [
+            "Yorkshire",
+            "Lancashire",
+            "Cheshire",
+            "Cumberland"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "text",
+          "question": "Which football club is nicknamed \"the Canaries\"?",
+          "category": "Sport",
+          "fact": "",
+          "alts": [
+            "Norwich"
+          ],
+          "options": [
+            "Luton Town",
+            "Ipswich Town",
+            "Norwich City",
+            "Watford"
+          ],
+          "answerIndex": 2
+        }
+      ]
+    },
+    {
+      "id": "picture",
+      "name": "Picture Round",
+      "questions": [
+        {
+          "type": "picture",
+          "question": "Name this animal",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Common_European_viper_%28Vipera_berus%29_female_Pieniny.jpg/960px-Common_European_viper_%28Vipera_berus%29_female_Pieniny.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Common_European_viper_%28Vipera_berus%29_female_Pieniny.jpg/500px-Common_European_viper_%28Vipera_berus%29_female_Pieniny.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Adder",
+          "creditUrl": "https://en.wikipedia.org/wiki/Adder",
+          "fact": "Vipera berus, commonly known as the common European adder and the common European viper, is a species of venomous snake in the family Viperidae.",
+          "alts": [
+            "Vipera berus"
+          ],
+          "options": [
+            "Border Collie",
+            "Red fox",
+            "Stag beetle",
+            "Adder"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "picture",
+          "question": "Name this cathedral or abbey",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Ely_Cathedral_from_Quanea_Drove_F.jpg/960px-Ely_Cathedral_from_Quanea_Drove_F.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Ely_Cathedral_from_Quanea_Drove_F.jpg/500px-Ely_Cathedral_from_Quanea_Drove_F.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Ely Cathedral",
+          "creditUrl": "https://en.wikipedia.org/wiki/Ely_Cathedral",
+          "fact": "Ely Cathedral, formally the Cathedral Church of the Holy and Undivided Trinity of Ely, is an Anglican cathedral in the city of Ely, Cambridgeshire, England.",
+          "alts": [],
+          "options": [
+            "Ely Cathedral",
+            "Salisbury Cathedral",
+            "York Minster",
+            "Winchester Cathedral"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "picture",
+          "question": "Name this landmark",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Blackpool_Tower_05082017_%28cropped%29.jpg/960px-Blackpool_Tower_05082017_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Blackpool_Tower_05082017_%28cropped%29.jpg/500px-Blackpool_Tower_05082017_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Blackpool Tower",
+          "creditUrl": "https://en.wikipedia.org/wiki/Blackpool_Tower",
+          "fact": "Blackpool Tower is a tourist attraction in Blackpool, Lancashire, England, which was opened to the public on 14 May 1894.",
+          "alts": [],
+          "options": [
+            "BT Tower",
+            "Royal Albert Hall",
+            "Blackpool Tower",
+            "Tower Bridge"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "picture",
+          "question": "Name this dish",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Lancashire_hotpot.jpg/500px-Lancashire_hotpot.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Lancashire_hotpot.jpg/330px-Lancashire_hotpot.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Lancashire hotpot",
+          "creditUrl": "https://en.wikipedia.org/wiki/Lancashire_hotpot",
+          "fact": "Lancashire hotpot is a stew originating in Lancashire in North West England.",
+          "alts": [],
+          "options": [
+            "Haggis",
+            "Welsh cake",
+            "Jellied eels",
+            "Lancashire hotpot"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "picture",
+          "question": "Name this British icon",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Imperial_State_Crown.png/500px-Imperial_State_Crown.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Imperial_State_Crown.png/330px-Imperial_State_Crown.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Imperial State Crown",
+          "creditUrl": "https://en.wikipedia.org/wiki/Imperial_State_Crown",
+          "fact": "The Imperial State Crown is the state crown of the British monarch.",
+          "alts": [],
+          "options": [
+            "Union Jack",
+            "Imperial State Crown",
+            "Flying Scotsman",
+            "Aston Martin DB5"
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "music",
+      "name": "Guess the Song",
+      "questions": [
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/df/01/a6/df01a693-b844-6575-c41f-4410397c51b6/mzaf_16786502216973236959.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/19/b8/13/19b81309-d81c-66f7-25b5-ecf545bc2db7/0094635797954.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/just-cant-get-enough/665412305?i=665413042&uo=4",
+          "year": 1981,
+          "fact": "",
+          "options": [
+            "Message in a Bottle — The Police",
+            "Holding Back the Years — Simply Red",
+            "Just Can't Get Enough — Depeche Mode",
+            "Only You — Yazoo"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1f/f3/12/1ff3122a-eb3e-373d-d524-cfe00de9b19a/mzaf_8446634475827049231.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e2/65/b2/e265b2ae-48d5-9dd8-0251-6cd6c6c4eb53/190295842826.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/heroes-2017-remaster/1347894082?i=1347894092&uo=4",
+          "year": 1977,
+          "fact": "",
+          "options": [
+            "Heroes — David Bowie",
+            "Only You — Yazoo",
+            "Ever Fallen in Love (With Someone You Shouldn't've) — Buzzcocks",
+            "London Calling — The Clash"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/13/c4/12/13c41281-30d3-0c91-5ce7-1d913ba2ab10/mzaf_4163720391538218565.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/34/38/5c/34385cb8-81bf-5c7f-993d-103bcf4a7cfa/602527717661.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/radio-ga-ga/6781461206?i=6781461213&uo=4",
+          "year": 1984,
+          "fact": "",
+          "options": [
+            "Radio Ga Ga — Queen",
+            "Tainted Love — Soft Cell",
+            "Roxanne — The Police",
+            "Red Red Wine — UB40"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9c/0e/5e/9c0e5eb3-dbba-8e47-17bd-0140d042c348/mzaf_13571885516747572739.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music1/v4/bf/28/d5/bf28d525-9568-4e96-cbb6-29753133e4ff/825646089666.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/hold-my-hand/993228882?i=993228889&uo=4",
+          "year": 2015,
+          "fact": "",
+          "options": [
+            "Pompeii — Bastille",
+            "Don't Call Me Up — Mabel",
+            "Hold My Hand — Jess Glynne",
+            "Someone You Loved — Lewis Capaldi"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f5/f5/79/f5f579ce-7bcc-05f9-b612-ecea3977388a/mzaf_5028454210013281347.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/38/97/cb/3897cb85-279f-6698-0158-ad3f73937050/14UMGIM37917.rgb.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/everybody-wants-to-rule-the-world/1440825207?i=1440825289&uo=4",
+          "year": 1985,
+          "fact": "",
+          "options": [
+            "Last Christmas — Wham!",
+            "Rio — Duran Duran",
+            "Everybody Wants to Rule the World — Tears For Fears",
+            "I'm Gonna Be (500 Miles) — The Proclaimers"
+          ],
+          "answerIndex": 2
+        }
+      ]
+    },
+    {
+      "id": "rare",
+      "name": "Rare Answer",
+      "questions": [
+        {
+          "type": "rare",
+          "question": "Name one of the seven cities in Wales",
+          "answers": [
+            {
+              "name": "Cardiff",
+              "alts": [],
+              "zone": 6,
+              "points": 10
+            },
+            {
+              "name": "Swansea",
+              "alts": [],
+              "zone": 5,
+              "points": 25
+            },
+            {
+              "name": "Newport",
+              "alts": [],
+              "zone": 4,
+              "points": 40
+            },
+            {
+              "name": "St Davids",
+              "alts": [
+                "St David's",
+                "Saint Davids"
+              ],
+              "zone": 3,
+              "points": 60
+            },
+            {
+              "name": "Bangor",
+              "alts": [],
+              "zone": 2,
+              "points": 80
+            },
+            {
+              "name": "Wrexham",
+              "alts": [],
+              "zone": 2,
+              "points": 80
+            },
+            {
+              "name": "St Asaph",
+              "alts": [
+                "Saint Asaph"
+              ],
+              "zone": 1,
+              "points": 100
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
