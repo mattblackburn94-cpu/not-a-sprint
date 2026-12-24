@@ -1,0 +1,412 @@
+{
+  "date": "2026-12-24",
+  "theme": "",
+  "difficulty": {
+    "day": "Thursday",
+    "label": "Tough"
+  },
+  "rounds": [
+    {
+      "id": "general",
+      "name": "General Knowledge",
+      "questions": [
+        {
+          "type": "text",
+          "question": "Near which town does the Angel of the North stand?",
+          "category": "Geography",
+          "fact": "It was completed in 1998.",
+          "options": [
+            "Sunderland",
+            "Gateshead",
+            "Middlesbrough",
+            "Durham"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "text",
+          "question": "Which sauce, first made in Worcester in the 1830s, is a key ingredient in a Bloody Mary?",
+          "category": "Food",
+          "fact": "Lea & Perrins began selling it in 1837.",
+          "alts": [
+            "Worcester sauce",
+            "Worcestershire",
+            "Lea and Perrins"
+          ],
+          "options": [
+            "Branston",
+            "Tabasco",
+            "Worcestershire sauce",
+            "HP Sauce"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "text",
+          "question": "Which is the only venomous snake native to Britain?",
+          "category": "Nature",
+          "fact": "The slow worm is actually a legless lizard.",
+          "options": [
+            "Adder",
+            "Grass snake",
+            "Smooth snake",
+            "Slow worm"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "text",
+          "question": "Which snooker player is nicknamed \"the Rocket\"?",
+          "category": "Sport",
+          "fact": "",
+          "options": [
+            "Judd Trump",
+            "Mark Selby",
+            "Ronnie O'Sullivan",
+            "Steve Davis"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "text",
+          "question": "Who was the first woman to take her seat as an MP?",
+          "category": "History",
+          "fact": "Markievicz was elected first, in 1918, but did not take her seat.",
+          "options": [
+            "Nancy Astor",
+            "Ellen Wilkinson",
+            "Margaret Bondfield",
+            "Constance Markievicz"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "text",
+          "question": "Which film features the cry \"They may take our lives, but they'll never take our freedom!\"?",
+          "category": "Film",
+          "fact": "",
+          "options": [
+            "Gladiator",
+            "Rob Roy",
+            "Braveheart",
+            "Outlaw King"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "text",
+          "question": "What was the name of the cartoon bull mascot on the darts game show Bullseye?",
+          "category": "TV",
+          "fact": "",
+          "options": [
+            "Bully",
+            "Bertie",
+            "Spot",
+            "Dusty"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "text",
+          "question": "Which Lord Protector ruled England after the Civil War?",
+          "category": "History",
+          "fact": "",
+          "options": [
+            "Thomas Fairfax",
+            "John Lambert",
+            "Thomas Cromwell",
+            "Oliver Cromwell"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "text",
+          "question": "What is the largest island in Scotland?",
+          "category": "Geography",
+          "fact": "",
+          "alts": [
+            "Lewis",
+            "Harris",
+            "Isle of Lewis",
+            "Lewis & Harris"
+          ],
+          "options": [
+            "Mull",
+            "Islay",
+            "Skye",
+            "Lewis and Harris"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "text",
+          "question": "Which plague reached England in 1348?",
+          "category": "History",
+          "fact": "",
+          "alts": [
+            "Bubonic plague",
+            "The Plague",
+            "Plague"
+          ],
+          "options": [
+            "The Great Plague",
+            "The Black Death",
+            "Spanish flu",
+            "Sweating sickness"
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "picture",
+      "name": "Picture Round",
+      "questions": [
+        {
+          "type": "picture",
+          "question": "Who is this?",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/MaccaLyricsRFH051121_%2815_of_18%29_%28updated%29_%28cropped%29.jpg/960px-MaccaLyricsRFH051121_%2815_of_18%29_%28updated%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/MaccaLyricsRFH051121_%2815_of_18%29_%28updated%29_%28cropped%29.jpg/500px-MaccaLyricsRFH051121_%2815_of_18%29_%28updated%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Paul McCartney",
+          "creditUrl": "https://en.wikipedia.org/wiki/Paul_McCartney",
+          "fact": "Sir James Paul McCartney is an English musician, singer, and songwriter.",
+          "alts": [],
+          "options": [
+            "Adele",
+            "Amy Winehouse",
+            "David Bowie",
+            "Paul McCartney"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "picture",
+          "question": "Name this dish",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Eccles_cake.jpg/960px-Eccles_cake.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Eccles_cake.jpg/500px-Eccles_cake.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Eccles cake",
+          "creditUrl": "https://en.wikipedia.org/wiki/Eccles_cake",
+          "fact": "An Eccles cake is a small, round turnover, filled with currants and made from flaky pastry with butter, sometimes topped with brown sugar.",
+          "alts": [],
+          "options": [
+            "Victoria sponge",
+            "Sticky toffee pudding",
+            "Eccles cake",
+            "Scone"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "picture",
+          "question": "Who is this?",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Wayne_Rooney_%2850121495731%29_%28cropped%29.jpg/500px-Wayne_Rooney_%2850121495731%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Wayne_Rooney_%2850121495731%29_%28cropped%29.jpg/330px-Wayne_Rooney_%2850121495731%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Wayne Rooney",
+          "creditUrl": "https://en.wikipedia.org/wiki/Wayne_Rooney",
+          "fact": "Wayne Mark Rooney is an English former professional football player and manager.",
+          "alts": [],
+          "options": [
+            "George Best",
+            "Lewis Hamilton",
+            "Andy Murray",
+            "Wayne Rooney"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "picture",
+          "question": "Name this landmark",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Royal_Albert_Hall%2C_London_-_Nov_2012.jpg/960px-Royal_Albert_Hall%2C_London_-_Nov_2012.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Royal_Albert_Hall%2C_London_-_Nov_2012.jpg/500px-Royal_Albert_Hall%2C_London_-_Nov_2012.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Royal Albert Hall",
+          "creditUrl": "https://en.wikipedia.org/wiki/Royal_Albert_Hall",
+          "fact": "The Royal Albert Hall is a concert hall on the northern edge of South Kensington, London, England.",
+          "alts": [],
+          "options": [
+            "Battersea Power Station",
+            "Marble Arch",
+            "Millennium Bridge",
+            "Royal Albert Hall"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "picture",
+          "question": "Name this stadium",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Birmingham_aston_villa_park_stadium.jpg/960px-Birmingham_aston_villa_park_stadium.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Birmingham_aston_villa_park_stadium.jpg/500px-Birmingham_aston_villa_park_stadium.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Villa Park",
+          "creditUrl": "https://en.wikipedia.org/wiki/Villa_Park",
+          "fact": "Villa Park is a football stadium in Aston, Birmingham, with a seating capacity of 43,205.",
+          "alts": [],
+          "options": [
+            "Murrayfield Stadium",
+            "Old Trafford",
+            "Hampden Park",
+            "Villa Park"
+          ],
+          "answerIndex": 3
+        }
+      ]
+    },
+    {
+      "id": "music",
+      "name": "Guess the Song",
+      "questions": [
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5c/94/a6/5c94a63d-8711-9a8b-d9e5-a22b8506bc28/mzaf_12363973146976482824.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/44/bf/fa/44bffa9b-2412-2cff-60f3-54571ddf9162/cover.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/rockin-all-over-the-world-live/1406436717?i=1406438570&uo=4",
+          "year": 1977,
+          "fact": "",
+          "options": [
+            "Rockin' All Over the World — Status Quo",
+            "London Calling — The Clash",
+            "Rio — Duran Duran",
+            "Message in a Bottle — The Police"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e7/9e/2a/e79e2a87-a877-3034-45ac-13928bb852c5/mzaf_13695207344405863704.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/20/57/c4/2057c4c3-4a45-5113-d067-0d7b0c3a6f7c/06UMGIM34342.rgb.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/sound-of-the-underground/1442682182?i=1442682552&uo=4",
+          "year": 2002,
+          "fact": "",
+          "options": [
+            "Praise You — Fatboy Slim",
+            "Clocks — Coldplay",
+            "Suddenly I See — KT Tunstall",
+            "Sound of the Underground — Girls Aloud"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/4a/cc/af/4accaf5f-33dc-d60e-70f9-90b10d264e98/mzaf_5400800418098423568.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/5f/26/10/5f261041-4f58-f774-1b84-1ec246290cce/5050749927323.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/itchycoo-park/1713836483?i=1713836506&uo=4",
+          "year": 1967,
+          "fact": "",
+          "options": [
+            "Maggie May — Rod Stewart",
+            "Hey Jude — The Beatles",
+            "Help! — The Beatles",
+            "Itchycoo Park — Small Faces"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/34/b5/af/34b5af7a-7bce-7095-6d7e-2c4c28b8789d/mzaf_17102533978822038357.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/dc/77/7b/dc777b0c-2e73-8b1a-5e96-ade393a6844a/00888072093294.rgb.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/why-does-it-always-rain-on-me/1458137859?i=1458138364&uo=4",
+          "year": 1999,
+          "fact": "",
+          "options": [
+            "Kiss from a Rose — Seal",
+            "Reach — S Club 7",
+            "Why Does It Always Rain on Me? — Travis",
+            "Sound of the Underground — Girls Aloud"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/bb/08/dd/bb08ddd0-f91b-f97f-03bd-c91e04926f31/mzaf_11858682275118754504.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music127/v4/b1/13/0d/b1130d20-c001-de63-81b5-5fae99bdd10c/887830013468.png/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/ever-fallen-in-love-with-someone-you-shouldntve/1255572646?i=1255572661&uo=4",
+          "year": 1978,
+          "fact": "",
+          "options": [
+            "Ever Fallen in Love (With Someone You Shouldn't've) — Buzzcocks",
+            "Total Eclipse of the Heart — Bonnie Tyler",
+            "Kids in America — Kim Wilde",
+            "Mr. Blue Sky — Electric Light Orchestra"
+          ],
+          "answerIndex": 0
+        }
+      ]
+    },
+    {
+      "id": "rare",
+      "name": "Rare Answer",
+      "questions": [
+        {
+          "type": "rare",
+          "question": "Name a suspect in Cluedo (any edition)",
+          "answers": [
+            {
+              "name": "Colonel Mustard",
+              "alts": [
+                "Mustard"
+              ],
+              "zone": 6,
+              "points": 10
+            },
+            {
+              "name": "Miss Scarlett",
+              "alts": [
+                "Miss Scarlet",
+                "Scarlett",
+                "Scarlet"
+              ],
+              "zone": 6,
+              "points": 10
+            },
+            {
+              "name": "Professor Plum",
+              "alts": [
+                "Plum"
+              ],
+              "zone": 5,
+              "points": 25
+            },
+            {
+              "name": "Mrs Peacock",
+              "alts": [
+                "Peacock"
+              ],
+              "zone": 5,
+              "points": 25
+            },
+            {
+              "name": "Reverend Green",
+              "alts": [
+                "Rev Green",
+                "Mr Green",
+                "Green"
+              ],
+              "zone": 4,
+              "points": 40
+            },
+            {
+              "name": "Mrs White",
+              "alts": [
+                "White"
+              ],
+              "zone": 4,
+              "points": 40
+            },
+            {
+              "name": "Dr Orchid",
+              "alts": [
+                "Doctor Orchid",
+                "Orchid"
+              ],
+              "zone": 1,
+              "points": 100
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
