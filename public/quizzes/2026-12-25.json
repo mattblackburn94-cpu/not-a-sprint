@@ -1,0 +1,382 @@
+{
+  "date": "2026-12-25",
+  "theme": "",
+  "difficulty": {
+    "day": "Friday",
+    "label": "Hard"
+  },
+  "rounds": [
+    {
+      "id": "general",
+      "name": "General Knowledge",
+      "questions": [
+        {
+          "type": "text",
+          "question": "Which British naturalist wrote \"On the Origin of Species\"?",
+          "category": "Science",
+          "fact": "",
+          "options": [
+            "David Attenborough",
+            "Richard Owen",
+            "Alfred Russel Wallace",
+            "Charles Darwin"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "text",
+          "question": "Which fruit is traditionally served with cream at Wimbledon?",
+          "category": "Food",
+          "fact": "",
+          "options": [
+            "Strawberries",
+            "Raspberries",
+            "Cherries",
+            "Blueberries"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "text",
+          "question": "Which walled city on the River Ouse is famous for its Minster?",
+          "category": "Geography",
+          "fact": "",
+          "options": [
+            "Durham",
+            "Lincoln",
+            "Chester",
+            "York"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "text",
+          "question": "Which queen of the Iceni led a revolt against Roman rule?",
+          "category": "History",
+          "fact": "",
+          "options": [
+            "Boudica",
+            "Æthelflæd",
+            "Matilda",
+            "Cartimandua"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "text",
+          "question": "Which ground is the home of Yorkshire County Cricket Club?",
+          "category": "Sport",
+          "fact": "",
+          "options": [
+            "Edgbaston",
+            "Old Trafford",
+            "Trent Bridge",
+            "Headingley"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "text",
+          "question": "Which artist from the Salford area is famous for \"matchstick men\" paintings?",
+          "category": "Art",
+          "fact": "",
+          "options": [
+            "Francis Bacon",
+            "L.S. Lowry",
+            "Lucian Freud",
+            "David Hockney"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "text",
+          "question": "What is the highest mountain in England?",
+          "category": "Geography",
+          "fact": "",
+          "options": [
+            "Helvellyn",
+            "Cross Fell",
+            "Scafell Pike",
+            "Skiddaw"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "text",
+          "question": "At which stadium does Scotland play home rugby union internationals?",
+          "category": "Sport",
+          "fact": "",
+          "options": [
+            "Murrayfield",
+            "Hampden Park",
+            "Ibrox",
+            "Pittodrie"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "text",
+          "question": "Who scored 501 not out for Warwickshire in 1994?",
+          "category": "Sport",
+          "fact": "",
+          "options": [
+            "Viv Richards",
+            "Sachin Tendulkar",
+            "Brian Lara",
+            "Graeme Hick"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "text",
+          "question": "What is the deepest freshwater loch in the UK?",
+          "category": "Geography",
+          "fact": "Loch Morar reaches a depth of about 310 metres.",
+          "options": [
+            "Loch Ness",
+            "Loch Morar",
+            "Loch Lomond",
+            "Wast Water"
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "picture",
+      "name": "Picture Round",
+      "questions": [
+        {
+          "type": "picture",
+          "question": "Name this castle",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Edinburgh_Castle_-_aerial_-_2025-04-19_01_%28cropped%29.jpg/960px-Edinburgh_Castle_-_aerial_-_2025-04-19_01_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Edinburgh_Castle_-_aerial_-_2025-04-19_01_%28cropped%29.jpg/500px-Edinburgh_Castle_-_aerial_-_2025-04-19_01_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Edinburgh Castle",
+          "creditUrl": "https://en.wikipedia.org/wiki/Edinburgh_Castle",
+          "fact": "Edinburgh Castle is a historic castle in Edinburgh, Scotland.",
+          "alts": [],
+          "options": [
+            "Eilean Donan",
+            "Alnwick Castle",
+            "Stirling Castle",
+            "Edinburgh Castle"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "picture",
+          "question": "Name this landmark",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/FalkirkWheelSide_2004_SeanMcClean.jpg/960px-FalkirkWheelSide_2004_SeanMcClean.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/FalkirkWheelSide_2004_SeanMcClean.jpg/500px-FalkirkWheelSide_2004_SeanMcClean.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Falkirk Wheel",
+          "creditUrl": "https://en.wikipedia.org/wiki/Falkirk_Wheel",
+          "fact": "The Falkirk Wheel is a rotating boat lift in Tamfourhill, Falkirk, in central Scotland, connecting the Forth and Clyde Canal with the Union Canal.",
+          "alts": [],
+          "options": [
+            "Falkirk Wheel",
+            "Hadrian's Wall",
+            "Clifton Suspension Bridge",
+            "London Eye"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "picture",
+          "question": "Name this animal",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Alcedo_atthis_-England-8_%28cropped%29.jpg/960px-Alcedo_atthis_-England-8_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Alcedo_atthis_-England-8_%28cropped%29.jpg/500px-Alcedo_atthis_-England-8_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Common kingfisher",
+          "creditUrl": "https://en.wikipedia.org/wiki/Common_kingfisher",
+          "fact": "The common kingfisher, also known as the Eurasian kingfisher and river kingfisher, is a small kingfisher with seven subspecies recognized within its wide distribution across Eurasia and North Africa.",
+          "alts": [
+            "Common kingfisher"
+          ],
+          "options": [
+            "Shetland pony",
+            "Kingfisher",
+            "Mountain hare",
+            "Robin"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "picture",
+          "question": "Name this dish",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Christmas_pudding_%2811927643275%29.jpg/960px-Christmas_pudding_%2811927643275%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Christmas_pudding_%2811927643275%29.jpg/500px-Christmas_pudding_%2811927643275%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Christmas pudding",
+          "creditUrl": "https://en.wikipedia.org/wiki/Christmas_pudding",
+          "fact": "Christmas pudding is a sweet boiled or steamed pudding traditionally served as part of Christmas dinner in Britain.",
+          "alts": [],
+          "options": [
+            "Eton mess",
+            "Victoria sponge",
+            "Christmas pudding",
+            "Cornish pasty"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "picture",
+          "question": "Who is this?",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Jessica_Ennis-Hill_-_240422_175644_%28cropped%29.jpg/960px-25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Jessica_Ennis-Hill_-_240422_175644_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Jessica_Ennis-Hill_-_240422_175644_%28cropped%29.jpg/500px-25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Jessica_Ennis-Hill_-_240422_175644_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Jessica Ennis-Hill",
+          "creditUrl": "https://en.wikipedia.org/wiki/Jessica_Ennis-Hill",
+          "fact": "Dame Jessica Ennis-Hill is a British retired athlete who specialised in the heptathlon and 100 metres hurdles.",
+          "alts": [],
+          "options": [
+            "David Beckham",
+            "Mo Farah",
+            "Ronnie O'Sullivan",
+            "Jessica Ennis-Hill"
+          ],
+          "answerIndex": 3
+        }
+      ]
+    },
+    {
+      "id": "music",
+      "name": "Guess the Song",
+      "questions": [
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e5/87/0a/e5870a8d-f2dc-21c8-69e1-60c0c71e8687/mzaf_7712698886992647642.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/d1/26/e9/d126e933-54fd-a269-2ae1-f68c49a53cda/5051961066197.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/wonderwall/1517527208?i=1517527461&uo=4",
+          "year": 1995,
+          "fact": "",
+          "options": [
+            "Wonderwall — Oasis",
+            "Mulder and Scully — Catatonia",
+            "Angels — Robbie Williams",
+            "Bitter Sweet Symphony — The Verve"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bf/d1/e6/bfd1e6c3-d5ac-5646-26be-999b41d364dc/mzaf_9817609813904200496.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/bb/3f/d9/bb3fd928-5da8-4509-efc3-260299e850db/dj.vlhwacrj.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/fire/499910679?i=499910885&uo=4",
+          "year": 2009,
+          "fact": "",
+          "options": [
+            "Banquet — Bloc Party",
+            "She's So Lovely — Scouting For Girls",
+            "Fire — Kasabian",
+            "Viva la Vida — Coldplay"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/01/08/6f/01086fa0-99be-38a1-616e-136622d1f9f0/mzaf_9462843037221651351.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/4c/28/ba/4c28ba7a-8e8d-cf8c-3081-c7a9faf67520/5099996563359.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/rio/693610443?i=693610773&uo=4",
+          "year": 1982,
+          "fact": "",
+          "options": [
+            "Rio — Duran Duran",
+            "Kids in America — Kim Wilde",
+            "Gold — Spandau Ballet",
+            "God Save the Queen — Sex Pistols"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fb/42/6e/fb426e07-4ff0-e244-3a4e-a54b8bcf816f/mzaf_12145472581614506654.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/75/82/70/758270f2-e711-a87e-a3cf-caa42e573b75/21UMGIM44469.rgb.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/seventeen-going-under/1577930637?i=1577930641&uo=4",
+          "year": 2021,
+          "fact": "",
+          "options": [
+            "Shotgun — George Ezra",
+            "Somebody Else — The 1975",
+            "Seventeen Going Under — Sam Fender",
+            "Doja — Central Cee"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/16/f1/ac/16f1ac05-b12f-fd37-d862-ae5cd9772187/mzaf_16674267505849232959.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/9f/e7/ea/9fe7eac2-87dc-c1df-3333-dc30b82bdd74/5051961006100.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/live-forever/1517506402?i=1517506707&uo=4",
+          "year": 1994,
+          "fact": "",
+          "options": [
+            "Live Forever — Oasis",
+            "Virtual Insanity — Jamiroquai",
+            "Creep — Radiohead",
+            "Firestarter — The Prodigy"
+          ],
+          "answerIndex": 0
+        }
+      ]
+    },
+    {
+      "id": "rare",
+      "name": "Rare Answer",
+      "questions": [
+        {
+          "type": "rare",
+          "question": "Name a weapon in Cluedo (UK edition)",
+          "answers": [
+            {
+              "name": "Candlestick",
+              "alts": [],
+              "zone": 6,
+              "points": 10
+            },
+            {
+              "name": "Rope",
+              "alts": [],
+              "zone": 6,
+              "points": 10
+            },
+            {
+              "name": "Dagger",
+              "alts": [
+                "Knife"
+              ],
+              "zone": 5,
+              "points": 25
+            },
+            {
+              "name": "Revolver",
+              "alts": [
+                "Gun",
+                "Pistol"
+              ],
+              "zone": 5,
+              "points": 25
+            },
+            {
+              "name": "Lead Piping",
+              "alts": [
+                "Lead Pipe"
+              ],
+              "zone": 4,
+              "points": 40
+            },
+            {
+              "name": "Spanner",
+              "alts": [
+                "Wrench"
+              ],
+              "zone": 4,
+              "points": 40
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
