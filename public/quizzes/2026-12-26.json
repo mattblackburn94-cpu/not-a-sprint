@@ -1,0 +1,393 @@
+{
+  "date": "2026-12-26",
+  "theme": "",
+  "difficulty": {
+    "day": "Saturday",
+    "label": "Very hard"
+  },
+  "rounds": [
+    {
+      "id": "general",
+      "name": "General Knowledge",
+      "questions": [
+        {
+          "type": "text",
+          "question": "Which is the highest mountain in the UK?",
+          "category": "Geography",
+          "fact": "Ben Nevis stands 1,345 metres tall.",
+          "options": [
+            "Snowdon",
+            "Scafell Pike",
+            "Ben Macdui",
+            "Ben Nevis"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "text",
+          "question": "What is the name of the Doctor's time machine in Doctor Who?",
+          "category": "TV",
+          "fact": "It stands for Time And Relative Dimension In Space.",
+          "options": [
+            "TARDIS",
+            "DeLorean",
+            "Time Turner",
+            "Chronosphere"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "text",
+          "question": "What is laverbread made from?",
+          "category": "Food",
+          "fact": "",
+          "options": [
+            "Leeks",
+            "Seaweed",
+            "Cockles",
+            "Oats"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "text",
+          "question": "Who wrote \"Pride and Prejudice\"?",
+          "category": "Literature",
+          "fact": "",
+          "options": [
+            "George Eliot",
+            "Mary Shelley",
+            "Charlotte Brontë",
+            "Jane Austen"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "text",
+          "question": "Which band released the album \"The Dark Side of the Moon\"?",
+          "category": "Music",
+          "fact": "",
+          "options": [
+            "Deep Purple",
+            "Pink Floyd",
+            "Led Zeppelin",
+            "Genesis"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "text",
+          "question": "Which 1746 battle was the last pitched battle fought on British soil?",
+          "category": "History",
+          "fact": "",
+          "options": [
+            "Culloden",
+            "Sedgemoor",
+            "Prestonpans",
+            "Falkirk"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "text",
+          "question": "Who was the first person to run a mile in under four minutes?",
+          "category": "Sport",
+          "fact": "He did it in 1954 at Iffley Road, Oxford.",
+          "options": [
+            "Chris Chataway",
+            "Roger Bannister",
+            "Sebastian Coe",
+            "Steve Ovett"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "text",
+          "question": "In which year was the Good Friday Agreement signed?",
+          "category": "History",
+          "fact": "",
+          "options": [
+            "2001",
+            "1985",
+            "1994",
+            "1998"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "text",
+          "question": "Who won BBC Sports Personality of the Year in 2005, the year of the famous Ashes win?",
+          "category": "Sport",
+          "fact": "",
+          "alts": [
+            "Freddie Flintoff",
+            "Freddie",
+            "Flintoff"
+          ],
+          "options": [
+            "Andrew Flintoff",
+            "Kevin Pietersen",
+            "Michael Vaughan",
+            "Steve Harmison"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "text",
+          "question": "Which Scottish soup is made with smoked haddock, potatoes and onions?",
+          "category": "Food",
+          "fact": "",
+          "options": [
+            "Cullen skink",
+            "Cock-a-leekie",
+            "Partan bree",
+            "Scotch broth"
+          ],
+          "answerIndex": 0
+        }
+      ]
+    },
+    {
+      "id": "picture",
+      "name": "Picture Round",
+      "questions": [
+        {
+          "type": "picture",
+          "question": "Name this animal",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/289-o-Galant-SWE-71-SH-03.jpg/960px-289-o-Galant-SWE-71-SH-03.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/289-o-Galant-SWE-71-SH-03.jpg/500px-289-o-Galant-SWE-71-SH-03.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Shetland pony",
+          "creditUrl": "https://en.wikipedia.org/wiki/Shetland_pony",
+          "fact": "The Shetland pony or Sheltie is a small, hardy breed of pony from the Shetland Islands of Scotland, known for its strength, dense coat, and ability to thrive in harsh climates.",
+          "alts": [],
+          "options": [
+            "Kingfisher",
+            "Grey seal",
+            "Puffin",
+            "Shetland pony"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "picture",
+          "question": "Name this dish",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Goddards_pie_mash_and_liquor.jpg/960px-Goddards_pie_mash_and_liquor.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Goddards_pie_mash_and_liquor.jpg/500px-Goddards_pie_mash_and_liquor.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Pie and mash",
+          "creditUrl": "https://en.wikipedia.org/wiki/Pie_and_mash",
+          "fact": "Pie and mash is a British working-class food, originating in the docks of London, considered \"a Cockney classic\".",
+          "alts": [],
+          "options": [
+            "Pie and mash",
+            "Jellied eels",
+            "Beef Wellington",
+            "Crumpet"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "picture",
+          "question": "Name this British icon",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Red_telephone_box%2C_St_Paul%27s_Cathedral%2C_London%2C_England%2C_GB%2C_IMG_5182_edit.jpg/960px-Red_telephone_box%2C_St_Paul%27s_Cathedral%2C_London%2C_England%2C_GB%2C_IMG_5182_edit.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Red_telephone_box%2C_St_Paul%27s_Cathedral%2C_London%2C_England%2C_GB%2C_IMG_5182_edit.jpg/500px-Red_telephone_box%2C_St_Paul%27s_Cathedral%2C_London%2C_England%2C_GB%2C_IMG_5182_edit.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Red telephone box",
+          "creditUrl": "https://en.wikipedia.org/wiki/Red_telephone_box",
+          "fact": "The red telephone box is a telephone kiosk for a public telephone designed by Sir Giles Gilbert Scott, the architect responsible for famous sites like Liverpool Cathedral and Battersea Power Station.",
+          "alts": [],
+          "options": [
+            "Mini",
+            "Dalek",
+            "Red telephone box",
+            "Sutton Hoo helmet"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "picture",
+          "question": "Name this stadium",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Leeds_United_-_31559864360.jpg/960px-Leeds_United_-_31559864360.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Leeds_United_-_31559864360.jpg/500px-Leeds_United_-_31559864360.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Elland Road",
+          "creditUrl": "https://en.wikipedia.org/wiki/Elland_Road",
+          "fact": "Elland Road is a football stadium in Beeston, Leeds, West Yorkshire, England, which has been the home of Leeds United since the club's formation in 1919.",
+          "alts": [],
+          "options": [
+            "Etihad Stadium",
+            "Twickenham Stadium",
+            "Elland Road",
+            "Wembley Stadium"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "picture",
+          "question": "Who is this?",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Phil_Taylor_2026_2.png/500px-Phil_Taylor_2026_2.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Phil_Taylor_2026_2.png/330px-Phil_Taylor_2026_2.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Phil Taylor (darts player)",
+          "creditUrl": "https://en.wikipedia.org/wiki/Phil_Taylor_(darts_player)",
+          "fact": "Philip Douglas Taylor is an English former professional darts player.",
+          "alts": [
+            "Phil Taylor"
+          ],
+          "options": [
+            "Gareth Bale",
+            "Mo Farah",
+            "Phil Taylor",
+            "George Best"
+          ],
+          "answerIndex": 2
+        }
+      ]
+    },
+    {
+      "id": "music",
+      "name": "Guess the Song",
+      "questions": [
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d8/90/ef/d890ef3d-95b8-2224-5ff2-4ed56a359449/mzaf_8285804271834164275.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/80/74/b6/8074b6bc-387f-6cc9-5ede-92b76396ad5f/13UAEIM58958.rgb.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/stay-with-me/1440814069?i=1440814425&uo=4",
+          "year": 2014,
+          "fact": "",
+          "options": [
+            "The A Team — Ed Sheeran",
+            "Stay With Me — Sam Smith",
+            "Pompeii — Bastille",
+            "Next to Me — Emeli Sandé"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b3/db/3d/b3db3dd7-65ba-8a26-63fb-86dbfd87303e/mzaf_3062922712097077162.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/bc/02/2b/bc022bb9-c115-1e29-f818-56f0afb4f171/825646285143.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/song-2/867694889?i=867694916&uo=4",
+          "year": 1997,
+          "fact": "",
+          "options": [
+            "Sound of the Underground — Girls Aloud",
+            "Song 2 — Blur",
+            "Praise You — Fatboy Slim",
+            "Stay Another Day — East 17"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ac/10/2c/ac102c22-cd64-b2ad-5d2e-03923594c1a3/mzaf_3740743634676510964.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/65/fb/84/65fb8432-f539-d67d-0670-b1358d16e5af/contsched.zkbwdtfj.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/the-a-team/448213992?i=448213995&uo=4",
+          "year": 2011,
+          "fact": "",
+          "options": [
+            "Another Love — Tom Odell",
+            "Do I Wanna Know? — Arctic Monkeys",
+            "One Day Like This — Elbow",
+            "The A Team — Ed Sheeran"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/02/20/e9/0220e9d0-5eea-3492-a9b2-23741a7b638d/mzaf_16375369764658574310.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/16/9c/e6/169ce699-5506-0e08-f514-81f08a9ed7f5/190295132651.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/levitating-feat-dababy/1532788351?i=1532788352&uo=4",
+          "year": 2020,
+          "fact": "",
+          "options": [
+            "Vossi Bop — Stormzy",
+            "Shut Up — Stormzy",
+            "Levitating — Dua Lipa",
+            "King — Years & Years"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cc/7c/82/cc7c82b6-0f0c-a362-952f-6389dbc603ba/mzaf_15156534524546439842.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f8/df/0a/f8df0ac9-ae76-9dae-86d3-4e913fc54fb1/634904152062.png/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/someone-like-you/403037872?i=403037927&uo=4",
+          "year": 2011,
+          "fact": "",
+          "options": [
+            "Black Magic — Little Mix",
+            "About You Now — Sugababes",
+            "Someone Like You — Adele",
+            "Down with the Trumpets — Rizzle Kicks"
+          ],
+          "answerIndex": 2
+        }
+      ]
+    },
+    {
+      "id": "rare",
+      "name": "Rare Answer",
+      "questions": [
+        {
+          "type": "rare",
+          "question": "Name one of Henry VIII's six wives",
+          "answers": [
+            {
+              "name": "Anne Boleyn",
+              "alts": [
+                "Boleyn"
+              ],
+              "zone": 5,
+              "points": 25
+            },
+            {
+              "name": "Catherine of Aragon",
+              "alts": [
+                "Katherine of Aragon",
+                "Aragon"
+              ],
+              "zone": 5,
+              "points": 25
+            },
+            {
+              "name": "Jane Seymour",
+              "alts": [
+                "Seymour"
+              ],
+              "zone": 4,
+              "points": 40
+            },
+            {
+              "name": "Anne of Cleves",
+              "alts": [
+                "Cleves"
+              ],
+              "zone": 3,
+              "points": 60
+            },
+            {
+              "name": "Catherine Parr",
+              "alts": [
+                "Katherine Parr",
+                "Parr"
+              ],
+              "zone": 3,
+              "points": 60
+            },
+            {
+              "name": "Catherine Howard",
+              "alts": [
+                "Kathryn Howard",
+                "Howard"
+              ],
+              "zone": 2,
+              "points": 80
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
