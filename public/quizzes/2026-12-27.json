@@ -1,0 +1,397 @@
+{
+  "date": "2026-12-27",
+  "theme": "",
+  "difficulty": {
+    "day": "Sunday",
+    "label": "Brutal"
+  },
+  "rounds": [
+    {
+      "id": "general",
+      "name": "General Knowledge",
+      "questions": [
+        {
+          "type": "text",
+          "question": "What does it mean to be \"chuffed\"?",
+          "category": "Language",
+          "fact": "",
+          "alts": [
+            "Happy",
+            "Delighted",
+            "Thrilled",
+            "Proud",
+            "Glad",
+            "Very pleased"
+          ],
+          "options": [
+            "Pleased",
+            "Confused",
+            "Angry",
+            "Tired"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "text",
+          "question": "Which hills are known as \"the backbone of England\"?",
+          "category": "Geography",
+          "fact": "",
+          "options": [
+            "Chilterns",
+            "Pennines",
+            "Cheviots",
+            "Cotswolds"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "text",
+          "question": "Which Sheffield band was fronted by Jarvis Cocker?",
+          "category": "Music",
+          "fact": "",
+          "options": [
+            "Pulp",
+            "Def Leppard",
+            "Arctic Monkeys",
+            "The Human League"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "text",
+          "question": "In which year did the UK switch to decimal currency?",
+          "category": "History",
+          "fact": "Decimal Day was 15 February 1971.",
+          "options": [
+            "1969",
+            "1975",
+            "1966",
+            "1971"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "text",
+          "question": "Which horse won the Grand National three times in the 1970s?",
+          "category": "Sport",
+          "fact": "",
+          "options": [
+            "Desert Orchid",
+            "Arkle",
+            "Shergar",
+            "Red Rum"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "text",
+          "question": "What was the Roman name for London?",
+          "category": "Geography",
+          "fact": "",
+          "options": [
+            "Verulamium",
+            "Camulodunum",
+            "Londinium",
+            "Eboracum"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "text",
+          "question": "What is the highest mountain in Northern Ireland?",
+          "category": "Geography",
+          "fact": "",
+          "options": [
+            "Slieve Gullion",
+            "Slieve Donard",
+            "Divis",
+            "Cuilcagh"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "text",
+          "question": "Which queen was nicknamed \"Bloody Mary\"?",
+          "category": "History",
+          "fact": "",
+          "alts": [
+            "Mary Tudor",
+            "Mary 1"
+          ],
+          "options": [
+            "Mary, Queen of Scots",
+            "Mary II",
+            "Mary of Teck",
+            "Mary I"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "text",
+          "question": "Which Scot won the 1999 Open at Carnoustie after Jean van de Velde's collapse?",
+          "category": "Sport",
+          "fact": "",
+          "options": [
+            "Sam Torrance",
+            "Paul Lawrie",
+            "Colin Montgomerie",
+            "Sandy Lyle"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "text",
+          "question": "Who is the only British Prime Minister to have been assassinated?",
+          "category": "History",
+          "fact": "He was shot in the lobby of the House of Commons in 1812.",
+          "options": [
+            "William Pitt the Younger",
+            "Robert Peel",
+            "Lord Liverpool",
+            "Spencer Perceval"
+          ],
+          "answerIndex": 3
+        }
+      ]
+    },
+    {
+      "id": "picture",
+      "name": "Picture Round",
+      "questions": [
+        {
+          "type": "picture",
+          "question": "Name this British icon",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Flag_of_the_United_Kingdom_%281-2%29.svg/960px-Flag_of_the_United_Kingdom_%281-2%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Flag_of_the_United_Kingdom_%281-2%29.svg/500px-Flag_of_the_United_Kingdom_%281-2%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Union Jack",
+          "creditUrl": "https://en.wikipedia.org/wiki/Union_Jack",
+          "fact": "The Union Jack or Union Flag is the national flag of the United Kingdom.",
+          "alts": [],
+          "options": [
+            "Dalek",
+            "Vulcan bomber",
+            "Union Jack",
+            "Bagpipes"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "picture",
+          "question": "Name this dish",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Homerton_College_-_Shepherd%27s_pie_%28cropped%29.jpg/960px-Homerton_College_-_Shepherd%27s_pie_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Homerton_College_-_Shepherd%27s_pie_%28cropped%29.jpg/500px-Homerton_College_-_Shepherd%27s_pie_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Shepherd's pie",
+          "creditUrl": "https://en.wikipedia.org/wiki/Shepherd's_pie",
+          "fact": "Shepherd's pie, cottage pie, or in French cuisine hachis Parmentier, is a savoury dish of cooked minced meat topped with mashed potato and baked, formerly also called Sanders or Saunders.",
+          "alts": [],
+          "options": [
+            "Black pudding",
+            "Shepherd's pie",
+            "Ploughman's lunch",
+            "Welsh rarebit"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "picture",
+          "question": "Who is this?",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/EltonDocBFILFF101024_%284_of_17%29_%28cropped%29.jpg/500px-EltonDocBFILFF101024_%284_of_17%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/EltonDocBFILFF101024_%284_of_17%29_%28cropped%29.jpg/330px-EltonDocBFILFF101024_%284_of_17%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Elton John",
+          "creditUrl": "https://en.wikipedia.org/wiki/Elton_John",
+          "fact": "Sir Elton Hercules John is a British singer, composer and pianist.",
+          "alts": [],
+          "options": [
+            "Amy Winehouse",
+            "Dua Lipa",
+            "Elton John",
+            "Paul McCartney"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "picture",
+          "question": "Who is this?",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Idris_Elba_A_House_of_Dynamite-21_%28cropped%29.jpg/960px-Idris_Elba_A_House_of_Dynamite-21_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Idris_Elba_A_House_of_Dynamite-21_%28cropped%29.jpg/500px-Idris_Elba_A_House_of_Dynamite-21_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Idris Elba",
+          "creditUrl": "https://en.wikipedia.org/wiki/Idris_Elba",
+          "fact": "Sir Idrissa Akuna \"Idris\" Elba is an English actor, disc jockey, rapper, and producer.",
+          "alts": [],
+          "options": [
+            "Gordon Ramsay",
+            "Idris Elba",
+            "Helen Mirren",
+            "Mary Berry"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "picture",
+          "question": "Name this stadium",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Principality_Stadium_May_3%2C_2016.jpg/960px-Principality_Stadium_May_3%2C_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Principality_Stadium_May_3%2C_2016.jpg/500px-Principality_Stadium_May_3%2C_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Millennium Stadium",
+          "creditUrl": "https://en.wikipedia.org/wiki/Millennium_Stadium",
+          "fact": "The Millennium Stadium, known since 2016 as the Principality Stadium for sponsorship reasons, is the national stadium of Wales in Cardiff.",
+          "alts": [
+            "Millennium Stadium"
+          ],
+          "options": [
+            "Ibrox Stadium",
+            "Principality Stadium",
+            "Elland Road",
+            "Emirates Stadium"
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "music",
+      "name": "Guess the Song",
+      "questions": [
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ce/e4/8b/cee48b77-3aad-5e1c-0199-15d3b8c3ed16/mzaf_477277747956185474.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/02/b2/68/02b268c7-a234-cb8b-7ef3-a774340744eb/17UM1IM02768.rgb.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/bitter-sweet-symphony/1440885112?i=1440885120&uo=4",
+          "year": 1997,
+          "fact": "",
+          "options": [
+            "Sound of the Underground — Girls Aloud",
+            "The Day We Caught the Train — Ocean Colour Scene",
+            "Bitter Sweet Symphony — The Verve",
+            "Reach — S Club 7"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8a/21/41/8a214193-f9e0-fbeb-aad5-6ca8b8420dbb/mzaf_2628810625325580575.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3e/17/ec/3e17ec6d-f980-c64f-19e0-a6fd8bbf0c10/886445635850.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/another-brick-in-the-wall-pt-2/1065975633?i=1065975638&uo=4",
+          "year": 1979,
+          "fact": "",
+          "options": [
+            "Ever Fallen in Love (With Someone You Shouldn't've) — Buzzcocks",
+            "This Charming Man — The Smiths",
+            "Another Brick in the Wall — Pink Floyd",
+            "Wake Me Up Before You Go-Go — Wham!"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bf/dc/fe/bfdcfeb4-7fde-c148-bf2d-f82d0f1e8096/mzaf_15850382492018725787.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/c4/25/bf/c425bf7c-f3d8-6baf-7397-40868971f77f/06UMGIM43473.rgb.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/chasing-cars/1440758222?i=1440758864&uo=4",
+          "year": 2006,
+          "fact": "",
+          "options": [
+            "Back to Black — Amy Winehouse",
+            "Chasing Cars — Snow Patrol",
+            "Dog Days Are Over — Florence + The Machine",
+            "Sound of the Underground — Girls Aloud"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/60/c6/9b/60c69b24-77a9-140d-5c32-dbc20da5783a/mzaf_11923645570206236133.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f2/31/88/f2318837-d49d-030e-957f-a85d96ed06d3/mzi.nnorwgpz.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/valerie-feat-amy-winehouse-version-revisited/270051041?i=270051061&uo=4",
+          "year": 2007,
+          "fact": "",
+          "options": [
+            "Dog Days Are Over — Florence + The Machine",
+            "Valerie — Mark Ronson",
+            "The Promise — Girls Aloud",
+            "America — Razorlight"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f9/1e/c8/f91ec83d-fd69-0cd6-11f9-dc2f21b41f15/mzaf_13337084743054986573.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/58/6b/0c/586b0c41-0e27-b1fa-537b-c20dd08b1995/886449289103.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/little-bit-of-love/1579080400?i=1579080968&uo=4",
+          "year": 2021,
+          "fact": "",
+          "options": [
+            "Human — Rag'n'Bone Man",
+            "Little Bit of Love — Tom Grennan",
+            "As It Was — Harry Styles",
+            "Levitating — Dua Lipa"
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "rare",
+      "name": "Rare Answer",
+      "questions": [
+        {
+          "type": "rare",
+          "question": "Name one of the eight cities in Scotland",
+          "answers": [
+            {
+              "name": "Edinburgh",
+              "alts": [],
+              "zone": 6,
+              "points": 10
+            },
+            {
+              "name": "Glasgow",
+              "alts": [],
+              "zone": 6,
+              "points": 10
+            },
+            {
+              "name": "Aberdeen",
+              "alts": [],
+              "zone": 5,
+              "points": 25
+            },
+            {
+              "name": "Dundee",
+              "alts": [],
+              "zone": 5,
+              "points": 25
+            },
+            {
+              "name": "Inverness",
+              "alts": [],
+              "zone": 4,
+              "points": 40
+            },
+            {
+              "name": "Stirling",
+              "alts": [],
+              "zone": 3,
+              "points": 60
+            },
+            {
+              "name": "Perth",
+              "alts": [],
+              "zone": 3,
+              "points": 60
+            },
+            {
+              "name": "Dunfermline",
+              "alts": [],
+              "zone": 1,
+              "points": 100
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
