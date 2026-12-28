@@ -1,0 +1,388 @@
+{
+  "date": "2026-12-28",
+  "theme": "",
+  "difficulty": {
+    "day": "Monday",
+    "label": "Gentle"
+  },
+  "rounds": [
+    {
+      "id": "general",
+      "name": "General Knowledge",
+      "questions": [
+        {
+          "type": "text",
+          "question": "In darts, what is the highest possible score with three darts?",
+          "category": "Sport",
+          "fact": "",
+          "options": [
+            "180",
+            "150",
+            "170",
+            "200"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "text",
+          "question": "Which London Underground line is shown in yellow on the Tube map?",
+          "category": "Transport",
+          "fact": "",
+          "options": [
+            "Circle",
+            "Jubilee",
+            "Central",
+            "District"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "text",
+          "question": "How many days are there in a leap year?",
+          "category": "Science",
+          "fact": "",
+          "options": [
+            "367",
+            "366",
+            "365",
+            "364"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "text",
+          "question": "Windermere is in which national park?",
+          "category": "Geography",
+          "fact": "",
+          "alts": [
+            "The Lakes",
+            "Lakeland"
+          ],
+          "options": [
+            "Northumberland",
+            "Peak District",
+            "Lake District",
+            "Yorkshire Dales"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "text",
+          "question": "Which bird was voted Britain's national bird in a 2015 poll?",
+          "category": "Nature",
+          "fact": "",
+          "options": [
+            "Robin",
+            "Blackbird",
+            "Barn owl",
+            "Wren"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "text",
+          "question": "In which city is Peaky Blinders set?",
+          "category": "TV",
+          "fact": "",
+          "options": [
+            "Birmingham",
+            "Manchester",
+            "London",
+            "Liverpool"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "text",
+          "question": "Which king was killed at the Battle of Bosworth Field in 1485?",
+          "category": "History",
+          "fact": "His remains were found under a Leicester car park in 2012.",
+          "options": [
+            "Henry VI",
+            "Edward IV",
+            "Richard III",
+            "Richard II"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "text",
+          "question": "In which county is the city of Truro?",
+          "category": "Geography",
+          "fact": "",
+          "options": [
+            "Somerset",
+            "Dorset",
+            "Cornwall",
+            "Devon"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "text",
+          "question": "Which Welsh leader began a revolt against English rule in 1400?",
+          "category": "History",
+          "fact": "",
+          "alts": [
+            "Owain Glyndwr",
+            "Owen Glendower",
+            "Glyndwr"
+          ],
+          "options": [
+            "Hywel Dda",
+            "Rhodri Mawr",
+            "Owain Glyndŵr",
+            "Llywelyn ap Gruffudd"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "text",
+          "question": "In which year did the Acts of Union unite England and Scotland?",
+          "category": "History",
+          "fact": "",
+          "options": [
+            "1603",
+            "1801",
+            "1688",
+            "1707"
+          ],
+          "answerIndex": 3
+        }
+      ]
+    },
+    {
+      "id": "picture",
+      "name": "Picture Round",
+      "questions": [
+        {
+          "type": "picture",
+          "question": "Name this dish",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Yorkshire_Puddings_on_plate.jpg/500px-Yorkshire_Puddings_on_plate.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Yorkshire_Puddings_on_plate.jpg/330px-Yorkshire_Puddings_on_plate.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Yorkshire pudding",
+          "creditUrl": "https://en.wikipedia.org/wiki/Yorkshire_pudding",
+          "fact": "Yorkshire pudding is a baked pudding made from a batter of eggs, flour, and milk or water.",
+          "alts": [],
+          "options": [
+            "Christmas pudding",
+            "Welsh cake",
+            "Yorkshire pudding",
+            "Pork pie"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "picture",
+          "question": "Name this British icon",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Cardiff_Bay_-_Dalek_-_geograph.org.uk_-_5253753.jpg/960px-Cardiff_Bay_-_Dalek_-_geograph.org.uk_-_5253753.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Cardiff_Bay_-_Dalek_-_geograph.org.uk_-_5253753.jpg/500px-Cardiff_Bay_-_Dalek_-_geograph.org.uk_-_5253753.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Dalek",
+          "creditUrl": "https://en.wikipedia.org/wiki/Dalek",
+          "fact": "The Daleks are a fictional extraterrestrial race who appear in the British science fiction television programme Doctor Who.",
+          "alts": [],
+          "options": [
+            "Red telephone box",
+            "Dalek",
+            "Spitfire",
+            "Penny Black"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "picture",
+          "question": "Who is this?",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Actor_Michael_Caine_1967_%28JOKAHBL3E_H04-1%29_%28cropped2%29.tif/lossy-page1-330px-Actor_Michael_Caine_1967_%28JOKAHBL3E_H04-1%29_%28cropped2%29.tif.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Actor_Michael_Caine_1967_%28JOKAHBL3E_H04-1%29_%28cropped2%29.tif/lossy-page1-330px-Actor_Michael_Caine_1967_%28JOKAHBL3E_H04-1%29_%28cropped2%29.tif.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Michael Caine",
+          "creditUrl": "https://en.wikipedia.org/wiki/Michael_Caine",
+          "fact": "Sir Michael Caine was an English actor.",
+          "alts": [],
+          "options": [
+            "Mary Berry",
+            "Michael Caine",
+            "Helen Mirren",
+            "Judi Dench"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "picture",
+          "question": "Name this animal",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Fischotter%2C_Lutra_Lutra.JPG/500px-Fischotter%2C_Lutra_Lutra.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Fischotter%2C_Lutra_Lutra.JPG/330px-Fischotter%2C_Lutra_Lutra.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Eurasian otter",
+          "creditUrl": "https://en.wikipedia.org/wiki/Eurasian_otter",
+          "fact": "The Eurasian otter, also known as the European otter, Eurasian river otter, European river otter, common otter, and Old World otter, is a semiaquatic mammal native to Eurasia and the Maghreb.",
+          "alts": [
+            "Eurasian otter"
+          ],
+          "options": [
+            "Brown hare",
+            "Hedgehog",
+            "Otter",
+            "Robin"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "picture",
+          "question": "Name this castle",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Bodiam-castle-10My8-1197.jpg/960px-Bodiam-castle-10My8-1197.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Bodiam-castle-10My8-1197.jpg/500px-Bodiam-castle-10My8-1197.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Bodiam Castle",
+          "creditUrl": "https://en.wikipedia.org/wiki/Bodiam_Castle",
+          "fact": "Bodiam Castle is a 14th-century moated castle near Robertsbridge in East Sussex, England.",
+          "alts": [],
+          "options": [
+            "Dover Castle",
+            "Stirling Castle",
+            "Bamburgh Castle",
+            "Bodiam Castle"
+          ],
+          "answerIndex": 3
+        }
+      ]
+    },
+    {
+      "id": "music",
+      "name": "Guess the Song",
+      "questions": [
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f4/62/71/f4627198-0a77-8372-5530-15ee4a6ac0ec/mzaf_9110352412892616382.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/89/46/95/8946959a-e959-f22d-ced2-745feb799454/mzm.upagbaeg.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/faith-2010-remastered-version/429945575?i=429945814&uo=4",
+          "year": 1987,
+          "fact": "",
+          "options": [
+            "Come On Eileen — Dexys Midnight Runners",
+            "Faith — George Michael",
+            "Only You — Yazoo",
+            "A Little Respect — Erasure"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d6/dc/5c/d6dc5c54-59e0-180d-2824-7c9792a92eaa/mzaf_3579647197559062259.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music/y2005/m08/d18/h00/mzi.yjpvzimi.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/mulder-and-scully/78983448?i=78983371&uo=4",
+          "year": 1998,
+          "fact": "",
+          "options": [
+            "Girls & Boys — Blur",
+            "Karma Police — Radiohead",
+            "Song 2 — Blur",
+            "Mulder and Scully — Catatonia"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a5/17/87/a517873f-9a51-d8f7-ab6c-2384c3f09019/mzaf_9752349515783389802.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/74/99/f5/7499f5f9-d0f6-af9d-f1b5-6e58a2f87b2c/190295608163.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/2002-jay-pryor-remix/1394266965?i=1394266979&uo=4",
+          "year": 2018,
+          "fact": "",
+          "options": [
+            "King — Years & Years",
+            "Perfect — Ed Sheeran",
+            "2002 — Anne-Marie",
+            "New Rules — Dua Lipa"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c6/76/e1/c676e178-0304-3e9a-a555-918230b4b86a/mzaf_13881814480050126046.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6d/48/fd/6d48fdae-76f8-cb9b-62c6-51606741c7d5/607618001063.png/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/cars/251652523?i=251652727&uo=4",
+          "year": 1979,
+          "fact": "",
+          "options": [
+            "Roxanne — The Police",
+            "Wuthering Heights — Kate Bush",
+            "Gold — Spandau Ballet",
+            "Cars — Gary Numan"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/17/11/fd/1711fda3-43ee-1130-3e2e-8c68ea73bec3/mzaf_7943653420093616759.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/6d/6c/ee/6d6cee0b-2d02-bb27-4d68-d36188674f10/17UMGIM04141.rgb.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/shut-up/1440753112?i=1440753540&uo=4",
+          "year": 2015,
+          "fact": "",
+          "options": [
+            "Human — Rag'n'Bone Man",
+            "Shut Up — Stormzy",
+            "Latch — Disclosure",
+            "Figure It Out — Royal Blood"
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "rare",
+      "name": "Rare Answer",
+      "questions": [
+        {
+          "type": "rare",
+          "question": "Name a member of Take That (any line-up)",
+          "answers": [
+            {
+              "name": "Gary Barlow",
+              "alts": [
+                "Barlow",
+                "Gary"
+              ],
+              "zone": 6,
+              "points": 10
+            },
+            {
+              "name": "Robbie Williams",
+              "alts": [
+                "Robbie"
+              ],
+              "zone": 6,
+              "points": 10
+            },
+            {
+              "name": "Mark Owen",
+              "alts": [
+                "Owen"
+              ],
+              "zone": 5,
+              "points": 25
+            },
+            {
+              "name": "Howard Donald",
+              "alts": [
+                "Howard"
+              ],
+              "zone": 4,
+              "points": 40
+            },
+            {
+              "name": "Jason Orange",
+              "alts": [
+                "Orange",
+                "Jason"
+              ],
+              "zone": 4,
+              "points": 40
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
