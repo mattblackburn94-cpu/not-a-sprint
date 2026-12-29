@@ -1,0 +1,410 @@
+{
+  "date": "2026-12-29",
+  "theme": "",
+  "difficulty": {
+    "day": "Tuesday",
+    "label": "Steady"
+  },
+  "rounds": [
+    {
+      "id": "general",
+      "name": "General Knowledge",
+      "questions": [
+        {
+          "type": "text",
+          "question": "Who wrote \"A Christmas Carol\"?",
+          "category": "Literature",
+          "fact": "",
+          "options": [
+            "Thomas Hardy",
+            "Charles Dickens",
+            "Oscar Wilde",
+            "Jane Austen"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "text",
+          "question": "In Cockney rhyming slang, what are \"apples and pears\"?",
+          "category": "Language",
+          "fact": "",
+          "options": [
+            "Chairs",
+            "Stairs",
+            "Ears",
+            "Shoes"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "text",
+          "question": "Which liner sank on its maiden voyage in April 1912?",
+          "category": "History",
+          "fact": "",
+          "options": [
+            "Lusitania",
+            "Britannic",
+            "Mary Rose",
+            "Titanic"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "text",
+          "question": "What is the name for sausages baked in Yorkshire pudding batter?",
+          "category": "Food",
+          "fact": "",
+          "alts": [
+            "Toad-in-the-hole",
+            "Toad in hole"
+          ],
+          "options": [
+            "Pigs in blankets",
+            "Bubble and squeak",
+            "Spotted dick",
+            "Toad in the hole"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "text",
+          "question": "Which Scottish player won the Wimbledon men's singles in 2013 and 2016?",
+          "category": "Sport",
+          "fact": "",
+          "options": [
+            "Tim Henman",
+            "Greg Rusedski",
+            "Andy Murray",
+            "Jamie Murray"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "text",
+          "question": "Which British computer scientist invented the World Wide Web?",
+          "category": "Science",
+          "fact": "",
+          "options": [
+            "Ada Lovelace",
+            "Charles Babbage",
+            "Alan Turing",
+            "Tim Berners-Lee"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "text",
+          "question": "Which island group lies furthest north in the UK?",
+          "category": "Geography",
+          "fact": "",
+          "options": [
+            "Inner Hebrides",
+            "Shetland",
+            "Orkney",
+            "Outer Hebrides"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "text",
+          "question": "In which seaside town is Fawlty Towers set?",
+          "category": "TV",
+          "fact": "",
+          "options": [
+            "Bournemouth",
+            "Brighton",
+            "Torquay",
+            "Blackpool"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "text",
+          "question": "Who was the father of Queen Elizabeth II?",
+          "category": "Royalty",
+          "fact": "",
+          "options": [
+            "George VI",
+            "George V",
+            "Edward VIII",
+            "Edward VII"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "text",
+          "question": "What was David Bowie's real surname?",
+          "category": "Music",
+          "fact": "He was born David Robert Jones in Brixton in 1947.",
+          "options": [
+            "Jones",
+            "Smith",
+            "Davies",
+            "Bolan"
+          ],
+          "answerIndex": 0
+        }
+      ]
+    },
+    {
+      "id": "picture",
+      "name": "Picture Round",
+      "questions": [
+        {
+          "type": "picture",
+          "question": "Who is this?",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Prime_Minister_Keir_Starmer_meets_Sir_Lewis_Hamilton_%2854566928382%29_%28cropped%29.jpg/960px-Prime_Minister_Keir_Starmer_meets_Sir_Lewis_Hamilton_%2854566928382%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Prime_Minister_Keir_Starmer_meets_Sir_Lewis_Hamilton_%2854566928382%29_%28cropped%29.jpg/500px-Prime_Minister_Keir_Starmer_meets_Sir_Lewis_Hamilton_%2854566928382%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Lewis Hamilton",
+          "creditUrl": "https://en.wikipedia.org/wiki/Lewis_Hamilton",
+          "fact": "Sir Lewis Carl Davidson Hamilton is a British racing driver who competes in Formula One for Ferrari.",
+          "alts": [],
+          "options": [
+            "Lewis Hamilton",
+            "Gareth Bale",
+            "David Beckham",
+            "Phil Taylor"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "picture",
+          "question": "Name this animal",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Erinaceus_europaeus_LC0119.jpg/960px-Erinaceus_europaeus_LC0119.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Erinaceus_europaeus_LC0119.jpg/500px-Erinaceus_europaeus_LC0119.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — European hedgehog",
+          "creditUrl": "https://en.wikipedia.org/wiki/European_hedgehog",
+          "fact": "The European hedgehog, also known as the West European hedgehog, Western European hedgehog or common hedgehog, is a hedgehog species native to Europe from Iberia and Italy northwards into Scandinavia and westwards into Ireland.",
+          "alts": [
+            "European hedgehog"
+          ],
+          "options": [
+            "Golden eagle",
+            "Hedgehog",
+            "Kingfisher",
+            "Puffin"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "picture",
+          "question": "Who is this?",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Rowan_Atkinson%2C_2011.jpg/500px-Rowan_Atkinson%2C_2011.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Rowan_Atkinson%2C_2011.jpg/330px-Rowan_Atkinson%2C_2011.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Rowan Atkinson",
+          "creditUrl": "https://en.wikipedia.org/wiki/Rowan_Atkinson",
+          "fact": "Rowan Sebastian Atkinson is an English actor, comedian, and writer.",
+          "alts": [],
+          "options": [
+            "Michael Caine",
+            "Benedict Cumberbatch",
+            "Olivia Colman",
+            "Rowan Atkinson"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "picture",
+          "question": "Name this landmark",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Marble_Arch_%2829797251968%29.jpg/960px-Marble_Arch_%2829797251968%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Marble_Arch_%2829797251968%29.jpg/500px-Marble_Arch_%2829797251968%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Marble Arch",
+          "creditUrl": "https://en.wikipedia.org/wiki/Marble_Arch",
+          "fact": "The Marble Arch is a 19th-century white marble-faced triumphal arch in London, England.",
+          "alts": [],
+          "options": [
+            "Big Ben",
+            "Marble Arch",
+            "Tower Bridge",
+            "London Eye"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "picture",
+          "question": "Name this cathedral or abbey",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Lincoln_Cathedral_viewed_from_Lincoln_Castle.jpg/960px-Lincoln_Cathedral_viewed_from_Lincoln_Castle.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Lincoln_Cathedral_viewed_from_Lincoln_Castle.jpg/500px-Lincoln_Cathedral_viewed_from_Lincoln_Castle.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Lincoln Cathedral",
+          "creditUrl": "https://en.wikipedia.org/wiki/Lincoln_Cathedral",
+          "fact": "Lincoln Cathedral, also called Lincoln Minster, and formally the Cathedral Church of the Blessed Virgin Mary of Lincoln, is a Church of England cathedral in Lincoln, England.",
+          "alts": [],
+          "options": [
+            "Ely Cathedral",
+            "Westminster Abbey",
+            "Durham Cathedral",
+            "Lincoln Cathedral"
+          ],
+          "answerIndex": 3
+        }
+      ]
+    },
+    {
+      "id": "music",
+      "name": "Guess the Song",
+      "questions": [
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/99/3f/2f/993f2f79-eff6-8bb6-5620-89297ab82bf9/mzaf_8325234611055133997.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/98/a5/7c/98a57c6d-c857-90bb-5835-fdd60699bf05/06UMGIM09147.rgb.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/come-on-eileen/1490913660?i=1490914106&uo=4",
+          "year": 1982,
+          "fact": "",
+          "options": [
+            "Come On Eileen — Dexys Midnight Runners",
+            "Venus — Bananarama",
+            "In the Air Tonight — Phil Collins",
+            "Cars — Gary Numan"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f0/b3/8d/f0b38d6c-f8d0-86ed-59a6-ace8f302c5c6/mzaf_9372526011310039847.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/1b/7d/94/1b7d9479-277d-0a38-fc65-fa9b3a229852/5025425514234.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/praise-you/1436057371?i=1436057563&uo=4",
+          "year": 1999,
+          "fact": "",
+          "options": [
+            "Praise You — Fatboy Slim",
+            "Wannabe — Spice Girls",
+            "Live Forever — Oasis",
+            "Lifted — Lighthouse Family"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1d/80/4f/1d804f2d-96fa-8d3f-5304-50982c5ec8b3/mzaf_6586083979010061508.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/21/12/b7/2112b7a8-884a-0476-3858-93ab2e2923df/5060158733767.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/5-6-7-8/534361742?i=534361928&uo=4",
+          "year": 1997,
+          "fact": "",
+          "options": [
+            "Words — Boyzone",
+            "Wannabe — Spice Girls",
+            "Parklife — Blur",
+            "5,6,7,8 — Steps"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e8/cc/d1/e8ccd10f-1506-7a34-5dca-b70fb5c004f4/mzaf_15468243822097420142.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/bf/f3/40/bff340ad-740a-25dc-2a68-0c8bd28b52ae/cover.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/banquet/983993904?i=983993912&uo=4",
+          "year": 2005,
+          "fact": "",
+          "options": [
+            "Chasing Pavements — Adele",
+            "Little Lion Man — Mumford & Sons",
+            "Banquet — Bloc Party",
+            "About You Now — Sugababes"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a3/a6/91/a3a691b0-8e49-399d-2585-ddcd6694c9f2/mzaf_16325826545413166648.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/0a/98/55/0a98555b-8d9d-3b46-660a-b91261557d17/00724384559953.rgb.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/teardrop/724466069?i=724466700&uo=4",
+          "year": 1998,
+          "fact": "",
+          "options": [
+            "Reach — S Club 7",
+            "Teardrop — Massive Attack",
+            "Tubthumping — Chumbawamba",
+            "Praise You — Fatboy Slim"
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "rare",
+      "name": "Rare Answer",
+      "questions": [
+        {
+          "type": "rare",
+          "question": "Name a UK coin in circulation today",
+          "answers": [
+            {
+              "name": "£1",
+              "alts": [
+                "One pound",
+                "Pound coin",
+                "Pound"
+              ],
+              "zone": 6,
+              "points": 10
+            },
+            {
+              "name": "£2",
+              "alts": [
+                "Two pound",
+                "Two pounds"
+              ],
+              "zone": 6,
+              "points": 10
+            },
+            {
+              "name": "50p",
+              "alts": [
+                "Fifty pence"
+              ],
+              "zone": 5,
+              "points": 25
+            },
+            {
+              "name": "20p",
+              "alts": [
+                "Twenty pence"
+              ],
+              "zone": 5,
+              "points": 25
+            },
+            {
+              "name": "10p",
+              "alts": [
+                "Ten pence"
+              ],
+              "zone": 5,
+              "points": 25
+            },
+            {
+              "name": "5p",
+              "alts": [
+                "Five pence"
+              ],
+              "zone": 4,
+              "points": 40
+            },
+            {
+              "name": "2p",
+              "alts": [
+                "Two pence",
+                "Tuppence"
+              ],
+              "zone": 4,
+              "points": 40
+            },
+            {
+              "name": "1p",
+              "alts": [
+                "One penny",
+                "Penny"
+              ],
+              "zone": 4,
+              "points": 40
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
