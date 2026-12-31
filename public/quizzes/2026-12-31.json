@@ -1,0 +1,439 @@
+{
+  "date": "2026-12-31",
+  "theme": "",
+  "difficulty": {
+    "day": "Thursday",
+    "label": "Tough"
+  },
+  "rounds": [
+    {
+      "id": "general",
+      "name": "General Knowledge",
+      "questions": [
+        {
+          "type": "text",
+          "question": "Which band were known as the Fab Four?",
+          "category": "Music",
+          "fact": "",
+          "options": [
+            "The Who",
+            "The Rolling Stones",
+            "The Kinks",
+            "The Beatles"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "text",
+          "question": "Which is the largest lake in Great Britain by surface area?",
+          "category": "Geography",
+          "fact": "Lough Neagh is bigger, but it is in Northern Ireland rather than Great Britain.",
+          "options": [
+            "Loch Lomond",
+            "Windermere",
+            "Loch Ness",
+            "Loch Tay"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "text",
+          "question": "Which gas do plants absorb from the air to make food?",
+          "category": "Science",
+          "fact": "",
+          "alts": [
+            "CO2"
+          ],
+          "options": [
+            "Oxygen",
+            "Helium",
+            "Carbon dioxide",
+            "Nitrogen"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "text",
+          "question": "What does \"gobsmacked\" mean?",
+          "category": "Language",
+          "fact": "",
+          "alts": [
+            "Amazed",
+            "Shocked",
+            "Stunned",
+            "Surprised",
+            "Speechless",
+            "Flabbergasted"
+          ],
+          "options": [
+            "Astonished",
+            "Punched",
+            "Hungry",
+            "Embarrassed"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "text",
+          "question": "What coats the boiled egg in a Scotch egg?",
+          "category": "Food",
+          "fact": "",
+          "alts": [
+            "Sausage",
+            "Sausagemeat",
+            "Pork"
+          ],
+          "options": [
+            "Bacon",
+            "Sausage meat",
+            "Mashed potato",
+            "Pastry"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "text",
+          "question": "Which royal house did Queen Victoria belong to?",
+          "category": "Royalty",
+          "fact": "",
+          "options": [
+            "Hanover",
+            "Windsor",
+            "Stuart",
+            "Tudor"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "text",
+          "question": "In the UK version of The Office, what is the name of the paper company?",
+          "category": "TV",
+          "fact": "",
+          "options": [
+            "Bowman's",
+            "Dunder Mifflin",
+            "Wernham Hogg",
+            "Reynholm Industries"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "text",
+          "question": "Who directed \"Lawrence of Arabia\"?",
+          "category": "Film",
+          "fact": "",
+          "options": [
+            "David Lean",
+            "Carol Reed",
+            "Richard Attenborough",
+            "Michael Powell"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "text",
+          "question": "In which year did the Acts of Union unite England and Scotland?",
+          "category": "History",
+          "fact": "",
+          "options": [
+            "1707",
+            "1603",
+            "1688",
+            "1801"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "text",
+          "question": "What is a formal vote in the House of Commons called?",
+          "category": "Politics",
+          "fact": "",
+          "options": [
+            "A reading",
+            "A whip",
+            "A division",
+            "A motion"
+          ],
+          "answerIndex": 2
+        }
+      ]
+    },
+    {
+      "id": "picture",
+      "name": "Picture Round",
+      "questions": [
+        {
+          "type": "picture",
+          "question": "Name this landmark",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/The_Kelpies_at_The_Helix_in_Falkirk%2C_Scotland%2C_June_2014.jpg/960px-The_Kelpies_at_The_Helix_in_Falkirk%2C_Scotland%2C_June_2014.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/The_Kelpies_at_The_Helix_in_Falkirk%2C_Scotland%2C_June_2014.jpg/500px-The_Kelpies_at_The_Helix_in_Falkirk%2C_Scotland%2C_June_2014.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — The Kelpies",
+          "creditUrl": "https://en.wikipedia.org/wiki/The_Kelpies",
+          "fact": "The Kelpies are a pair of monumental steel horse-heads between in the Helix, which spans the Scottish towns of Falkirk and Grangemouth.",
+          "alts": [],
+          "options": [
+            "Ribblehead Viaduct",
+            "The Kelpies",
+            "Spinnaker Tower",
+            "Nelson's Column"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "picture",
+          "question": "Name this castle",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Alnwick_-_Alnwick_Castle_-_30.jpg/960px-Alnwick_-_Alnwick_Castle_-_30.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Alnwick_-_Alnwick_Castle_-_30.jpg/500px-Alnwick_-_Alnwick_Castle_-_30.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Alnwick Castle",
+          "creditUrl": "https://en.wikipedia.org/wiki/Alnwick_Castle",
+          "fact": "Alnwick Castle is a castle and country house in Alnwick in the English county of Northumberland.",
+          "alts": [],
+          "options": [
+            "Inveraray Castle",
+            "Alnwick Castle",
+            "Bamburgh Castle",
+            "Balmoral Castle"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "picture",
+          "question": "Name this animal",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/American_Barn_Owl_%28Tyto_furcata_guatemalae%29%2C_Orange_Walk.jpg/960px-American_Barn_Owl_%28Tyto_furcata_guatemalae%29%2C_Orange_Walk.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/American_Barn_Owl_%28Tyto_furcata_guatemalae%29%2C_Orange_Walk.jpg/500px-American_Barn_Owl_%28Tyto_furcata_guatemalae%29%2C_Orange_Walk.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Barn owl",
+          "creditUrl": "https://en.wikipedia.org/wiki/Barn_owl",
+          "fact": "The barn owls are owls in the genus Tyto, the most widely distributed genus of owls in the world.",
+          "alts": [],
+          "options": [
+            "Adder",
+            "Stag beetle",
+            "Hedgehog",
+            "Barn owl"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "picture",
+          "question": "Name this cathedral or abbey",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/SalisburyCathedral-wyrdlight-EastExt.jpg/960px-SalisburyCathedral-wyrdlight-EastExt.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/SalisburyCathedral-wyrdlight-EastExt.jpg/500px-SalisburyCathedral-wyrdlight-EastExt.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Salisbury Cathedral",
+          "creditUrl": "https://en.wikipedia.org/wiki/Salisbury_Cathedral",
+          "fact": "Salisbury Cathedral, formally the Cathedral Church of the Blessed Virgin Mary, is an Anglican cathedral in the city of Salisbury, England.",
+          "alts": [],
+          "options": [
+            "Exeter Cathedral",
+            "Salisbury Cathedral",
+            "Liverpool Metropolitan Cathedral",
+            "Norwich Cathedral"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "picture",
+          "question": "Name this natural landmark",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/LochNessUrquhart.jpg/960px-LochNessUrquhart.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/LochNessUrquhart.jpg/500px-LochNessUrquhart.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Loch Ness",
+          "creditUrl": "https://en.wikipedia.org/wiki/Loch_Ness",
+          "fact": "Loch Ness is a large freshwater loch in the Scottish Highlands.",
+          "alts": [],
+          "options": [
+            "Loch Ness",
+            "Old Man of Hoy",
+            "Old Harry Rocks",
+            "Lindisfarne"
+          ],
+          "answerIndex": 0
+        }
+      ]
+    },
+    {
+      "id": "music",
+      "name": "Guess the Song",
+      "questions": [
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f5/d4/1c/f5d41c9e-a91b-22be-3531-4c155daf0fbf/mzaf_1353086263458679629.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/c5/e6/83/c5e6833f-f0c8-a2e1-13b2-ba7e9a170eb5/00602547151865.rgb.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/ruby/1443919260?i=1443919262&uo=4",
+          "year": 2007,
+          "fact": "",
+          "options": [
+            "Latch — Disclosure",
+            "Ruby — Kaiser Chiefs",
+            "Club Foot — Kasabian",
+            "Acceptable in the 80s — Calvin Harris"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/91/0d/98/910d982e-1d98-a551-0cd7-f340f1125d67/mzaf_10421007834642375895.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/21/f2/85/21f2856c-b6b9-9855-ede0-57b68427e268/00044006351322.rgb.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/common-people/1440767233?i=1440767243&uo=4",
+          "year": 1995,
+          "fact": "",
+          "options": [
+            "Don't Look Back in Anger — Oasis",
+            "Reach — S Club 7",
+            "Mulder and Scully — Catatonia",
+            "Common People — Pulp"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/33/d0/6c/33d06cf5-c425-d061-3761-ec39bfc67eea/mzaf_9128275026365952018.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/27/9a/23/279a230f-9e52-e516-1ff0-828fe251979a/13ABKIM00065.rgb.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/paint-it-black/1440759277?i=1440760095&uo=4",
+          "year": 1966,
+          "fact": "",
+          "options": [
+            "Get It On — T. Rex",
+            "Paint It Black — The Rolling Stones",
+            "A Whiter Shade of Pale — Procol Harum",
+            "Maggie May — Rod Stewart"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c0/5c/9c/c05c9caf-b1eb-b322-ac4a-bd818601174f/mzaf_15490737252041297863.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/3b/ac/6b/3bac6b92-0743-2356-edca-40aaf9b8cf38/11UMGIM35107.rgb.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/price-tag-feat-b-o-b/1440719542?i=1440719543&uo=4",
+          "year": 2011,
+          "fact": "",
+          "options": [
+            "Chasing Cars — Snow Patrol",
+            "Acceptable in the 80s — Calvin Harris",
+            "Price Tag — Jessie J",
+            "Pompeii — Bastille"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/aa/3e/62/aa3e6293-da9a-bba2-15da-0acf90282a5f/mzaf_9828018370517979528.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/fa/41/1c/fa411c37-7a65-8a3e-71c9-4b566c49617c/5099967983858_1562x1562_300dpi.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/paradise/726372830?i=726373148&uo=4",
+          "year": 2011,
+          "fact": "",
+          "options": [
+            "Paradise — Coldplay",
+            "Hold My Hand — Jess Glynne",
+            "Burn — Ellie Goulding",
+            "Starlight — Muse"
+          ],
+          "answerIndex": 0
+        }
+      ]
+    },
+    {
+      "id": "rare",
+      "name": "Rare Answer",
+      "questions": [
+        {
+          "type": "rare",
+          "question": "Name a London mainline railway terminus",
+          "answers": [
+            {
+              "name": "King's Cross",
+              "alts": [
+                "Kings Cross"
+              ],
+              "zone": 6,
+              "points": 10
+            },
+            {
+              "name": "Paddington",
+              "alts": [],
+              "zone": 6,
+              "points": 10
+            },
+            {
+              "name": "Waterloo",
+              "alts": [],
+              "zone": 6,
+              "points": 10
+            },
+            {
+              "name": "Euston",
+              "alts": [],
+              "zone": 6,
+              "points": 10
+            },
+            {
+              "name": "Victoria",
+              "alts": [],
+              "zone": 5,
+              "points": 25
+            },
+            {
+              "name": "Liverpool Street",
+              "alts": [],
+              "zone": 5,
+              "points": 25
+            },
+            {
+              "name": "St Pancras",
+              "alts": [
+                "Saint Pancras"
+              ],
+              "zone": 5,
+              "points": 25
+            },
+            {
+              "name": "London Bridge",
+              "alts": [],
+              "zone": 4,
+              "points": 40
+            },
+            {
+              "name": "Charing Cross",
+              "alts": [],
+              "zone": 4,
+              "points": 40
+            },
+            {
+              "name": "Marylebone",
+              "alts": [],
+              "zone": 4,
+              "points": 40
+            },
+            {
+              "name": "Cannon Street",
+              "alts": [],
+              "zone": 3,
+              "points": 60
+            },
+            {
+              "name": "Fenchurch Street",
+              "alts": [],
+              "zone": 3,
+              "points": 60
+            },
+            {
+              "name": "Blackfriars",
+              "alts": [],
+              "zone": 2,
+              "points": 80
+            },
+            {
+              "name": "Moorgate",
+              "alts": [],
+              "zone": 2,
+              "points": 80
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
