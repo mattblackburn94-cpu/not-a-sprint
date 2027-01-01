@@ -1,0 +1,532 @@
+{
+  "date": "2027-01-01",
+  "theme": "",
+  "difficulty": {
+    "day": "Friday",
+    "label": "Hard"
+  },
+  "rounds": [
+    {
+      "id": "general",
+      "name": "General Knowledge",
+      "questions": [
+        {
+          "type": "text",
+          "question": "Alongside potato, what is the main vegetable in bubble and squeak?",
+          "category": "Food",
+          "fact": "",
+          "options": [
+            "Cabbage",
+            "Carrot",
+            "Peas",
+            "Parsnip"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "text",
+          "question": "Which island lies just off the coast of Hampshire?",
+          "category": "Geography",
+          "fact": "",
+          "options": [
+            "Isle of Man",
+            "Lundy",
+            "Isle of Wight",
+            "Anglesey"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "text",
+          "question": "At which 1805 battle was Admiral Nelson killed?",
+          "category": "History",
+          "fact": "",
+          "options": [
+            "The Nile",
+            "Waterloo",
+            "Trafalgar",
+            "Copenhagen"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "text",
+          "question": "Edward Jenner developed a vaccine against which disease?",
+          "category": "Science",
+          "fact": "",
+          "options": [
+            "Smallpox",
+            "Measles",
+            "Cholera",
+            "Polio"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "text",
+          "question": "Which motorway runs from London to Leeds?",
+          "category": "Transport",
+          "fact": "",
+          "options": [
+            "M25",
+            "M1",
+            "M4",
+            "M6"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "text",
+          "question": "Which author created Middle-earth?",
+          "category": "Literature",
+          "fact": "",
+          "options": [
+            "Terry Pratchett",
+            "J.R.R. Tolkien",
+            "Lewis Carroll",
+            "C.S. Lewis"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "text",
+          "question": "Who was Prime Minister when the UK joined the EEC in 1973?",
+          "category": "Politics",
+          "fact": "",
+          "options": [
+            "Edward Heath",
+            "James Callaghan",
+            "Harold Wilson",
+            "Harold Macmillan"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "text",
+          "question": "Which Manchester boxer was nicknamed \"the Hitman\"?",
+          "category": "Sport",
+          "fact": "",
+          "options": [
+            "Naseem Hamed",
+            "Joe Calzaghe",
+            "Ricky Hatton",
+            "Lennox Lewis"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "text",
+          "question": "Which series featured the \"Dead Parrot\" sketch?",
+          "category": "TV",
+          "fact": "",
+          "alts": [
+            "Monty Python",
+            "Flying Circus"
+          ],
+          "options": [
+            "The Goodies",
+            "Monty Python's Flying Circus",
+            "The Fast Show",
+            "Not the Nine O'Clock News"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "text",
+          "question": "Who composed the \"Enigma Variations\"?",
+          "category": "Music",
+          "fact": "",
+          "options": [
+            "Benjamin Britten",
+            "Ralph Vaughan Williams",
+            "Edward Elgar",
+            "Gustav Holst"
+          ],
+          "answerIndex": 2
+        }
+      ]
+    },
+    {
+      "id": "picture",
+      "name": "Picture Round",
+      "questions": [
+        {
+          "type": "picture",
+          "question": "Name this natural landmark",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Causeway-code_poet-4.jpg/960px-Causeway-code_poet-4.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Causeway-code_poet-4.jpg/500px-Causeway-code_poet-4.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Giant's Causeway",
+          "creditUrl": "https://en.wikipedia.org/wiki/Giant's_Causeway",
+          "fact": "The Giant's Causeway is an area of approximately 40,000 interlocking basalt columns, the result of an ancient volcanic fissure eruption, part of the North Atlantic Igneous Province active in the region during the Paleogene period.",
+          "alts": [],
+          "options": [
+            "Glen Coe",
+            "White Cliffs of Dover",
+            "Giant's Causeway",
+            "Fingal's Cave"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "picture",
+          "question": "Name this stadium",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Celtic_Park_during_an_Old_Firm_derby_between_Celtic_FC_and_Rangers_FC.jpg/960px-Celtic_Park_during_an_Old_Firm_derby_between_Celtic_FC_and_Rangers_FC.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Celtic_Park_during_an_Old_Firm_derby_between_Celtic_FC_and_Rangers_FC.jpg/500px-Celtic_Park_during_an_Old_Firm_derby_between_Celtic_FC_and_Rangers_FC.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Celtic Park",
+          "creditUrl": "https://en.wikipedia.org/wiki/Celtic_Park",
+          "fact": "Celtic Park is a football stadium and the home of Scottish Premiership team Celtic, in the Parkhead area of Glasgow, Scotland.",
+          "alts": [],
+          "options": [
+            "Old Trafford",
+            "Anfield",
+            "Lord's",
+            "Celtic Park"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "picture",
+          "question": "Name this castle",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Eilean_Donan_Castle%2C_Scotland_-_Jan_2011.jpg/960px-Eilean_Donan_Castle%2C_Scotland_-_Jan_2011.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Eilean_Donan_Castle%2C_Scotland_-_Jan_2011.jpg/500px-Eilean_Donan_Castle%2C_Scotland_-_Jan_2011.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Eilean Donan",
+          "creditUrl": "https://en.wikipedia.org/wiki/Eilean_Donan",
+          "fact": "Eilean Donan is a small tidal island situated at the confluence of three sea lochs in the western Highlands of Scotland, about one kilometre from the village of Dornie.",
+          "alts": [],
+          "options": [
+            "Glamis Castle",
+            "Harlech Castle",
+            "Eilean Donan",
+            "Conwy Castle"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "picture",
+          "question": "Name this dish",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Bakewell_tart_on_a_plate.jpg/960px-Bakewell_tart_on_a_plate.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Bakewell_tart_on_a_plate.jpg/500px-Bakewell_tart_on_a_plate.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Bakewell tart",
+          "creditUrl": "https://en.wikipedia.org/wiki/Bakewell_tart",
+          "fact": "The Bakewell tart is a traditional English cake originating in the town of Bakewell, in the Derbyshire Dales district of Derbyshire.",
+          "alts": [],
+          "options": [
+            "Bakewell tart",
+            "Crumpet",
+            "Crumble",
+            "Welsh cake"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "picture",
+          "question": "Who is this?",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Mary_Berry_at_Chelsea_Flower_Show_-_2017_-_%2834039048853%29_%28cropped%29.jpg/960px-Mary_Berry_at_Chelsea_Flower_Show_-_2017_-_%2834039048853%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Mary_Berry_at_Chelsea_Flower_Show_-_2017_-_%2834039048853%29_%28cropped%29.jpg/500px-Mary_Berry_at_Chelsea_Flower_Show_-_2017_-_%2834039048853%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Mary Berry",
+          "creditUrl": "https://en.wikipedia.org/wiki/Mary_Berry",
+          "fact": "Dame Mary Rosa Alleyne Hunnings is an English food writer, chef, baker and television presenter.",
+          "alts": [],
+          "options": [
+            "Judi Dench",
+            "Rowan Atkinson",
+            "Idris Elba",
+            "Mary Berry"
+          ],
+          "answerIndex": 3
+        }
+      ]
+    },
+    {
+      "id": "music",
+      "name": "Guess the Song",
+      "questions": [
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c3/32/f1/c332f138-aa3c-52b8-c414-e85111b58bf5/mzaf_12226515580236242706.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/da/50/cc/da50cc80-3515-a38d-369b-0d700ffd249d/886444820448.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/summer/922876176?i=922876189&uo=4",
+          "year": 2014,
+          "fact": "",
+          "options": [
+            "Little Lion Man — Mumford & Sons",
+            "Pompeii — Bastille",
+            "Shape of You — Ed Sheeran",
+            "Summer — Calvin Harris"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c3/3b/69/c33b69e1-976d-2558-51aa-e7dd4e444e0a/mzaf_6968395987733036746.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/79/e9/6c/79e96c2c-5283-ecda-9019-ea4629f7ec1f/888880522085.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/insomnia/282789204?i=282789224&uo=4",
+          "year": 1995,
+          "fact": "",
+          "options": [
+            "Tubthumping — Chumbawamba",
+            "5,6,7,8 — Steps",
+            "Insomnia — Faithless",
+            "Live Forever — Oasis"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8d/2b/cf/8d2bcff6-d284-7c4e-d6e3-9d70d019236a/mzaf_13222308322329291378.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/2b/c4/c9/2bc4c9d4-3bc6-ab13-3f71-df0b89b173de/886448022213.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/watermelon-sugar/1485802965?i=1485802967&uo=4",
+          "year": 2019,
+          "fact": "",
+          "options": [
+            "Watermelon Sugar — Harry Styles",
+            "Shout Out to My Ex — Little Mix",
+            "Seventeen Going Under — Sam Fender",
+            "Vossi Bop — Stormzy"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1a/51/e9/1a51e929-4236-76eb-6862-920d5652052e/mzaf_9934884154307771485.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/a9/9e/5e/a99e5e77-8f11-6263-91b6-446b6a96533b/5099991262554.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/tubthumping/693616571?i=693617611&uo=4",
+          "year": 1997,
+          "fact": "",
+          "options": [
+            "Live Forever — Oasis",
+            "Tubthumping — Chumbawamba",
+            "Never Ever — All Saints",
+            "A Design for Life — Manic Street Preachers"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/18/6e/7a/186e7a2e-32ed-2b89-779a-f4088f18d2ad/mzaf_13614475133262454839.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/2e/b9/44/2eb944e0-a94c-ca3f-0d0a-b6a89c8e8b70/00602537234554.rgb.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/latch-feat-sam-smith-jamie-jones-remix/1444443470?i=1444443675&uo=4",
+          "year": 2012,
+          "fact": "",
+          "options": [
+            "Another Love — Tom Odell",
+            "Latch — Disclosure",
+            "Burn — Ellie Goulding",
+            "What Makes You Beautiful — One Direction"
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "rare",
+      "name": "Rare Answer",
+      "questions": [
+        {
+          "type": "rare",
+          "question": "Name a sea area from the BBC Shipping Forecast",
+          "answers": [
+            {
+              "name": "Dogger",
+              "alts": [],
+              "zone": 6,
+              "points": 10
+            },
+            {
+              "name": "Viking",
+              "alts": [],
+              "zone": 5,
+              "points": 25
+            },
+            {
+              "name": "Thames",
+              "alts": [],
+              "zone": 5,
+              "points": 25
+            },
+            {
+              "name": "Dover",
+              "alts": [],
+              "zone": 5,
+              "points": 25
+            },
+            {
+              "name": "Irish Sea",
+              "alts": [],
+              "zone": 5,
+              "points": 25
+            },
+            {
+              "name": "Fisher",
+              "alts": [],
+              "zone": 4,
+              "points": 40
+            },
+            {
+              "name": "German Bight",
+              "alts": [],
+              "zone": 4,
+              "points": 40
+            },
+            {
+              "name": "Humber",
+              "alts": [],
+              "zone": 4,
+              "points": 40
+            },
+            {
+              "name": "Wight",
+              "alts": [],
+              "zone": 4,
+              "points": 40
+            },
+            {
+              "name": "Portland",
+              "alts": [],
+              "zone": 4,
+              "points": 40
+            },
+            {
+              "name": "Plymouth",
+              "alts": [],
+              "zone": 4,
+              "points": 40
+            },
+            {
+              "name": "Biscay",
+              "alts": [],
+              "zone": 4,
+              "points": 40
+            },
+            {
+              "name": "Rockall",
+              "alts": [],
+              "zone": 4,
+              "points": 40
+            },
+            {
+              "name": "Malin",
+              "alts": [],
+              "zone": 4,
+              "points": 40
+            },
+            {
+              "name": "Hebrides",
+              "alts": [],
+              "zone": 4,
+              "points": 40
+            },
+            {
+              "name": "Fastnet",
+              "alts": [],
+              "zone": 4,
+              "points": 40
+            },
+            {
+              "name": "Lundy",
+              "alts": [],
+              "zone": 4,
+              "points": 40
+            },
+            {
+              "name": "Forth",
+              "alts": [],
+              "zone": 4,
+              "points": 40
+            },
+            {
+              "name": "Tyne",
+              "alts": [],
+              "zone": 4,
+              "points": 40
+            },
+            {
+              "name": "Cromarty",
+              "alts": [],
+              "zone": 3,
+              "points": 60
+            },
+            {
+              "name": "Forties",
+              "alts": [],
+              "zone": 3,
+              "points": 60
+            },
+            {
+              "name": "Shannon",
+              "alts": [],
+              "zone": 3,
+              "points": 60
+            },
+            {
+              "name": "Fair Isle",
+              "alts": [],
+              "zone": 3,
+              "points": 60
+            },
+            {
+              "name": "Faeroes",
+              "alts": [
+                "Faroes",
+                "Faroe"
+              ],
+              "zone": 3,
+              "points": 60
+            },
+            {
+              "name": "Bailey",
+              "alts": [],
+              "zone": 3,
+              "points": 60
+            },
+            {
+              "name": "Sole",
+              "alts": [],
+              "zone": 3,
+              "points": 60
+            },
+            {
+              "name": "Trafalgar",
+              "alts": [],
+              "zone": 3,
+              "points": 60
+            },
+            {
+              "name": "FitzRoy",
+              "alts": [
+                "Fitz Roy"
+              ],
+              "zone": 2,
+              "points": 80
+            },
+            {
+              "name": "North Utsire",
+              "alts": [],
+              "zone": 2,
+              "points": 80
+            },
+            {
+              "name": "South Utsire",
+              "alts": [],
+              "zone": 2,
+              "points": 80
+            },
+            {
+              "name": "Southeast Iceland",
+              "alts": [
+                "South East Iceland"
+              ],
+              "zone": 2,
+              "points": 80
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
