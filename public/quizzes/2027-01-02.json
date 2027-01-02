@@ -1,0 +1,403 @@
+{
+  "date": "2027-01-02",
+  "theme": "",
+  "difficulty": {
+    "day": "Saturday",
+    "label": "Very hard"
+  },
+  "rounds": [
+    {
+      "id": "general",
+      "name": "General Knowledge",
+      "questions": [
+        {
+          "type": "text",
+          "question": "What colour is the Teletubby Tinky Winky?",
+          "category": "TV",
+          "fact": "",
+          "options": [
+            "Purple",
+            "Yellow",
+            "Green",
+            "Red"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "text",
+          "question": "Which yellow flower is a national symbol of Wales?",
+          "category": "Culture",
+          "fact": "",
+          "options": [
+            "Primrose",
+            "Buttercup",
+            "Sunflower",
+            "Daffodil"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "text",
+          "question": "What is laverbread made from?",
+          "category": "Food",
+          "fact": "",
+          "options": [
+            "Cockles",
+            "Leeks",
+            "Seaweed",
+            "Oats"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "text",
+          "question": "Which city do Oasis come from?",
+          "category": "Music",
+          "fact": "",
+          "options": [
+            "London",
+            "Liverpool",
+            "Sheffield",
+            "Manchester"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "text",
+          "question": "What was the name of the sheep that was the first mammal cloned from an adult cell?",
+          "category": "Science",
+          "fact": "She was born at the Roslin Institute near Edinburgh in 1996.",
+          "options": [
+            "Daisy",
+            "Dolly",
+            "Bella",
+            "Rosie"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "text",
+          "question": "Who was Poet Laureate from 1984 until 1998?",
+          "category": "Literature",
+          "fact": "",
+          "options": [
+            "Philip Larkin",
+            "John Betjeman",
+            "Andrew Motion",
+            "Ted Hughes"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "text",
+          "question": "Which is the largest county in England by area?",
+          "category": "Geography",
+          "fact": "",
+          "options": [
+            "North Yorkshire",
+            "Cumbria",
+            "Lincolnshire",
+            "Devon"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "text",
+          "question": "Which plague reached England in 1348?",
+          "category": "History",
+          "fact": "",
+          "alts": [
+            "Bubonic plague",
+            "The Plague",
+            "Plague"
+          ],
+          "options": [
+            "The Great Plague",
+            "Spanish flu",
+            "Sweating sickness",
+            "The Black Death"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "text",
+          "question": "Who painted \"The Fighting Temeraire\"?",
+          "category": "Art",
+          "fact": "",
+          "options": [
+            "John Constable",
+            "J.M.W. Turner",
+            "George Stubbs",
+            "Thomas Lawrence"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "text",
+          "question": "Who won BBC Sports Personality of the Year in 2005, the year of the famous Ashes win?",
+          "category": "Sport",
+          "fact": "",
+          "alts": [
+            "Freddie Flintoff",
+            "Freddie",
+            "Flintoff"
+          ],
+          "options": [
+            "Steve Harmison",
+            "Michael Vaughan",
+            "Andrew Flintoff",
+            "Kevin Pietersen"
+          ],
+          "answerIndex": 2
+        }
+      ]
+    },
+    {
+      "id": "picture",
+      "name": "Picture Round",
+      "questions": [
+        {
+          "type": "picture",
+          "question": "Who is this?",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Glasto2025-41_%28cropped%29.jpg/960px-Glasto2025-41_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Glasto2025-41_%28cropped%29.jpg/500px-Glasto2025-41_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Lewis Capaldi",
+          "creditUrl": "https://en.wikipedia.org/wiki/Lewis_Capaldi",
+          "fact": "Lewis Marc Capaldi is a Scottish singer-songwriter and musician.",
+          "alts": [],
+          "options": [
+            "Harry Styles",
+            "Tom Jones",
+            "Lewis Capaldi",
+            "Ed Sheeran"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "picture",
+          "question": "Name this natural landmark",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Waterfall_Lakes.JPG/960px-Waterfall_Lakes.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Waterfall_Lakes.JPG/500px-Waterfall_Lakes.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Aira Force",
+          "creditUrl": "https://en.wikipedia.org/wiki/Aira_Force",
+          "fact": "Aira Force is a waterfall in the English Lake District, in the civil parish of Matterdale and the county of Cumbria.",
+          "alts": [],
+          "options": [
+            "Arthur's Seat",
+            "Scafell Pike",
+            "Old Harry Rocks",
+            "Aira Force"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "picture",
+          "question": "Name this stadium",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Liverpool_anfield_road_stadium.jpg/960px-Liverpool_anfield_road_stadium.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Liverpool_anfield_road_stadium.jpg/500px-Liverpool_anfield_road_stadium.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Anfield",
+          "creditUrl": "https://en.wikipedia.org/wiki/Anfield",
+          "fact": "Anfield is a football stadium in the area of Anfield, Liverpool, England, which has been the home of Liverpool Football Club since their formation in 1892.",
+          "alts": [],
+          "options": [
+            "Twickenham Stadium",
+            "Tottenham Hotspur Stadium",
+            "Villa Park",
+            "Anfield"
+          ],
+          "answerIndex": 3
+        },
+        {
+          "type": "picture",
+          "question": "Who is this?",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Ronnie_O%E2%80%99Sullivan_at_Snooker_German_Masters_%28DerHexer%29_2015-02-06_07.jpg/960px-Ronnie_O%E2%80%99Sullivan_at_Snooker_German_Masters_%28DerHexer%29_2015-02-06_07.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Ronnie_O%E2%80%99Sullivan_at_Snooker_German_Masters_%28DerHexer%29_2015-02-06_07.jpg/500px-Ronnie_O%E2%80%99Sullivan_at_Snooker_German_Masters_%28DerHexer%29_2015-02-06_07.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Ronnie O'Sullivan",
+          "creditUrl": "https://en.wikipedia.org/wiki/Ronnie_O'Sullivan",
+          "fact": "Ronald Antonio O'Sullivan is an English professional snooker player from Chigwell, Essex.",
+          "alts": [],
+          "options": [
+            "Wayne Rooney",
+            "Ronnie O'Sullivan",
+            "Emma Raducanu",
+            "Lewis Hamilton"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "picture",
+          "question": "Name this castle",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Windsor_Castle_at_Sunset_-_Nov_2006.jpg/960px-Windsor_Castle_at_Sunset_-_Nov_2006.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "imageFallback": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Windsor_Castle_at_Sunset_-_Nov_2006.jpg/500px-Windsor_Castle_at_Sunset_-_Nov_2006.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "credit": "Image: Wikipedia — Windsor Castle",
+          "creditUrl": "https://en.wikipedia.org/wiki/Windsor_Castle",
+          "fact": "Windsor Castle is a royal residence at Windsor in the English county of Berkshire, about 25 miles (40 km) west of central London.",
+          "alts": [],
+          "options": [
+            "Windsor Castle",
+            "Leeds Castle",
+            "Caernarfon Castle",
+            "Corfe Castle"
+          ],
+          "answerIndex": 0
+        }
+      ]
+    },
+    {
+      "id": "music",
+      "name": "Guess the Song",
+      "questions": [
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/96/82/ce/9682ce45-2747-21a6-892a-92f1e1f5db42/mzaf_3772909446153261518.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/33/0f/4c/330f4c31-6b9a-b346-e625-01e8fba322cb/190295715762.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/venus/1299157371?i=1299157681&uo=4",
+          "year": 1986,
+          "fact": "",
+          "options": [
+            "Venus — Bananarama",
+            "Red Red Wine — UB40",
+            "Just Can't Get Enough — Depeche Mode",
+            "Smalltown Boy — Bronski Beat"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d9/8b/23/d98b23dc-972a-a266-c6d2-b18558aecd7f/mzaf_8436032300810243046.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/37/2f/ed/372fedfc-0dbf-f363-f64a-01695445841b/08UMGIM02729.rgb.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/one-day-like-this/1440767202?i=1440767216&uo=4",
+          "year": 2008,
+          "fact": "",
+          "options": [
+            "Acceptable in the 80s — Calvin Harris",
+            "Price Tag — Jessie J",
+            "One Day Like This — Elbow",
+            "Ruby — Kaiser Chiefs"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/07/54/1f/07541fe8-5786-ece8-776b-05311b30164c/mzaf_11313020510033534922.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/02/84/10/028410b6-ce98-bba4-ed68-61f18a10b8e4/00602557851496.rgb.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/its-not-unusual/1443811002?i=1443811916&uo=4",
+          "year": 1965,
+          "fact": "",
+          "options": [
+            "My Generation — The Who",
+            "It's Not Unusual — Tom Jones",
+            "Waterloo Sunset — The Kinks",
+            "He Ain't Heavy, He's My Brother — The Hollies"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a3/30/8e/a3308eed-d8b7-e0b3-f09d-5e1b0f4d660a/mzaf_8517946447501075134.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/52/aa/85/52aa851f-15b7-6322-f91f-df84b15b7b19/190295978044.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/viva-la-vida/1122773394?i=1122773680&uo=4",
+          "year": 2008,
+          "fact": "",
+          "options": [
+            "Mercy — Duffy",
+            "Somewhere Only We Know — Keane",
+            "Viva la Vida — Coldplay",
+            "Acceptable in the 80s — Calvin Harris"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "type": "music",
+          "question": "Which song is this?",
+          "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c2/2b/4d/c22b4dbd-47b0-3742-b201-8afb18896736/mzaf_11010204217915701213.plus.aac.p.m4a",
+          "cover": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/bc/99/92/bc9992ae-4e10-e0ea-7b38-b4a9b70f75f6/dj.eoborrdr.jpg/300x300bb.jpg",
+          "link": "https://music.apple.com/gb/album/blue-monday/439593473?i=439593497&uo=4",
+          "year": 1983,
+          "fact": "",
+          "options": [
+            "Only You — Yazoo",
+            "Blue Monday — New Order",
+            "Smalltown Boy — Bronski Beat",
+            "Going Underground — The Jam"
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "rare",
+      "name": "Rare Answer",
+      "questions": [
+        {
+          "type": "rare",
+          "question": "Name a character from A. A. Milne's Winnie-the-Pooh books",
+          "answers": [
+            {
+              "name": "Winnie-the-Pooh",
+              "alts": [
+                "Winnie the Pooh",
+                "Pooh",
+                "Pooh Bear"
+              ],
+              "zone": 6,
+              "points": 10
+            },
+            {
+              "name": "Tigger",
+              "alts": [],
+              "zone": 6,
+              "points": 10
+            },
+            {
+              "name": "Eeyore",
+              "alts": [],
+              "zone": 6,
+              "points": 10
+            },
+            {
+              "name": "Piglet",
+              "alts": [],
+              "zone": 6,
+              "points": 10
+            },
+            {
+              "name": "Christopher Robin",
+              "alts": [],
+              "zone": 5,
+              "points": 25
+            },
+            {
+              "name": "Owl",
+              "alts": [],
+              "zone": 5,
+              "points": 25
+            },
+            {
+              "name": "Rabbit",
+              "alts": [],
+              "zone": 5,
+              "points": 25
+            },
+            {
+              "name": "Kanga",
+              "alts": [],
+              "zone": 4,
+              "points": 40
+            },
+            {
+              "name": "Roo",
+              "alts": [],
+              "zone": 4,
+              "points": 40
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
